@@ -4,3 +4,7 @@ build/
 .DS_Store
 __pycache__/
 .ruff_cache/
+
+# Compiled downloads live in GitHub Releases.
+release/*
+!release/SHA256SUMS

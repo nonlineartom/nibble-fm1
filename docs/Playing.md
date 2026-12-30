@@ -1,6 +1,6 @@
 # Playing Nibble
 
-[Open the player](../release/Nibble.html) · [Hear the reference](../release/Compare.html) · [Firmware notes](Hardware.md)
+[Open the player](https://nonlineartom.github.io/nibble-fm1/) · [Hear the reference](https://nonlineartom.github.io/nibble-fm1/Compare.html) · [Firmware notes](Hardware.md)
 
 ## Record a loop
 
@@ -77,7 +77,7 @@ Each lane is monophonic. PU1 includes hardware-style sweep. PU2 can use its own 
 
 **Instrument.** Turn PRESETS to choose a patch and SELECT to choose a group of parameters. Hold a note while turning the four knobs. Use the pulse or noise envelope stages, duty, sweep, output, pitch mode, vibrato, fine tuning and linked tables to shape a sound. For WAV, choose MAN, ONCE, LOOP or PONG with row 1 K3. Row 2 sets the starting frame, speed, last frame and loop point. To keep a hand-drawn wave steady, use MAN and set row 2 K1 to its frame. PRESETS sets the patch for new notes. ENV from the instrument page assigns it to an existing note.
 
-**Noise.** On NOI, ENV row 1 K2 switches PITCH between FREE and SAFE. In FREE the shift register can keep running across pitch changes. Real hardware can fall silent when its feedback stops changing. SAFE restarts it on each pitch change. It also changes the texture. [Compare both on the Short DMG and Short CGB tests](../release/Compare.html).
+**Noise.** On NOI, ENV row 1 K2 switches PITCH between FREE and SAFE. In FREE the shift register can keep running across pitch changes. Real hardware can fall silent when its feedback stops changing. SAFE restarts it on each pitch change. It also changes the texture. [Compare both on the Short DMG and Short CGB tests](https://nonlineartom.github.io/nibble-fm1/Compare.html).
 
 Long noise has 60 positions displayed as 00–3B. The next 60 use short repeating sequences. They are displayed as note names with octaves from −9 through 8. A minus in a short noise label means a negative octave. The note at the top of this range is C 8. Use K1 in Phrase to reach all 120 positions, including the ends beyond the keyboard. SEL + K1 moves four positions at once. The bottom of the instrument screen shows the most recent note, the NR43 register and the shift-register bits while a note plays. To reach the F 2 example from the normal keyboard, raise OCT+ four times and press key A4 in its original position. The display should show 3B for NR43 and 7-BIT LFSR.
 
@@ -123,7 +123,7 @@ A blank sound ends the word. Duration 00 holds the step until a cut or a new not
 
 A selection edits the patch, including other phrases that use it. During playback, changes apply at the next patch trigger. Press **SEL + OCT−** to undo the choices made while holding SEQ, or **SEL + OCT+** to redo. With REC armed the keys keep their step-entry function. For an imported synth that starts partway through a bank, selecting a whole bank sets the start to its first frame.
 
-[Compare the starting banks with LSDj](../release/Compare.html#synth-keys). Choose **Loop bank** and press any wave tile. **A** and **B** switch between LSDj and simulated FM-1 USB. Drag across the bars to inspect the difference in timing. The bench uses the original Bit Test settings, so changes made in the editor won't change the comparison.
+[Compare the starting banks with LSDj](https://nonlineartom.github.io/nibble-fm1/Compare.html#synth-keys). Choose **Loop bank** and press any wave tile. **A** and **B** switch between LSDj and simulated FM-1 USB. Drag across the bars to inspect the difference in timing. The bench uses the original Bit Test settings, so changes made in the editor won't change the comparison.
 
 ![Playing banks at the same pitch](screens/synth-select.png)
 ![Selecting a frame at C4](screens/frame-select.png)
@@ -139,7 +139,7 @@ A selection edits the patch, including other phrases that use it. During playbac
 
 Picking a sound leaves the project unchanged. During playback the keys pick a sound for the next stamp and let the sequence continue. With recording armed they keep their usual step-grid role. **K2** edits the patch’s FREE or SAFE setting.
 
-[Compare the first bank to LSDj](../release/Compare.html#noise-pairs). Pick a key, choose **Loop pair** and press A or B to switch sources. **Loop key** repeats just that hit. Switch between DMG-B and CGB-E while it plays. [How the test works](Authenticity.md#noise-pairs-on-the-keys)
+[Compare the first bank to LSDj](https://nonlineartom.github.io/nibble-fm1/Compare.html#noise-pairs). Pick a key, choose **Loop pair** and press A or B to switch sources. **Loop key** repeats just that hit. Switch between DMG-B and CGB-E while it plays. [How the test works](Authenticity.md#noise-pairs-on-the-keys)
 
 ![Noise selection in the offline player](screens/noise-keys.png)
 
@@ -183,7 +183,7 @@ Picking a sound leaves the project unchanged. During playback the keys pick a so
 
 The patch stores 43 in hexadecimal. LSDj inverts its seven bits to send 3C to the Game Boy’s sweep register, NR10. S adds to the stored digits independently. The high digit wraps at 8 and the low digit at 16. On the chip this subtracts the same digits from the previous register value. In NR10 the high digit controls pace, bit 3 selects down and bits 0–2 set the shift. A smaller nonzero shift gives a bigger pitch step. Overflow can silence the channel.
 
-The two values on the Phrase page show the setting before and after S. If a table, jump or unknown earlier phrase makes the starting value uncertain, the editor leaves out the shortcut. [Compare the four changes with LSDj](../release/Compare.html#pulse-sweep). Pick **FM-1 sim** to hear audio from the compiled firmware.
+The two values on the Phrase page show the setting before and after S. If a table, jump or unknown earlier phrase makes the starting value uncertain, the editor leaves out the shortcut. [Compare the four changes with LSDj](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-sweep). Pick **FM-1 sim** to hear audio from the compiled firmware.
 
 ### Draw a wave
 
@@ -210,7 +210,7 @@ Turn SELECT alone to leave the selection. K1 changes one point. K3 shifts the wh
 
 The shortcut follows a manual wave from an explicit instrument and note within this phrase. It works with REC off and no selection. When a table, jump or previous phrase determines the frame, use the ordinary Synth and Wave screens instead.
 
-[Switch between the cartridge and the FM-1 simulation](../release/Compare.html#key-waves). Click Triangle or Ramp to jump to either side of the switch. To try the same example in your own setup, use the [native project](../release/Key-Waves.nib), [LSDj song](../release/Key-Waves.lsdsng) or [fresh save](../release/Key-Waves.sav). Give the save its own emulator folder to protect your existing songs.
+[Switch between the cartridge and the FM-1 simulation](https://nonlineartom.github.io/nibble-fm1/Compare.html#key-waves). Click Triangle or Ramp to jump to either side of the switch. To try the same example in your own setup, use the [native project](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Key-Waves.nib), [LSDj song](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Key-Waves.lsdsng) or [fresh save](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Key-Waves.sav). Give the save its own emulator folder to protect your existing songs.
 
 ### Live and mixer
 
@@ -218,13 +218,13 @@ Press SEL + SEQ for Live. The white keys cue a whole row. PRESETS moves between 
 
 In SEL + GLO the four knobs correspond to the four tracks. Use SELECT for level, routing, mute and solo. Level and routing are saved in .nib. Mutes and solo are for performing.
 
-**Output color.** On the Mixer, hold SEL and turn K4. **DMG** is the default, **Pocket** rolls off more bass and **Color** has the lightest bass. The choice changes the stereo mix and is saved with the native project. It leaves the four USB stems, the timer and the imported cartridge data alone. Hold a low pulse while switching or try [Low pulse on the listening bench](../release/Compare.html).
+**Output color.** On the Mixer, hold SEL and turn K4. **DMG** is the default, **Pocket** rolls off more bass and **Color** has the lightest bass. The choice changes the stereo mix and is saved with the native project. It leaves the four USB stems, the timer and the imported cartridge data alone. Hold a low pulse while switching or try [Low pulse on the listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html).
 
 ![Mixer with Color selected](screens/amp.png)
 
 ### Chip Check
 
-Play the same reference signals on the FM-1 synth and on a Game Boy. All seven are fixed-level tests, so start with the master low. This also works in the [offline player](../release/Nibble.html).
+Play the same reference signals on the FM-1 synth and on a Game Boy. All seven are fixed-level tests, so start with the master low. This also works in the [offline player](https://nonlineartom.github.io/nibble-fm1/).
 
 1. Stop the song. From Phrase press **SEL + GLO** for Mixer, then **SEL + GLO** again for Check. In the browser, hold Shift and click GLO twice.
 2. **PLAY** runs all seven on the selected model. Press it again or tap any black key to stop. The LED follows each white-key number. **SEL + PLAY** plays the selected row once.
@@ -234,9 +234,9 @@ Play the same reference signals on the FM-1 synth and on a Game Boy. All seven a
 
 ![Seven signals and the lower white keys](screens/check.png) ![Single Color waveform](screens/check-one.png) ![Third signal of a full run](screens/check-all.png)
 
-On a Game Boy or in an emulator, open [Chip-Check.gb](../release/Chip-Check.gb). It is a standalone test ROM with no save memory. Select a line with the directional pad. Press **A** for a single signal or **START** for the sequence. **B** stops. The order is square, narrow pulse, second pulse, triangle, long noise, short noise and fast noise. The two outputs carry the same signal.
+On a Game Boy or in an emulator, open [Chip-Check.gb](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Chip-Check.gb). It is a standalone test ROM with no save memory. Select a line with the directional pad. Press **A** for a single signal or **START** for the sequence. **B** stops. The order is square, narrow pulse, second pulse, triangle, long noise, short noise and fast noise. The two outputs carry the same signal.
 
-For a recording, leave a little silence at both ends and capture all seven, including the gaps. In [Compare.html](../release/Compare.html) choose **Add a recording → Chip Check**. Try [FM1-Check.wav](../release/FM1-Check.wav) before connecting any equipment. Click a row below the graph to hear that tone. [How to read the results](Authenticity.md#chip-check-recordings)
+For a recording, leave a little silence at both ends and capture all seven, including the gaps. In [Compare.html](https://nonlineartom.github.io/nibble-fm1/Compare.html) choose **Add a recording → Chip Check**. Try [FM1-Check.wav](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/FM1-Check.wav) before connecting any equipment. Click a row below the graph to hear that tone. [How to read the results](Authenticity.md#chip-check-recordings)
 
 ### Project, MIDI and sync
 
@@ -258,7 +258,7 @@ Stereo is the default. To record all four voices separately, stop playback and r
 
 K2 selects PRE for the four individual DACs before mixer levels and mutes, or POST for their signal after levels, channel silence, mutes and solo. Both capture before stereo panning and master gain. K3 sets stem gain to −6, 0 or +6 dB. K4 changes how loud the computer's return plays on the FM-1. The return is excluded from the recording. Start at 0 dB. A hot transient may clip at +6 dB.
 
-Try it without a device by choosing **Export → Render audio → USB layout**. The WAV has six discrete channels in the same order. GLO row 5 supplies the PRE/POST and trim settings. In a DAW, listen to the stereo mix or the individual tracks to avoid doubling the level. [Download the six-channel sound check](../release/Bit-Test-6ch.wav).
+Try it without a device by choosing **Export → Render audio → USB layout**. The WAV has six discrete channels in the same order. GLO row 5 supplies the PRE/POST and trim settings. In a DAW, listen to the stereo mix or the individual tracks to avoid doubling the level. [Download the six-channel sound check](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test-6ch.wav).
 
 **Short gates.** Set the timer with GLO row 4 K4 and restart playback. On the DMG profile enabling a gated note can clock length immediately. At the first note, 01 then reloads as 63 and can sound surprisingly long. Try 02 for a short click. With a length set, E can restart the gate even after it has closed. The CGB profile starts in the other half of the divider cycle. The profiles reproduce timing differences. They share the same audio output model.
 
@@ -298,7 +298,7 @@ Give a low pulse note a steady envelope such as F0. On its phrase row, choose R 
 
 ![R80 at the fastest rate](screens/resync.png) ![R82 as a table command](screens/resync-table.png) ![R8F turns off resync](screens/resync-off.png)
 
-Try [Pulse restart](../release/Compare.html#pulse-restart) and [Wave restart](../release/Compare.html#wave-restart). Switch between DMG-B and CGB-E with playback running. The same note can have a different pitch on each chip. On DMG a wave restart can also alter the playing waveform until its next load. Your drawing is safe.
+Try [Pulse restart](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-restart) and [Wave restart](https://nonlineartom.github.io/nibble-fm1/Compare.html#wave-restart). Switch between DMG-B and CGB-E with playback running. The same note can have a different pitch on each chip. On DMG a wave restart can also alter the playing waveform until its next load. Your drawing is safe.
 
 ### Set a chance by ear
 
@@ -337,7 +337,7 @@ The .kit reader expects version 1 for modern files. Earlier files are treated as
 
 **To a new Game Boy save**, use Export → LSDj cartridge save. This writes an independent 128 KiB .sav for version 9.4.2 with the active song in working memory and slot 00. Tick additional browser slots A through D to add them in that order. Only selected songs are included. The meter shows how many of the 191 storage blocks are used. This has the same conversion limits as a .lsdsng. Keep the original .nib and any .nbk files.
 
-Try [Bit-Test.sav](../release/Bit-Test.sav) in a separate emulator session with your own copy of LSDj. Keep any existing battery save backed up and give the test its own save location. Booting the tracker should open BIT TEST at 125 BPM. Press Start on Song to play it. To bring a change back to Nibble, save the emulator’s battery memory and open that file in the player. Choose working memory for a change that has not yet been saved to a song slot.
+Try [Bit-Test.sav](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.sav) in a separate emulator session with your own copy of LSDj. Keep any existing battery save backed up and give the test its own save location. Booting the tracker should open BIT TEST at 125 BPM. Press Start on Song to play it. To bring a change back to Nibble, save the emulator’s battery memory and open that file in the player. Choose working memory for a change that has not yet been saved to a song slot.
 
 ![Making a new save from the current song and a second slot](screens/save-image.png)
 

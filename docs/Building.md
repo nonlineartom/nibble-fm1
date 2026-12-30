@@ -1,6 +1,8 @@
 # Build and reproduce
 
-The player and [listening bench](../release/Compare.html) work straight from disk. Development tools are needed only to change or verify the project. Run the following from the Nibble directory. The normal workflow never talks to physical MIDI ports. It does not flash a unit.
+The player and [listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html) work straight from disk. Development tools are needed only to change or verify the project. Run the following from the Nibble directory. The normal workflow never talks to physical MIDI ports. It does not flash a unit.
+
+The repository contains the source and [release checksums](../release/SHA256SUMS). Use the [RC1 ZIP](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) for ready-to-run offline files. See the [Pages and README notes](../showcase/README.md) to recreate the web publication.
 
 ## Build
 

@@ -1,0 +1,42 @@
+# How the public demo works
+
+[Play Nibble](https://nonlineartom.github.io/nibble-fm1/) · [Open the listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html) · [Firmware and test setup](../docs/Building.md)
+
+The GitHub Pages site is static. The [site builder](pages.py) verifies the release files against the [published hashes](../release/SHA256SUMS). It adds navigation, an icon and a link preview. The player runs the same WebAssembly as the offline copy. Its AudioWorklet loads from an in-memory blob to keep executable data URLs out of the hosted content policy.
+
+The first recording pair travels with the comparison page. Other examples use [on-demand loading](bench-media.js). Each file contains losslessly compressed PCM from the release. The browser checks the uncompressed bytes against their SHA-256 filename before passing them to the existing decoder. Selecting a recording or project sends no file contents to the server. For offline use, download [the standalone files](https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1).
+
+## Preview the site
+
+Run these commands at the repository root. They need Python 3.10 or later and the GitHub CLI. You can also copy the four files from the [offline bundle](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) into the same directory.
+
+```sh
+gh release download v1.0-rc1 --dir release --skip-existing \
+  --pattern Nibble.html --pattern Compare.html \
+  --pattern Chip-Check.gb --pattern Bit-Test-6ch.wav
+python3 showcase/pages.py
+python3 -m http.server --bind 127.0.0.1 --directory build/pages 8080
+```
+
+Open [localhost](http://127.0.0.1:8080/). A secure context such as localhost or HTTPS is required for the audio processor and sample integrity checks. The hosted copy uses HTTP requests for additional comparisons. Open the original `release/Compare.html` for a single-file version.
+
+## Reproduce the animations
+
+The [cover](capture.cjs) advances the actual simulator in 3,528-sample increments, exactly 80 ms at 44.1 kHz. It uses the four separate voices in Bit-Test-6ch.wav for the small traces. The [three displays](trio.js) run independent copies of the firmware engine, driven by the same button, key and dial events as the player. The [A/B strip](bench.js) draws the left channel of the two captures using the listening bench’s level matching. All three GIFs are silent.
+
+The browser tests use Playwright and a local installation of Chrome. The captures also need FFmpeg with the palettegen and paletteuse filters. After [setting up the browser dependencies](../docs/Building.md#build), run the following from the repository root.
+
+```sh
+export NODE_PATH="${NIBBLE_CACHE:-$PWD/../.cache/nibble}/dev/node_modules"
+node showcase/capture.cjs
+python3 showcase/pages.py
+node showcase/check.cjs
+```
+
+The capture script accepts `cover`, `panels` or `bench` to regenerate one loop. It writes frames to `build/showcase` and the GIFs and static alternatives to [docs/media](../docs/media). The [site test](check.cjs) starts a loopback server under the same project path as GitHub Pages. It exercises audio, saving, project export, solo channels, both chip models, blind mode and every example. The release checks in [Building](../docs/Building.md) cover the native firmware separately.
+
+## Deployment
+
+GitHub Pages publishes the root of the dedicated `gh-pages` branch. Its only contents are the generated files from `build/pages`, including `.nojekyll`. The main branch contains source, documentation, measurements, animations and the release manifest. The downloadable RC1 archive is the original offline distribution with its own local guide.
+
+When publishing a different version, use a new output directory, check the project and release URLs and verify the new firmware identity in the tests. The branch contains no browser storage, project uploads, credentials or copy of LSDj.

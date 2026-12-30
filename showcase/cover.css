@@ -1,0 +1,157 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+:root {
+  --cover-bg: #151917;
+  --cover-ink: #f8f7ee;
+  --cover-note: #c6c9be;
+  --cover-fine: #bec4b8;
+  --cover-line: #4c514b;
+  --cover-grid: #ffffff14;
+  --button: #d0fb70;
+  --text-on-button: #182019;
+}
+html,
+body {
+  background: var(--cover-bg);
+  width: 1280px;
+  height: 640px;
+  overflow: hidden;
+  position: relative;
+  padding: 0;
+  margin: 0;
+}
+body:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle, var(--cover-grid) 1.18px, transparent 1.35px) 0 0 / 13px 13px;
+  mask-image: linear-gradient(104deg, transparent 25%, #000 55%);
+}
+body:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 533px 440px at 69% 46%, #b5cda937 0%, transparent 100%);
+}
+main,
+aside,
+#hintline,
+footer {
+  display: none;
+}
+#instrument {
+  width: 790px;
+  position: absolute;
+  top: 61px;
+  right: 54px;
+  z-index: 1;
+}
+#instrument #shell {
+  box-shadow:
+    inset 0 1px 0 #babdb3,
+    0 6px 1px -1px #0e1010,
+    0 10px 10px -5px #111412ad,
+    0 19px 20px -14px #14171088,
+    0 42px 56px -31px #111410ad;
+}
+*,
+*:before,
+*:after {
+  transition: none !important;
+  animation: none !important;
+}
+#cover {
+  position: absolute;
+  left: 58px;
+  top: 66px;
+  color: var(--cover-ink);
+  z-index: 2;
+}
+#logotype {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  color: var(--cover-fine);
+  font:
+    700 20px/1 Condensed,
+    sans-serif;
+  letter-spacing: 0.165em;
+}
+#logotype svg {
+  width: 53px;
+  height: 53px;
+  color: var(--button);
+}
+#logotype path {
+  stroke: var(--text-on-button);
+}
+#cover h1 {
+  margin: 24px 0 16px -6px;
+  font:
+    800 126px/0.99 'Helvetica Neue',
+    Arial,
+    sans-serif;
+  letter-spacing: -0.06em;
+}
+#cover .subtitle {
+  font:
+    600 35px/1.11 Barlow,
+    sans-serif;
+  letter-spacing: -0.017em;
+  color: var(--cover-note);
+}
+#cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  margin: 38px 0 0;
+  padding: 19px 26px 20px;
+  border-radius: 12px;
+  color: var(--text-on-button);
+  background: var(--button);
+  font:
+    600 26px/1 Barlow,
+    sans-serif;
+  letter-spacing: -0.02em;
+}
+#cta svg {
+  flex: none;
+}
+#cta svg + svg {
+  margin-left: 14px;
+}
+#voices {
+  display: flex;
+  gap: 14px;
+  margin-top: 51px;
+}
+.voice {
+  width: 76px;
+  color: var(--osc);
+}
+.voice svg {
+  display: block;
+  width: 76px;
+  height: 37px;
+  overflow: visible;
+}
+.voice .middle {
+  stroke: var(--cover-line);
+  stroke-width: 1;
+}
+.voice .signal {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3px;
+  stroke-linecap: square;
+  stroke-linejoin: round;
+}
+.voice span {
+  display: block;
+  font: 600 17px/1.2 var(--mono);
+  letter-spacing: 1.5px;
+  margin: 12px 0 0;
+}
+#board .key small {
+  font-size: 1.52cqw;
+}

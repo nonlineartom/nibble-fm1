@@ -53,7 +53,8 @@ def summary():
         filename = "FM1-Emulator.wav" if label == "DMG-B" else "FM1-Color.wav"
         gain = source["after_fitted_gain"]
         notes.append(
-            f"The [{label} speaker capture](../release/{filename}) starts its {source['test_frames']:,}-frame exercise at sample "
+            f"The [{label} speaker capture](https://github.com/nonlineartom/nibble-fm1/releases/download/"
+            f"v1.0-rc1/{filename}) starts its {source['test_frames']:,}-frame exercise at sample "
             f"{source['source_start_samples']:,}. The residual is {gain['rms_pcm16']:.3f} PCM16 units RMS."
         )
     out = table(
