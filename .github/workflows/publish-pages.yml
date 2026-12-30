@@ -4,13 +4,22 @@
 name: Publish the existing simulator
 on:
   workflow_dispatch:
+    inputs:
+      platform:
+        description: GitHub runner for the static deployment
+        required: true
+        type: choice
+        default: ubuntu-slim
+        options:
+          - ubuntu-slim
+          - ubuntu-24.04-arm
 
 permissions: {}
 
 jobs:
   publish:
     if: github.ref == 'refs/heads/gh-pages'
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ inputs.platform == 'ubuntu-24.04-arm' && 'ubuntu-24.04-arm' || 'ubuntu-slim' }}
     timeout-minutes: 10
     permissions:
       contents: read
