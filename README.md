@@ -7,15 +7,17 @@
   </a>
 </p>
 <p align="center">
-  <strong><a href="https://nonlineartom.github.io/nibble-fm1/">Play in browser</a></strong> &nbsp; · &nbsp;
-  <a href="https://nonlineartom.github.io/nibble-fm1/Compare.html">Listen A/B</a> &nbsp; · &nbsp;
-  <a href="https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1">Download RC1</a> &nbsp; · &nbsp;
+  <strong><a href="https://nonlineartom.github.io/nibble-fm1/">Play now</a></strong> ·
+  <a href="https://nonlineartom.github.io/nibble-fm1/Compare.html">Listen A/B</a> ·
+  <a href="https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1">Get RC1</a> ·
   <a href="docs/Playing.md">Manual</a>
 </p>
 
 **Nibble is custom firmware for the M-VAVE FM-1.** It puts Little Sound Dj’s song, chain and phrase workflow under your fingers. The two pulse channels, four-bit wave channel and noise generator share the same C engine in the browser and on the synth.
 
 [Open the simulator](https://nonlineartom.github.io/nibble-fm1/) and press <kbd>Space</kbd> or tap **PLAY**. You can edit the example while it runs. No installation, hardware or ROM required.
+
+**Prefer to play offline?** Download [Nibble.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble.html) (1 MiB) or [Compare.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Compare.html) and open the file in Chrome. Both work even when GitHub Pages is unavailable.
 
 > [!IMPORTANT]
 > **1.0 RC1** has passed tests on two emulated FM-1 flash chips. Installation on a physical unit is still unverified. Read the [backup and hardware notes](docs/Hardware.md) before trying the firmware.
@@ -27,7 +29,7 @@
 3. Press <kbd>Enter</kbd> again, then <kbd>Space</kbd>. Use <kbd>→</kbd> to move to the next voice. Arm recording again to overdub.
 4. Choose **Export → Project file** for a portable `.nib`. **SAVE** keeps a slot in this browser.
 
-## One keybed, three ways to edit
+## Keys and knobs
 
 <a href="docs/Playing.md#fm-1-controls">
   <picture>
@@ -81,8 +83,8 @@ The same notes can start with different oscillator phases. The spectrum and the 
 
 | Get started | What you get |
 | :-- | :-- |
-| [Offline bundle · 41 MiB](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) | Unzip and open `Nibble/release/Nibble.html` in desktop Chrome. Includes the A/B bench, source, examples, firmware and tests. |
-| [FM-1 release candidate](https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1) | The `.fwsc` update, individual downloads and [SHA-256 checksums](release/SHA256SUMS). [Read this first](docs/Hardware.md#before-any-hardware-trial). |
+| [Offline ZIP](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) | Unzip the 41 MiB bundle. Open `Nibble.html` from the `release` folder in desktop Chrome. Includes the A/B bench, source, examples, firmware and tests. |
+| [Firmware](https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1) | The `.fwsc` update, individual downloads and [SHA-256 checksums](release/SHA256SUMS). [Read this first](docs/Hardware.md#before-any-hardware-trial). |
 | [Guided tour](docs/Tour.md) | Try the presets, export a tracker save and inspect the timing of individual notes. |
 | [Build and test](docs/Building.md) | Compile the firmware, run the browser tests and repeat the chip comparisons. [How the animations and Pages site work](showcase/README.md). |
 
