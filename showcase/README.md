@@ -1,6 +1,8 @@
 # How the public demo works
 
-[Play Nibble](https://nonlineartom.github.io/nibble-fm1/) · [Open the listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html) · [Firmware and test setup](../docs/Building.md)
+[Play Nibble](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/index.html) · [Open the listening bench](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html) · [Firmware and test setup](../docs/Building.md)
+
+The guest links open the public GitHub files through raw.githack.com. Choose **Open the page**. Export songs before closing the preview. For persistent slots, MIDI and file imports use the [offline player](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble.html) and [full bench](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Compare.html).
 
 The GitHub Pages site is static. The [site builder](pages.py) verifies the release files against the [published hashes](../release/SHA256SUMS). It adds navigation, an icon and a link preview. The player runs the same WebAssembly as the offline copy. Its AudioWorklet loads from an in-memory blob to keep executable data URLs out of the hosted content policy.
 
