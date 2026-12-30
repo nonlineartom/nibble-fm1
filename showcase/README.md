@@ -37,6 +37,8 @@ The capture script accepts `cover`, `panels` or `bench` to regenerate one loop. 
 
 ## Deployment
 
-GitHub Pages publishes the root of the dedicated `gh-pages` branch. Its only contents are the generated files from `build/pages`, including `.nojekyll`. The main branch contains source, documentation, measurements, animations and the release manifest. The downloadable RC1 archive is the original offline distribution with its own local guide.
+GitHub Pages publishes the root of the dedicated `gh-pages` branch. It contains the generated files from `build/pages`, including `.nojekyll`, and the manual publishing workflow. The main branch contains source, documentation, measurements, animations and the release manifest. The downloadable RC1 archive is the original offline distribution with its own local guide.
+
+If the default Pages build stalls, a maintainer can select **Actions → Publish the existing simulator → Run workflow** and choose **gh-pages**. That manual job runs on a separate Linux ARM runner. It checks and publishes the same static files from the selected commit. It can only deploy from `gh-pages`. Keep `.github/workflows/publish-pages.yml` identical on both branches so that it appears in the main branch’s Actions menu and can run from the site branch.
 
 When publishing a different version, use a new output directory, check the project and release URLs and verify the new firmware identity in the tests. The branch contains no browser storage, project uploads, credentials or copy of LSDj.
