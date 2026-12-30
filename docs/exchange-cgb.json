@@ -1,0 +1,39 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "to_nibble": {
+    "slots": 1,
+    "working_and_saved_mismatch_bytes": [
+      16321
+    ],
+    "phrase_cells_verified": 4080,
+    "wave_bytes_verified": 4096,
+    "song_cells_verified": 1024
+  },
+  "to_lsdj": {
+    "compressed_bytes": 5641,
+    "load_mismatch_bytes": [
+      16321
+    ],
+    "payload_bytes": 32768
+  },
+  "note_registers": {
+    "PU1": {
+      "matched": 32,
+      "tested": 32
+    },
+    "PU2": {
+      "matched": 8,
+      "tested": 8
+    },
+    "WAV": {
+      "matched": 16,
+      "tested": 16
+    },
+    "NOI": {
+      "matched": 48,
+      "tested": 48
+    }
+  },
+  "differences": []
+}

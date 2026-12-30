@@ -1,0 +1,87 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+# Exercise local builds only. No device access, no cartridge required.
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+python="$cache/base/.venv/bin/python"
+export NODE_PATH="$cache/dev/node_modules${NODE_PATH:+:$NODE_PATH}"
+case "${1:-all}" in
+    all|--quick|--headless) mode=${1:-all} ;;
+    *) echo "usage: tools/test [--quick | --headless]" >&2; exit 2 ;;
+esac
+mkdir -p build/screens build/logs
+check() {
+    name=$1; shift
+    log=build/logs/"$name".log
+    printf '%-18s' "$name"
+    if "$@" > "$log" 2>&1; then
+        echo "passed"
+    else
+        echo "FAILED   $log"
+        tail -n 25 "$log" | cut -c1-200
+        exit 1
+    fi
+}
+check engine tools/check-engine.sh
+check host-build tools/build --host
+check panel tools/check-panel.sh "${EVENTS:-50000}"
+for test in start blank perform custom columns screens stems noise reader check chance draw resync frames sweep pulsesweep width noise-pairs frameset words; do
+    check "host-$test" fm1/build/host/nibble_host "tests/$test.txt" build/screens
+done
+check calibration "$python" tests/calibration.py
+check digital-levels tools/check-gates
+check stems-host "$python" tests/stems.py --host
+check web-build tools/build --web
+check player tools/assemble
+check device node tests/device.cjs
+check interchange node tests/interchange.cjs
+check words node tests/words.cjs
+check word-keys node tests/word_keys.cjs
+check save-images node tests/saves.cjs
+check samples node tests/kits.cjs
+check wave-project node tests/keywaves.cjs
+check sweep-project node tests/pulsesweep.cjs
+check width-keys node tests/width.cjs
+check noise-keys node tests/noise_keys.cjs
+check wave-keys node tests/wave_keys.cjs
+check host-keywaves fm1/build/host/nibble_host build/keywaves/panel.txt build/screens
+check firmware tools/build
+check parse-package "$python" tests/firmware.py
+if [ "$mode" != "--headless" ]; then
+    check browser node tests/browser.cjs
+    check reader node tests/reader.cjs
+    check wave-drawing node tests/draw.cjs
+    check width-view node tests/width_view.cjs
+    check noise-view node tests/noise_view.cjs
+    check wave-view node tests/wave_view.cjs
+    check stems "$python" tests/stems.py
+    check usb-loopback node tests/transfer.cjs
+    if [ -e release/Compare.html ]; then
+        check listening node tests/compare.cjs
+        check trace-view node tests/pins.cjs
+        check notes node tests/rows.cjs
+        check blind-test node tests/scope.cjs
+        check recorded-audio node tests/recording.cjs
+        check chip-recording node tests/chipfile.cjs
+    fi
+fi
+if [ "$mode" = "all" ]; then
+    check fm1-emulator tools/check-chip
+    check usb-native "$python" tests/usb.py
+    check keybed-live "$python" tests/performance.py
+    check word-native "$python" tests/word_keys.py
+    check wave-native "$python" tests/keywaves.py
+    check sweep-native "$python" tests/pulsesweep.py
+    if [ -e release/Compare.html ]; then
+        check native-compare "$python" tests/native_compare.py --embed
+        check native-bench node tests/compare.cjs --require-board
+        check native-notes node tests/rows.cjs --native
+        check native-recording node tests/recording.cjs --native
+        check native-chip node tests/chipfile.cjs --native
+    fi
+    check stress "$python" tests/stress.py
+    check power "$python" tests/power.py --all
+    check kit-power "$python" tests/kit_power.py --all
+fi
+echo "Outputs in build/logs, build/screens and release."

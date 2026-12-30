@@ -1,0 +1,49 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MPL-2.0
+"""Pack the player in a single portable file, without a server or runtime dependencies."""
+from pathlib import Path
+from base64 import b64encode
+import os
+
+root=Path(__file__).resolve().parents[1]
+base=Path(os.environ.get('NIBBLE_CACHE',root.parent/'.cache/nibble'))/'base'
+web=root/'web'
+target=root/'release'
+target.mkdir(exist_ok=True)
+def encode(file):
+    return b64encode(file.read_bytes()).decode('ascii')
+def font(family,name,weight):
+    data=encode(base/'web/fonts'/(name+'-'+str(weight)+'.woff2'))
+    return f"@font-face{{font-family:{family};font-style:normal;font-weight:{weight};font-display:swap;src:url(data:font/woff2;base64,{data}) format('woff2')}}\n"
+css=font("Barlow","Barlow",400)+font("Barlow","Barlow",600)
+css+=font("Condensed","BarlowSemiCondensed",600)+font("Condensed","BarlowSemiCondensed",700)
+css+=(web/'style.css').read_text()
+js='\n'.join((web/(part+'.js')).read_text() for part in ['controller','panel','guide','binary','kits','files','cartridge','lsdsng','input'])
+# Use the upstream SysEx codec and client without its MIDI port discovery.
+client=(base/"web/companion/companion.js").read_text().split("// the ports of an access")[0]
+client=client.replace('import { usualName, pairs, askAll } from "../fm1ports.js";','').replace("export ","")
+assert "class Companion {" in client and "import {" not in client
+js+="\nconst NibbleCompanion=(()=>{\n"+client+"\nreturn Companion;\n})();\n"
+js+=(web/"transfer.js").read_text()
+js+='''
+const ready=boot().catch(error=>{
+    info("The offline instrument could not start. Use a current browser with WebAssembly enabled.");
+    fail(error);throw error;
+});
+'''
+page=(web/"panel.html").read_text()
+notices="Nibble. See accompanying source for MPL-2.0 terms. Built with fm1-base, felucca-bsp, Barlow.\n"
+notices+=(base/'web/fonts/OFL.txt').read_text()
+notices+="\n"+(root/'LICENSES/libLSDJ-MIT.txt').read_text()
+notices+="\nNoise register observations from SameBoy by Lior Halphon.\n"
+notices+=(root/'LICENSES/SameBoy.txt').read_text()
+notices+="\nCompanion client by Henri David and Charles Vestal, fm1-base (MPL-2.0).\n"
+notices+="Port discovery omitted. See tools/assemble for the exact source transformation.\n"
+notices+=(root/'LICENSE').read_text()
+for key,value in [("STYLE",css),("MACHINE",(web/'machine.js').read_text()),("WORKLET",(web/'worklet.js').read_text()),("SCRIPT",js)]:
+    page=page.replace('/* BUILT_'+key+' */',value)
+page=page.replace('BUILT_WASM',encode(root/'fm1/build/emu/app.wasm')).replace("BUILT_NOTICES",notices.replace("--","- -"))
+assert "BUILT_" not in page
+result=target/"Nibble.html"
+result.write_text(page)
+print(f"{result} ({result.stat().st_size:,} B)")

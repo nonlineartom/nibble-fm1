@@ -1,0 +1,74 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "boot": {
+      "bytes": 131072,
+      "sha256": "9fff3c0a7fdb7d35f95126885ab2b5a5e62c4c15984186c9f22bcdd0c0e0905a",
+      "working_area_identical": true,
+      "registers": {
+        "PU1": {
+          "matched": 32,
+          "tested": 32
+        },
+        "PU2": {
+          "matched": 8,
+          "tested": 8
+        },
+        "WAV": {
+          "matched": 16,
+          "tested": 16
+        },
+        "NOI": {
+          "matched": 48,
+          "tested": 48
+        }
+      }
+    },
+    "menu": {
+      "compressed_slots": [
+        {
+          "slot": 0,
+          "bpm": 125,
+          "first_note": 25,
+          "load_mismatch_bytes": [
+            16321
+          ]
+        },
+        {
+          "slot": 1,
+          "bpm": 110,
+          "first_note": 5,
+          "load_mismatch_bytes": [
+            16321
+          ]
+        },
+        {
+          "slot": 2,
+          "bpm": 120,
+          "first_note": 10,
+          "load_mismatch_bytes": [
+            16321
+          ]
+        },
+        {
+          "slot": 3,
+          "bpm": 130,
+          "first_note": 15,
+          "load_mismatch_bytes": [
+            16321
+          ]
+        },
+        {
+          "slot": 4,
+          "bpm": 140,
+          "first_note": 20,
+          "load_mismatch_bytes": [
+            16321
+          ]
+        }
+      ],
+      "bank_sha256": "aa28b180ed2e7995135c92a7f284754288379113a439118a5c80e0636b99f40e"
+    }
+  }
+}

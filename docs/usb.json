@@ -1,0 +1,954 @@
+[
+  {
+    "model": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "write": {
+      "channels_at_end": 2,
+      "packets": 7551,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 140,
+      "responses": 140,
+      "reconnects": 0,
+      "midi_note": 69,
+      "expected_hz": 439.83893,
+      "frequency_hz": 439.7484,
+      "other_flash_unchanged": true,
+      "bank_copies": 2,
+      "guard_pages": 10
+    },
+    "read": {
+      "channels_at_end": 2,
+      "packets": 5704,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 195,
+      "responses": 195,
+      "reconnects": 0,
+      "verified_project_bytes": 32536,
+      "verified_kit_bytes": 16392
+    },
+    "reader": {
+      "channels_at_end": 2,
+      "packets": 3581,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 4,
+      "responses": 9,
+      "speech": [
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+        "Phrase 00 Pulse 1 row 01 blank no instrument no command",
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL",
+        "C sharp 4",
+        "Instrument 00 PLUCK group 1 TYPE PULSE DUTY 25% LENGTH HOLD OUTPUT BOTH Stopped Tempo 125",
+        "DUTY 50%",
+        "Instrument 00 PLUCK group 1 TYPE PULSE DUTY 50% LENGTH HOLD OUTPUT BOTH Stopped Tempo 125"
+      ],
+      "chance": {
+        "channels_at_end": 2,
+        "packets": 7521,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 6,
+        "responses": 19,
+        "lcd": "HOP TO 02 15/16 93.8%",
+        "speech": [
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+          "B09 CHANCE NOTE X OR Y 60%",
+          "B08 CHANCE NOTE X OR Y 53.3%",
+          "B88 CHANCE NOTE X OR Y 78.2%",
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 B88 CHANCE NOTE X OR Y 78.2% Stopped Tempo 125",
+          "Phrase 02 Wave row 00 C 2 instrument 02 K12 KILL",
+          "instrument 04",
+          "KIK SUB",
+          "B12 CHANCE LEFT 6.7% RIGHT 13.3%",
+          "B08 CHANCE LEFT 0% RIGHT 53.3%",
+          "B88 CHANCE LEFT 53.3% RIGHT 53.3%",
+          "Phrase 02 Wave row 00 KIK SUB instrument 04 B88 CHANCE LEFT 53.3% RIGHT 53.3% Stopped Tempo 125",
+          "Table 00 Wave row 00 envelope C2 transpose 0 A selected no command B no command Stopped Tempo 125",
+          "A selected B00 CHANCE HOP TO 00 0/16 0%",
+          "A selected B02 CHANCE HOP TO 02 0/16 0%",
+          "A selected BF2 CHANCE HOP TO 02 15/16 93.8%",
+          "Table 00 Wave row 00 envelope C2 transpose 0 A selected BF2 CHANCE HOP TO 02 15/16 93.8% B no command Stopped Tempo 125"
+        ]
+      },
+      "resync": {
+        "channels_at_end": 2,
+        "packets": 3281,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 3,
+        "responses": 6,
+        "lcd": "DIVIDE BY 1 358.4 HZ",
+        "speech": [
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+          "R09 RETRIG",
+          "R00 RETRIG",
+          "R80 RESYNC DIVIDE BY 1 358.4 HZ",
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 R80 RESYNC DIVIDE BY 1 358.4 HZ Stopped Tempo 125"
+        ]
+      }
+    },
+    "select": {
+      "channels_at_end": 6,
+      "packets": 2728,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 1
+    },
+    "play": {
+      "channels_at_end": 6,
+      "packets": 8482,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "lag_samples": 23744,
+      "samples": 338688,
+      "left": 1.0,
+      "right": 1.0,
+      "xruns": 0,
+      "stem_mismatches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mix_gain": [
+        0.9970653,
+        0.9970654
+      ]
+    },
+    "color": {
+      "channels_at_end": 6,
+      "packets": 9202,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "xruns": 0,
+      "sha256": "92ca65063b1d19b8d65ab19912a675e4d43262a8accd59889607f83cd512bd9e"
+    },
+    "chance": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "fe05a3b78ff54996c146ec4af2b642f770a378c962afa39a7ed5989196b8c94a",
+        "transferred": 32536,
+        "changed": [
+          74459,
+          79594,
+          44377,
+          73206
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "44d7683f94e05eb4afecc274102fe38d889f56164de4f814efba900e28d8b34e"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "879c82198018a0f4c1099d7cac3cb3e4b36be9a5e4c7d7a14e6a7d61984323ad"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "450db7e2ff4938ba02c4e7941455dbb10e7c325d010cffea13b4c19f3c8f618f",
+        "transferred": 32536,
+        "changed": [
+          37042,
+          79147,
+          44377,
+          74585
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "56b31954ef9d592301f3cbfbbbe2277e2feff6b082ae5c63431ec6ca9ee8f333"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "90a03762693bc78c14c168c2c7d4a978747c5f6da36e45401f3e1b664dd77f7a"
+          }
+        ]
+      }
+    },
+    "resync": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "88d00631b9f5665d28a9e70fa0a6f5eb54bc9780c02d09880914570cfcc3faab",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "0fc3ae331b56dec1d7a251dff43380c6ce2a36e66df6e964d0360848d1b9b57f"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "0fc3ae331b56dec1d7a251dff43380c6ce2a36e66df6e964d0360848d1b9b57f"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "da736ca8b1877ed4972a32c50469a31830fac2b291945349a2f9ef279efa9dc5",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "1e22be37917c6f0929cbdc535d031c682475422afc5af7c2812f5a3ab8693a86"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "1e22be37917c6f0929cbdc535d031c682475422afc5af7c2812f5a3ab8693a86"
+          }
+        ]
+      }
+    },
+    "manual": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "58f837b9a9f1470b96ce2a879c5fb254213a65c974aa7648ef321911d13682ae",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "3627ae9142f2e4a1580fdb4031ac0c5b49989e7c606f924d443645043f635846"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "3627ae9142f2e4a1580fdb4031ac0c5b49989e7c606f924d443645043f635846"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "bce895f4895fba414a12de4e2f366918197a307da44d0da1f6fdd021b2b60ab5",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2d0cf4a4a0c2dc2ce99d9ee6f30df04575dbad8c08750db172d2e0ed8fd08c45"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2d0cf4a4a0c2dc2ce99d9ee6f30df04575dbad8c08750db172d2e0ed8fd08c45"
+          }
+        ]
+      }
+    },
+    "kit": {
+      "channels_at_end": 6,
+      "packets": 1772,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "patch": 11,
+      "midi_note": 53,
+      "lag_samples": 43072,
+      "verified_samples": 6144,
+      "mismatches": 0,
+      "xruns": 0
+    },
+    "kit_tail": {
+      "channels_at_end": 6,
+      "packets": 4532,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "patch": 11,
+      "midi_note": 67,
+      "lag_samples": 43072,
+      "verified_samples": 120320,
+      "mismatches": 0,
+      "xruns": 0
+    },
+    "clocks": {
+      "usb": {
+        "channels_at_end": 6,
+        "packets": 2232,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "tick_ms": 14,
+        "expected_two_rows_ms": 168,
+        "observed_two_rows_ms": 168.073,
+        "start_frames": [
+          61677,
+          69135,
+          61495,
+          61574
+        ],
+        "ideal_clock_start_frames": [
+          207,
+          7662,
+          25,
+          104
+        ],
+        "intrinsic_difference_samples": 228,
+        "ignored_other_port": true,
+        "stopped": true,
+        "xruns": 0
+      },
+      "trs": {
+        "channels_at_end": 6,
+        "packets": 2232,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "tick_ms": 27,
+        "expected_two_rows_ms": 324,
+        "observed_two_rows_ms": 324.15,
+        "start_frames": [
+          61646,
+          75987,
+          61464,
+          61543
+        ],
+        "ideal_clock_start_frames": [
+          207,
+          14541,
+          25,
+          104
+        ],
+        "intrinsic_difference_samples": 228,
+        "ignored_other_port": true,
+        "stopped": true,
+        "xruns": 0
+      }
+    }
+  },
+  {
+    "model": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "write": {
+      "channels_at_end": 2,
+      "packets": 7551,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 140,
+      "responses": 140,
+      "reconnects": 0,
+      "midi_note": 69,
+      "expected_hz": 439.83893,
+      "frequency_hz": 439.7484,
+      "other_flash_unchanged": true,
+      "bank_copies": 2,
+      "guard_pages": 10
+    },
+    "read": {
+      "channels_at_end": 2,
+      "packets": 5704,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 195,
+      "responses": 195,
+      "reconnects": 0,
+      "verified_project_bytes": 32536,
+      "verified_kit_bytes": 16392
+    },
+    "reader": {
+      "channels_at_end": 2,
+      "packets": 3581,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 4,
+      "responses": 9,
+      "speech": [
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+        "Phrase 00 Pulse 1 row 01 blank no instrument no command",
+        "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL",
+        "C sharp 4",
+        "Instrument 00 PLUCK group 1 TYPE PULSE DUTY 25% LENGTH HOLD OUTPUT BOTH Stopped Tempo 125",
+        "DUTY 50%",
+        "Instrument 00 PLUCK group 1 TYPE PULSE DUTY 50% LENGTH HOLD OUTPUT BOTH Stopped Tempo 125"
+      ],
+      "chance": {
+        "channels_at_end": 2,
+        "packets": 7521,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 6,
+        "responses": 19,
+        "lcd": "HOP TO 02 15/16 93.8%",
+        "speech": [
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+          "B09 CHANCE NOTE X OR Y 60%",
+          "B08 CHANCE NOTE X OR Y 53.3%",
+          "B88 CHANCE NOTE X OR Y 78.2%",
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 B88 CHANCE NOTE X OR Y 78.2% Stopped Tempo 125",
+          "Phrase 02 Wave row 00 C 2 instrument 02 K12 KILL",
+          "instrument 04",
+          "KIK SUB",
+          "B12 CHANCE LEFT 6.7% RIGHT 13.3%",
+          "B08 CHANCE LEFT 0% RIGHT 53.3%",
+          "B88 CHANCE LEFT 53.3% RIGHT 53.3%",
+          "Phrase 02 Wave row 00 KIK SUB instrument 04 B88 CHANCE LEFT 53.3% RIGHT 53.3% Stopped Tempo 125",
+          "Table 00 Wave row 00 envelope C2 transpose 0 A selected no command B no command Stopped Tempo 125",
+          "A selected B00 CHANCE HOP TO 00 0/16 0%",
+          "A selected B02 CHANCE HOP TO 02 0/16 0%",
+          "A selected BF2 CHANCE HOP TO 02 15/16 93.8%",
+          "Table 00 Wave row 00 envelope C2 transpose 0 A selected BF2 CHANCE HOP TO 02 15/16 93.8% B no command Stopped Tempo 125"
+        ]
+      },
+      "resync": {
+        "channels_at_end": 2,
+        "packets": 3281,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 3,
+        "responses": 6,
+        "lcd": "DIVIDE BY 1 358.4 HZ",
+        "speech": [
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 K09 KILL Stopped Tempo 125",
+          "R09 RETRIG",
+          "R00 RETRIG",
+          "R80 RESYNC DIVIDE BY 1 358.4 HZ",
+          "Phrase 00 Pulse 1 row 00 C 4 instrument 00 R80 RESYNC DIVIDE BY 1 358.4 HZ Stopped Tempo 125"
+        ]
+      }
+    },
+    "select": {
+      "channels_at_end": 6,
+      "packets": 2728,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 1
+    },
+    "play": {
+      "channels_at_end": 6,
+      "packets": 8482,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "lag_samples": 23744,
+      "samples": 338688,
+      "left": 1.0,
+      "right": 1.0,
+      "xruns": 0,
+      "stem_mismatches": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "mix_gain": [
+        0.9970653,
+        0.9970654
+      ]
+    },
+    "color": {
+      "channels_at_end": 6,
+      "packets": 9202,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "xruns": 0,
+      "sha256": "92ca65063b1d19b8d65ab19912a675e4d43262a8accd59889607f83cd512bd9e"
+    },
+    "chance": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "fe05a3b78ff54996c146ec4af2b642f770a378c962afa39a7ed5989196b8c94a",
+        "transferred": 32536,
+        "changed": [
+          74459,
+          79594,
+          44377,
+          73206
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "44d7683f94e05eb4afecc274102fe38d889f56164de4f814efba900e28d8b34e"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "879c82198018a0f4c1099d7cac3cb3e4b36be9a5e4c7d7a14e6a7d61984323ad"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "450db7e2ff4938ba02c4e7941455dbb10e7c325d010cffea13b4c19f3c8f618f",
+        "transferred": 32536,
+        "changed": [
+          37042,
+          79147,
+          44377,
+          74585
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "56b31954ef9d592301f3cbfbbbe2277e2feff6b082ae5c63431ec6ca9ee8f333"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "90a03762693bc78c14c168c2c7d4a978747c5f6da36e45401f3e1b664dd77f7a"
+          }
+        ]
+      }
+    },
+    "resync": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "88d00631b9f5665d28a9e70fa0a6f5eb54bc9780c02d09880914570cfcc3faab",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "0fc3ae331b56dec1d7a251dff43380c6ce2a36e66df6e964d0360848d1b9b57f"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "0fc3ae331b56dec1d7a251dff43380c6ce2a36e66df6e964d0360848d1b9b57f"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "da736ca8b1877ed4972a32c50469a31830fac2b291945349a2f9ef279efa9dc5",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "1e22be37917c6f0929cbdc535d031c682475422afc5af7c2812f5a3ab8693a86"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "1e22be37917c6f0929cbdc535d031c682475422afc5af7c2812f5a3ab8693a86"
+          }
+        ]
+      }
+    },
+    "manual": {
+      "dmg": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "58f837b9a9f1470b96ce2a879c5fb254213a65c974aa7648ef321911d13682ae",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "3627ae9142f2e4a1580fdb4031ac0c5b49989e7c606f924d443645043f635846"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "3627ae9142f2e4a1580fdb4031ac0c5b49989e7c606f924d443645043f635846"
+          }
+        ]
+      },
+      "cgb": {
+        "channels_at_end": 6,
+        "packets": 5432,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "project_sha256": "bce895f4895fba414a12de4e2f366918197a307da44d0da1f6fdd021b2b60ab5",
+        "transferred": 32536,
+        "changed": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "passes": [
+          {
+            "samples_per_track": 84480,
+            "lag": 23744,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2d0cf4a4a0c2dc2ce99d9ee6f30df04575dbad8c08750db172d2e0ed8fd08c45"
+          },
+          {
+            "samples_per_track": 84480,
+            "lag": 129600,
+            "mismatches": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "sha256": "2d0cf4a4a0c2dc2ce99d9ee6f30df04575dbad8c08750db172d2e0ed8fd08c45"
+          }
+        ]
+      }
+    },
+    "kit": {
+      "channels_at_end": 6,
+      "packets": 1772,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "patch": 11,
+      "midi_note": 53,
+      "lag_samples": 43072,
+      "verified_samples": 6144,
+      "mismatches": 0,
+      "xruns": 0
+    },
+    "kit_tail": {
+      "channels_at_end": 6,
+      "packets": 4532,
+      "empty": 0,
+      "underruns": 0,
+      "requests": 0,
+      "responses": 0,
+      "reconnects": 0,
+      "patch": 11,
+      "midi_note": 67,
+      "lag_samples": 43072,
+      "verified_samples": 120320,
+      "mismatches": 0,
+      "xruns": 0
+    },
+    "clocks": {
+      "usb": {
+        "channels_at_end": 6,
+        "packets": 2232,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "tick_ms": 14,
+        "expected_two_rows_ms": 168,
+        "observed_two_rows_ms": 168.073,
+        "start_frames": [
+          61677,
+          69135,
+          61495,
+          61574
+        ],
+        "ideal_clock_start_frames": [
+          207,
+          7662,
+          25,
+          104
+        ],
+        "intrinsic_difference_samples": 228,
+        "ignored_other_port": true,
+        "stopped": true,
+        "xruns": 0
+      },
+      "trs": {
+        "channels_at_end": 6,
+        "packets": 2232,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0,
+        "tick_ms": 27,
+        "expected_two_rows_ms": 324,
+        "observed_two_rows_ms": 324.15,
+        "start_frames": [
+          61646,
+          75987,
+          61464,
+          61543
+        ],
+        "ideal_clock_start_frames": [
+          207,
+          14541,
+          25,
+          104
+        ],
+        "intrinsic_difference_samples": 228,
+        "ignored_other_port": true,
+        "stopped": true,
+        "xruns": 0
+      }
+    }
+  }
+]

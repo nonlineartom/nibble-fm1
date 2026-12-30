@@ -1,0 +1,41 @@
+{
+  "model": "dmg",
+  "tests": {
+    "PU1 F": {
+      "cases": 256,
+      "samples": 256,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU2 F": {
+      "cases": 256,
+      "samples": 256,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU1 S": {
+      "cases": 256,
+      "samples": 256,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "Three-stage envelopes": {
+      "cases": 96,
+      "samples": 18432,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "Retrigger levels": {
+      "cases": 324,
+      "samples": 12312,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "Replacing R or starting silent": {
+      "cases": 494,
+      "samples": 15808,
+      "failed_cases": 0,
+      "examples": []
+    }
+  }
+}

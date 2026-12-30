@@ -1,0 +1,420 @@
+[
+  {
+    "model": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "simulated_ms_per_run": 2010,
+    "max_display_cpu_pct": 43,
+    "total_xruns": 0,
+    "cases": [
+      {
+        "pulse_divisor": 1,
+        "wave_divisor": 1,
+        "noise_register": 0,
+        "display_cpu_pct": 32,
+        "xruns": 0,
+        "peak": 1745
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 1,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 1111
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 2,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 990
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 3,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 1114
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 4,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 5,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 6,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 7,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 8,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 9,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 10,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 11,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 12,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 13,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 14,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 15,
+        "noise_register": 0,
+        "display_cpu_pct": 36,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 16,
+        "noise_register": 0,
+        "display_cpu_pct": 43,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 17,
+        "noise_register": 0,
+        "display_cpu_pct": 42,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 18,
+        "noise_register": 0,
+        "display_cpu_pct": 42,
+        "xruns": 0,
+        "peak": 864
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 19,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 20,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 21,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 22,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 23,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 886
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 24,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 886
+      }
+    ]
+  },
+  {
+    "model": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "simulated_ms_per_run": 2010,
+    "max_display_cpu_pct": 43,
+    "total_xruns": 0,
+    "cases": [
+      {
+        "pulse_divisor": 1,
+        "wave_divisor": 1,
+        "noise_register": 0,
+        "display_cpu_pct": 32,
+        "xruns": 0,
+        "peak": 1745
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 1,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 1111
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 2,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 990
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 3,
+        "noise_register": 0,
+        "display_cpu_pct": 33,
+        "xruns": 0,
+        "peak": 1114
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 4,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 5,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 6,
+        "noise_register": 0,
+        "display_cpu_pct": 34,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 7,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 8,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 9,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 10,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 11,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 12,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 13,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 14,
+        "noise_register": 0,
+        "display_cpu_pct": 35,
+        "xruns": 0,
+        "peak": 839
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 15,
+        "noise_register": 0,
+        "display_cpu_pct": 36,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 16,
+        "noise_register": 0,
+        "display_cpu_pct": 43,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 17,
+        "noise_register": 0,
+        "display_cpu_pct": 42,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 18,
+        "noise_register": 0,
+        "display_cpu_pct": 42,
+        "xruns": 0,
+        "peak": 864
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 19,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 20,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 21,
+        "noise_register": 0,
+        "display_cpu_pct": 41,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 22,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 862
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 23,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 886
+      },
+      {
+        "pulse_divisor": 6,
+        "wave_divisor": 24,
+        "noise_register": 0,
+        "display_cpu_pct": 40,
+        "xruns": 0,
+        "peak": 886
+      }
+    ]
+  }
+]

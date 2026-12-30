@@ -1,0 +1,29 @@
+wait 700
+turn ALGO 3
+expect channel 3
+shot noise-phrase.png
+tap ENV
+expect page 3
+expect ins 3
+expect safe 1
+turn K2 -1
+expect safe 0
+turn K2 1
+expect safe 1
+key 7 down 100
+wait 90
+expect nr43 23
+shot noise.png
+key 7 up
+tap OCT+
+tap OCT+
+tap OCT+
+tap OCT+
+wait 1260
+turn K2 -1
+expect safe 0
+key 16 down 116
+wait 95
+expect nr43 59
+shot pitched.png
+key 16 up

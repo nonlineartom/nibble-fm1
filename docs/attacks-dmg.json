@@ -1,0 +1,2933 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "plain": {
+      "cases": 15,
+      "attacks": 32,
+      "max_error_samples": 0,
+      "mean_absolute_error_samples": 0.0,
+      "p95_samples": 0.0,
+      "worst": {
+        "mask": 1,
+        "commands": "-00 -00 -00 -00",
+        "tracker": [
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "firmware": [
+          0,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      "examples": [
+        {
+          "mask": 1,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            0,
+            -1,
+            -1,
+            -1
+          ],
+          "firmware": [
+            0,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mask": 2,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            0,
+            -1,
+            -1
+          ],
+          "firmware": [
+            -1,
+            0,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mask": 3,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            0,
+            25,
+            -1,
+            -1
+          ],
+          "firmware": [
+            0,
+            25,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mask": 4,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            -1,
+            0,
+            -1
+          ],
+          "firmware": [
+            -1,
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 5,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            27,
+            -1,
+            0,
+            -1
+          ],
+          "firmware": [
+            27,
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 6,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            28,
+            0,
+            -1
+          ],
+          "firmware": [
+            -1,
+            28,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 7,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            27,
+            52,
+            0,
+            -1
+          ],
+          "firmware": [
+            27,
+            52,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 8,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            -1,
+            -1,
+            0
+          ],
+          "firmware": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        },
+        {
+          "mask": 9,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            0,
+            -1,
+            -1,
+            22
+          ],
+          "firmware": [
+            0,
+            -1,
+            -1,
+            22
+          ]
+        },
+        {
+          "mask": 10,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            0,
+            -1,
+            22
+          ],
+          "firmware": [
+            -1,
+            0,
+            -1,
+            22
+          ]
+        },
+        {
+          "mask": 11,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            0,
+            25,
+            -1,
+            47
+          ],
+          "firmware": [
+            0,
+            25,
+            -1,
+            47
+          ]
+        },
+        {
+          "mask": 12,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            -1,
+            0,
+            25
+          ],
+          "firmware": [
+            -1,
+            -1,
+            0,
+            25
+          ]
+        },
+        {
+          "mask": 13,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            27,
+            -1,
+            0,
+            49
+          ],
+          "firmware": [
+            27,
+            -1,
+            0,
+            49
+          ]
+        },
+        {
+          "mask": 14,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            -1,
+            28,
+            0,
+            50
+          ],
+          "firmware": [
+            -1,
+            28,
+            0,
+            50
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "-00 -00 -00 -00",
+          "tracker": [
+            27,
+            52,
+            0,
+            74
+          ],
+          "firmware": [
+            27,
+            52,
+            0,
+            74
+          ]
+        }
+      ]
+    },
+    "single": {
+      "cases": 48,
+      "attacks": 192,
+      "max_error_samples": 1,
+      "mean_absolute_error_samples": 0.2396,
+      "p95_samples": 1.0,
+      "worst": {
+        "mask": 15,
+        "commands": "O03 -00 -00 -00",
+        "tracker": [
+          28,
+          53,
+          0,
+          75
+        ],
+        "firmware": [
+          27,
+          53,
+          0,
+          75
+        ]
+      },
+      "examples": [
+        {
+          "mask": 15,
+          "commands": "K09 -00 -00 -00",
+          "tracker": [
+            27,
+            59,
+            0,
+            81
+          ],
+          "firmware": [
+            27,
+            59,
+            0,
+            81
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "O03 -00 -00 -00",
+          "tracker": [
+            28,
+            53,
+            0,
+            75
+          ],
+          "firmware": [
+            27,
+            53,
+            0,
+            75
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "C35 -00 -00 -00",
+          "tracker": [
+            27,
+            55,
+            0,
+            77
+          ],
+          "firmware": [
+            27,
+            55,
+            0,
+            77
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "V42 -00 -00 -00",
+          "tracker": [
+            27,
+            63,
+            0,
+            106
+          ],
+          "firmware": [
+            27,
+            63,
+            0,
+            106
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "P03 -00 -00 -00",
+          "tracker": [
+            28,
+            61,
+            0,
+            104
+          ],
+          "firmware": [
+            27,
+            61,
+            0,
+            103
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "S80 -00 -00 -00",
+          "tracker": [
+            27,
+            59,
+            0,
+            81
+          ],
+          "firmware": [
+            27,
+            59,
+            0,
+            81
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "E92 -00 -00 -00",
+          "tracker": [
+            30,
+            65,
+            0,
+            98
+          ],
+          "firmware": [
+            30,
+            64,
+            0,
+            97
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "W02 -00 -00 -00",
+          "tracker": [
+            27,
+            55,
+            0,
+            77
+          ],
+          "firmware": [
+            27,
+            56,
+            0,
+            78
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "F06 -00 -00 -00",
+          "tracker": [
+            27,
+            56,
+            0,
+            78
+          ],
+          "firmware": [
+            28,
+            56,
+            0,
+            78
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "M77 -00 -00 -00",
+          "tracker": [
+            28,
+            57,
+            0,
+            79
+          ],
+          "firmware": [
+            27,
+            57,
+            0,
+            78
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "G00 -00 -00 -00",
+          "tracker": [
+            27,
+            54,
+            0,
+            76
+          ],
+          "firmware": [
+            27,
+            55,
+            0,
+            76
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "T7D -00 -00 -00",
+          "tracker": [
+            27,
+            64,
+            0,
+            97
+          ],
+          "firmware": [
+            27,
+            64,
+            0,
+            97
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "-00 K09 -00 -00",
+          "tracker": [
+            28,
+            53,
+            0,
+            81
+          ],
+          "firmware": [
+            27,
+            52,
+            0,
+            81
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "-00 O03 -00 -00",
+          "tracker": [
+            27,
+            52,
+            0,
+            74
+          ],
+          "firmware": [
+            27,
+            52,
+            0,
+            75
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "-00 C35 -00 -00",
+          "tracker": [
+            27,
+            52,
+            0,
+            77
+          ],
+          "firmware": [
+            27,
+            52,
+            0,
+            77
+          ]
+        }
+      ]
+    },
+    "multiple": {
+      "cases": 44,
+      "attacks": 112,
+      "max_error_samples": 1,
+      "mean_absolute_error_samples": 0.1339,
+      "p95_samples": 1.0,
+      "worst": {
+        "mask": 6,
+        "commands": "K09 C35 W02 E72",
+        "tracker": [
+          -1,
+          32,
+          0,
+          -1
+        ],
+        "firmware": [
+          -1,
+          33,
+          0,
+          -1
+        ]
+      },
+      "examples": [
+        {
+          "mask": 3,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            0,
+            32,
+            -1,
+            -1
+          ],
+          "firmware": [
+            0,
+            32,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mask": 5,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            32,
+            -1,
+            0,
+            -1
+          ],
+          "firmware": [
+            32,
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 6,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            -1,
+            32,
+            0,
+            -1
+          ],
+          "firmware": [
+            -1,
+            33,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 7,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            32,
+            64,
+            0,
+            -1
+          ],
+          "firmware": [
+            32,
+            64,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 9,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            0,
+            -1,
+            -1,
+            31
+          ],
+          "firmware": [
+            0,
+            -1,
+            -1,
+            31
+          ]
+        },
+        {
+          "mask": 10,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            -1,
+            0,
+            -1,
+            27
+          ],
+          "firmware": [
+            -1,
+            0,
+            -1,
+            27
+          ]
+        },
+        {
+          "mask": 11,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            0,
+            31,
+            -1,
+            59
+          ],
+          "firmware": [
+            0,
+            32,
+            -1,
+            59
+          ]
+        },
+        {
+          "mask": 12,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            -1,
+            -1,
+            0,
+            31
+          ],
+          "firmware": [
+            -1,
+            -1,
+            0,
+            32
+          ]
+        },
+        {
+          "mask": 13,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            32,
+            -1,
+            0,
+            63
+          ],
+          "firmware": [
+            32,
+            -1,
+            0,
+            63
+          ]
+        },
+        {
+          "mask": 14,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            -1,
+            33,
+            0,
+            60
+          ],
+          "firmware": [
+            -1,
+            33,
+            0,
+            60
+          ]
+        },
+        {
+          "mask": 15,
+          "commands": "K09 C35 W02 E72",
+          "tracker": [
+            31,
+            63,
+            0,
+            101
+          ],
+          "firmware": [
+            32,
+            64,
+            0,
+            102
+          ]
+        },
+        {
+          "mask": 3,
+          "commands": "C35 W02 E72 K09",
+          "tracker": [
+            0,
+            28,
+            -1,
+            -1
+          ],
+          "firmware": [
+            0,
+            28,
+            -1,
+            -1
+          ]
+        },
+        {
+          "mask": 5,
+          "commands": "C35 W02 E72 K09",
+          "tracker": [
+            27,
+            -1,
+            0,
+            -1
+          ],
+          "firmware": [
+            27,
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 6,
+          "commands": "C35 W02 E72 K09",
+          "tracker": [
+            -1,
+            28,
+            0,
+            -1
+          ],
+          "firmware": [
+            -1,
+            28,
+            0,
+            -1
+          ]
+        },
+        {
+          "mask": 7,
+          "commands": "C35 W02 E72 K09",
+          "tracker": [
+            28,
+            56,
+            0,
+            -1
+          ],
+          "firmware": [
+            27,
+            55,
+            0,
+            -1
+          ]
+        }
+      ]
+    },
+    "rapid": {
+      "cases": 96,
+      "triggers": 2976,
+      "mean_spectral_cosine": 0.995125,
+      "min_spectral_cosine": 0.964114,
+      "median_correlation": 0.983251,
+      "worst_level_db": 0.1304,
+      "signals": [
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99995,
+          "db": -0.0248,
+          "correlation": 0.997065,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999633,
+          "db": -0.0204,
+          "correlation": 0.997357,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99946,
+          "db": -0.0272,
+          "correlation": 0.995655,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998915,
+          "db": 0.023,
+          "correlation": 0.990227,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999835,
+          "db": -0.0809,
+          "correlation": 0.986035,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999573,
+          "db": -0.018,
+          "correlation": 0.995251,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999373,
+          "db": -0.018,
+          "correlation": 0.995602,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998932,
+          "db": 0.0215,
+          "correlation": 0.993068,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999372,
+          "db": -0.1064,
+          "correlation": 0.983369,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999139,
+          "db": -0.0122,
+          "correlation": 0.995689,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999324,
+          "db": -0.0146,
+          "correlation": 0.996264,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99901,
+          "db": 0.0233,
+          "correlation": 0.993489,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999083,
+          "db": -0.1077,
+          "correlation": 0.980078,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99901,
+          "db": -0.0117,
+          "correlation": 0.993933,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999224,
+          "db": -0.012,
+          "correlation": 0.994099,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998869,
+          "db": 0.0276,
+          "correlation": 0.989062,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998675,
+          "db": -0.098,
+          "correlation": 0.970468,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998267,
+          "db": -0.0033,
+          "correlation": 0.989226,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998649,
+          "db": -0.0081,
+          "correlation": 0.993264,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999189,
+          "db": 0.0259,
+          "correlation": 0.991776,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99828,
+          "db": -0.1022,
+          "correlation": 0.974174,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998766,
+          "db": -0.0144,
+          "correlation": 0.991881,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998848,
+          "db": -0.0103,
+          "correlation": 0.993045,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998139,
+          "db": 0.0273,
+          "correlation": 0.986688,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997555,
+          "db": -0.1135,
+          "correlation": 0.964739,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998232,
+          "db": -0.0087,
+          "correlation": 0.984576,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998664,
+          "db": -0.0081,
+          "correlation": 0.985871,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998094,
+          "db": 0.0283,
+          "correlation": 0.979259,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.984603,
+          "db": -0.1003,
+          "correlation": 0.050219,
+          "lag": 0
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.990125,
+          "db": -0.0221,
+          "correlation": 0.056236,
+          "lag": 0
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.995144,
+          "db": -0.0088,
+          "correlation": 0.146421,
+          "lag": 0
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.98966,
+          "db": 0.0161,
+          "correlation": 0.062281,
+          "lag": 0
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.994827,
+          "db": -0.0981,
+          "correlation": 0.952895,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997223,
+          "db": -0.0155,
+          "correlation": 0.979301,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997663,
+          "db": -0.0074,
+          "correlation": 0.982211,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.996555,
+          "db": 0.0256,
+          "correlation": 0.969404,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.978522,
+          "db": -0.1,
+          "correlation": 0.160825,
+          "lag": 20
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.98777,
+          "db": -0.0123,
+          "correlation": 0.16978,
+          "lag": 19
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.990541,
+          "db": -0.0059,
+          "correlation": 0.234903,
+          "lag": 43
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.987087,
+          "db": 0.0277,
+          "correlation": 0.172346,
+          "lag": 20
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.970149,
+          "db": -0.0974,
+          "correlation": 0.153249,
+          "lag": 17
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.982505,
+          "db": -0.0154,
+          "correlation": 0.192562,
+          "lag": 36
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.987859,
+          "db": -0.0066,
+          "correlation": 0.206308,
+          "lag": 36
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.98247,
+          "db": 0.0265,
+          "correlation": 0.191703,
+          "lag": 17
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.98336,
+          "db": -0.074,
+          "correlation": 0.12698,
+          "lag": 36
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.992103,
+          "db": -0.0013,
+          "correlation": 0.147846,
+          "lag": 35
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.993908,
+          "db": 0.0057,
+          "correlation": 0.300181,
+          "lag": 4
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.991176,
+          "db": 0.0437,
+          "correlation": 0.150623,
+          "lag": 4
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999588,
+          "db": -0.1304,
+          "correlation": 0.983133,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999641,
+          "db": -0.0211,
+          "correlation": 0.997104,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999473,
+          "db": -0.0273,
+          "correlation": 0.995679,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998917,
+          "db": 0.0221,
+          "correlation": 0.990642,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99985,
+          "db": -0.0806,
+          "correlation": 0.988511,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999589,
+          "db": -0.0186,
+          "correlation": 0.997259,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999399,
+          "db": -0.0179,
+          "correlation": 0.996729,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998951,
+          "db": 0.021,
+          "correlation": 0.993363,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999478,
+          "db": -0.1062,
+          "correlation": 0.984242,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999204,
+          "db": -0.0126,
+          "correlation": 0.996243,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999372,
+          "db": -0.0146,
+          "correlation": 0.996567,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999077,
+          "db": 0.0231,
+          "correlation": 0.993828,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999245,
+          "db": -0.1075,
+          "correlation": 0.981575,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999099,
+          "db": -0.0121,
+          "correlation": 0.995147,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999289,
+          "db": -0.012,
+          "correlation": 0.995545,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998957,
+          "db": 0.0271,
+          "correlation": 0.991763,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99889,
+          "db": -0.098,
+          "correlation": 0.978505,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998398,
+          "db": -0.0033,
+          "correlation": 0.991755,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998742,
+          "db": -0.0081,
+          "correlation": 0.99284,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.999339,
+          "db": 0.0261,
+          "correlation": 0.990769,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998585,
+          "db": -0.102,
+          "correlation": 0.971322,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99897,
+          "db": -0.0153,
+          "correlation": 0.989865,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998988,
+          "db": -0.0105,
+          "correlation": 0.991592,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998317,
+          "db": 0.0267,
+          "correlation": 0.98554,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998013,
+          "db": -0.1138,
+          "correlation": 0.965076,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998478,
+          "db": -0.0091,
+          "correlation": 0.986715,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998855,
+          "db": -0.0081,
+          "correlation": 0.986327,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998338,
+          "db": 0.028,
+          "correlation": 0.980816,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997658,
+          "db": -0.0936,
+          "correlation": 0.957969,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998598,
+          "db": -0.0156,
+          "correlation": 0.983527,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998742,
+          "db": -0.0086,
+          "correlation": 0.98757,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99787,
+          "db": 0.0232,
+          "correlation": 0.981694,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.995818,
+          "db": -0.0978,
+          "correlation": 0.947322,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997745,
+          "db": -0.0157,
+          "correlation": 0.978242,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.998063,
+          "db": -0.0074,
+          "correlation": 0.983893,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.997084,
+          "db": 0.025,
+          "correlation": 0.976151,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.982411,
+          "db": -0.0992,
+          "correlation": 0.16412,
+          "lag": 17
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.989846,
+          "db": -0.013,
+          "correlation": 0.171255,
+          "lag": 16
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.99225,
+          "db": -0.0057,
+          "correlation": 0.310782,
+          "lag": 10
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.989223,
+          "db": 0.0267,
+          "correlation": 0.174,
+          "lag": 16
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.964114,
+          "db": -0.0969,
+          "correlation": 0.077932,
+          "lag": 31
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.979199,
+          "db": -0.0152,
+          "correlation": 0.115169,
+          "lag": 12
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.985255,
+          "db": -0.0069,
+          "correlation": 0.112692,
+          "lag": 34
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.979313,
+          "db": 0.0269,
+          "correlation": 0.118552,
+          "lag": 12
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 0,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.988537,
+          "db": -0.0751,
+          "correlation": 0.351452,
+          "lag": 13
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 1,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.994467,
+          "db": -0.0018,
+          "correlation": 0.539294,
+          "lag": 34
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 2,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.995643,
+          "db": 0.0062,
+          "correlation": 0.665311,
+          "lag": 34
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 3,
+          "groove": 1,
+          "triggers": 31,
+          "cosine": 0.993835,
+          "db": 0.0418,
+          "correlation": 0.539343,
+          "lag": 34
+        }
+      ]
+    },
+    "normal": {
+      "cases": 96,
+      "triggers": 576,
+      "mean_spectral_cosine": 0.999423,
+      "min_spectral_cosine": 0.996235,
+      "median_correlation": 0.984976,
+      "worst_level_db": 0.0564,
+      "signals": [
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.9999,
+          "db": -0.0225,
+          "correlation": 0.997656,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999926,
+          "db": -0.0256,
+          "correlation": 0.997833,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999915,
+          "db": -0.024,
+          "correlation": 0.997394,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 1,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999646,
+          "db": 0.0263,
+          "correlation": 0.988542,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999983,
+          "db": -0.0235,
+          "correlation": 0.994083,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999946,
+          "db": -0.0215,
+          "correlation": 0.996834,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999883,
+          "db": -0.0298,
+          "correlation": 0.99487,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 7,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999805,
+          "db": 0.0291,
+          "correlation": 0.987352,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999959,
+          "db": -0.0248,
+          "correlation": 0.995718,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999934,
+          "db": -0.0229,
+          "correlation": 0.997105,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999859,
+          "db": -0.0235,
+          "correlation": 0.994905,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 13,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999635,
+          "db": 0.0336,
+          "correlation": 0.989371,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999871,
+          "db": -0.0207,
+          "correlation": 0.992732,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999912,
+          "db": -0.0208,
+          "correlation": 0.994427,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999863,
+          "db": -0.0144,
+          "correlation": 0.99312,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 19,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999715,
+          "db": 0.0352,
+          "correlation": 0.984834,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999842,
+          "db": -0.0197,
+          "correlation": 0.986853,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999902,
+          "db": -0.0196,
+          "correlation": 0.995005,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999848,
+          "db": -0.0126,
+          "correlation": 0.993973,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 25,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999598,
+          "db": 0.0359,
+          "correlation": 0.987244,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999822,
+          "db": -0.0203,
+          "correlation": 0.989929,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999891,
+          "db": -0.0193,
+          "correlation": 0.993286,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999817,
+          "db": -0.0094,
+          "correlation": 0.99263,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 30,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999583,
+          "db": 0.0365,
+          "correlation": 0.98373,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999845,
+          "db": -0.0224,
+          "correlation": 0.977453,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999825,
+          "db": -0.0184,
+          "correlation": 0.98332,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999817,
+          "db": -0.0082,
+          "correlation": 0.986966,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 34,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999599,
+          "db": 0.0365,
+          "correlation": 0.980805,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999815,
+          "db": -0.0195,
+          "correlation": 0.984026,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999879,
+          "db": -0.018,
+          "correlation": 0.990229,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999831,
+          "db": -0.0076,
+          "correlation": 0.991041,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 37,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999503,
+          "db": 0.0372,
+          "correlation": 0.983942,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.9997,
+          "db": -0.0208,
+          "correlation": 0.971419,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999646,
+          "db": -0.0157,
+          "correlation": 0.980168,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999688,
+          "db": -0.0052,
+          "correlation": 0.98062,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 46,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999586,
+          "db": 0.0375,
+          "correlation": 0.965267,
+          "lag": 1
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999486,
+          "db": -0.0184,
+          "correlation": 0.897149,
+          "lag": 31
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99959,
+          "db": -0.0147,
+          "correlation": 0.949854,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999637,
+          "db": -0.0035,
+          "correlation": 0.966781,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 55,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999382,
+          "db": 0.04,
+          "correlation": 0.964924,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.997158,
+          "db": -0.0163,
+          "correlation": 0.488944,
+          "lag": 2
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998217,
+          "db": -0.0175,
+          "correlation": 0.704938,
+          "lag": 42
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998646,
+          "db": -0.0044,
+          "correlation": 0.777415,
+          "lag": 42
+        },
+        {
+          "ch": 0,
+          "note": 62,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.997891,
+          "db": 0.0384,
+          "correlation": 0.693776,
+          "lag": 42
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.996995,
+          "db": 0.0132,
+          "correlation": 0.627216,
+          "lag": 21
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99843,
+          "db": -0.0034,
+          "correlation": 0.799711,
+          "lag": 10
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998689,
+          "db": 0.0099,
+          "correlation": 0.856682,
+          "lag": 10
+        },
+        {
+          "ch": 0,
+          "note": 73,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998127,
+          "db": 0.0563,
+          "correlation": 0.798981,
+          "lag": 10
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999874,
+          "db": -0.0219,
+          "correlation": 0.997259,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999913,
+          "db": -0.0254,
+          "correlation": 0.997849,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999908,
+          "db": -0.0239,
+          "correlation": 0.997649,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 1,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999622,
+          "db": 0.0263,
+          "correlation": 0.989349,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999961,
+          "db": -0.0234,
+          "correlation": 0.996565,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999928,
+          "db": -0.0215,
+          "correlation": 0.997671,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999872,
+          "db": -0.0298,
+          "correlation": 0.995098,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 7,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99979,
+          "db": 0.0286,
+          "correlation": 0.986715,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999921,
+          "db": -0.0247,
+          "correlation": 0.994272,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999913,
+          "db": -0.0231,
+          "correlation": 0.996082,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999841,
+          "db": -0.0234,
+          "correlation": 0.994089,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 13,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999611,
+          "db": 0.0334,
+          "correlation": 0.98823,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99979,
+          "db": -0.02,
+          "correlation": 0.990854,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999867,
+          "db": -0.0205,
+          "correlation": 0.993931,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999836,
+          "db": -0.0144,
+          "correlation": 0.993375,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 19,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99967,
+          "db": 0.0354,
+          "correlation": 0.985117,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999736,
+          "db": -0.0189,
+          "correlation": 0.983477,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999836,
+          "db": -0.0193,
+          "correlation": 0.989388,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999804,
+          "db": -0.0126,
+          "correlation": 0.989296,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 25,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999536,
+          "db": 0.0364,
+          "correlation": 0.981435,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999689,
+          "db": -0.0204,
+          "correlation": 0.976204,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999811,
+          "db": -0.0194,
+          "correlation": 0.985605,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999756,
+          "db": -0.0094,
+          "correlation": 0.987539,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 30,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999511,
+          "db": 0.0363,
+          "correlation": 0.978376,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999646,
+          "db": -0.0224,
+          "correlation": 0.969891,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999719,
+          "db": -0.0186,
+          "correlation": 0.981884,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999737,
+          "db": -0.0082,
+          "correlation": 0.989378,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 34,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999491,
+          "db": 0.0364,
+          "correlation": 0.981929,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999582,
+          "db": -0.0196,
+          "correlation": 0.978038,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999738,
+          "db": -0.0183,
+          "correlation": 0.987158,
+          "lag": 1
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999724,
+          "db": -0.0082,
+          "correlation": 0.988663,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 37,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999386,
+          "db": 0.037,
+          "correlation": 0.981948,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999292,
+          "db": -0.0208,
+          "correlation": 0.966846,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999432,
+          "db": -0.0157,
+          "correlation": 0.980361,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99953,
+          "db": -0.0052,
+          "correlation": 0.983663,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 46,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999355,
+          "db": 0.0372,
+          "correlation": 0.974429,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998823,
+          "db": -0.0184,
+          "correlation": 0.935405,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999223,
+          "db": -0.015,
+          "correlation": 0.964276,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999347,
+          "db": -0.0035,
+          "correlation": 0.970052,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 55,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.999014,
+          "db": 0.0397,
+          "correlation": 0.955234,
+          "lag": 2
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.997578,
+          "db": -0.0163,
+          "correlation": 0.543502,
+          "lag": 42
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998524,
+          "db": -0.0179,
+          "correlation": 0.744283,
+          "lag": 42
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998829,
+          "db": -0.0044,
+          "correlation": 0.807673,
+          "lag": 42
+        },
+        {
+          "ch": 1,
+          "note": 62,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998164,
+          "db": 0.0383,
+          "correlation": 0.739728,
+          "lag": 42
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 0,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.996235,
+          "db": 0.0131,
+          "correlation": 0.67641,
+          "lag": 0
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 1,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.99802,
+          "db": -0.0034,
+          "correlation": 0.840042,
+          "lag": 0
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 2,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.998426,
+          "db": 0.0098,
+          "correlation": 0.882179,
+          "lag": 0
+        },
+        {
+          "ch": 1,
+          "note": 73,
+          "duty": 3,
+          "groove": 6,
+          "triggers": 6,
+          "cosine": 0.997731,
+          "db": 0.0564,
+          "correlation": 0.833569,
+          "lag": 0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "E PU1": {
+      "cases": 256,
+      "stable_steps": 2808,
+      "reference_intermediate_changes": 342,
+      "max_error_samples": 3,
+      "mean_error_samples": 1.0741,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "E PU2": {
+      "cases": 256,
+      "stable_steps": 2808,
+      "reference_intermediate_changes": 395,
+      "max_error_samples": 3,
+      "mean_error_samples": 0.4163,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "E NOI": {
+      "cases": 256,
+      "stable_steps": 2808,
+      "reference_intermediate_changes": 638,
+      "max_error_samples": 3,
+      "mean_error_samples": 0.5096,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "Instrument PU1": {
+      "cases": 256,
+      "stable_steps": 3414,
+      "reference_intermediate_changes": 896,
+      "max_error_samples": 4,
+      "mean_error_samples": 1.1424,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "Instrument PU2": {
+      "cases": 256,
+      "stable_steps": 3414,
+      "reference_intermediate_changes": 793,
+      "max_error_samples": 4,
+      "mean_error_samples": 1.29,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "Instrument NOI": {
+      "cases": 256,
+      "stable_steps": 3414,
+      "reference_intermediate_changes": 964,
+      "max_error_samples": 3,
+      "mean_error_samples": 0.5721,
+      "failed_cases": 0,
+      "failures": []
+    }
+  }
+}

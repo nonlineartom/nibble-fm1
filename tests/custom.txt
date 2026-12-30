@@ -1,0 +1,21 @@
+# The custom oscillator takes one shape from the F bank. Editing its
+# source should redraw all 16 waves and return to the destination bank.
+wait 500
+tap FX
+expect page 6
+turn K1 1
+press SEL
+tap FX
+release SEL
+expect page 7
+expect wave 240
+turn K1 2
+shot source.png
+tap FX
+expect page 6
+expect wave 0
+shot custom.png
+expect dirty 1
+tap FX
+expect page 7
+expect wave 0

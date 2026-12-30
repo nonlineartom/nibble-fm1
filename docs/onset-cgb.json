@@ -1,0 +1,4964 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "cold": [
+    {
+      "lane": "PU1",
+      "duty_or_sample": 0,
+      "code": 1,
+      "early": [
+        3860.83,
+        3855.77
+      ],
+      "settled": [
+        3323.77,
+        3319.37
+      ]
+    },
+    {
+      "lane": "PU1",
+      "duty_or_sample": 2,
+      "code": 1,
+      "early": [
+        3860.83,
+        3855.77
+      ],
+      "settled": [
+        3323.77,
+        3319.37
+      ]
+    },
+    {
+      "lane": "PU2",
+      "duty_or_sample": 1,
+      "code": 1,
+      "early": [
+        3876.25,
+        3855.77
+      ],
+      "settled": [
+        3337.08,
+        3319.37
+      ]
+    },
+    {
+      "lane": "PU2",
+      "duty_or_sample": 3,
+      "code": 1,
+      "early": [
+        3876.25,
+        3855.77
+      ],
+      "settled": [
+        3337.08,
+        3319.37
+      ]
+    },
+    {
+      "lane": "WAV",
+      "duty_or_sample": 0,
+      "code": 1,
+      "early": [
+        3875.25,
+        3857.28
+      ],
+      "settled": [
+        3365.77,
+        3321.26
+      ]
+    },
+    {
+      "lane": "WAV",
+      "duty_or_sample": 8,
+      "code": 1,
+      "early": [
+        3874.25,
+        3855.77
+      ],
+      "settled": [
+        -675.46,
+        -712.8
+      ]
+    },
+    {
+      "lane": "WAV",
+      "duty_or_sample": 15,
+      "code": 1,
+      "early": [
+        3873.67,
+        3855.77
+      ],
+      "settled": [
+        -4211.54,
+        -4244.16
+      ]
+    },
+    {
+      "lane": "NOI",
+      "duty_or_sample": 0,
+      "code": 21,
+      "early": [
+        3876.25,
+        3855.77
+      ],
+      "settled": [
+        3337.08,
+        3319.37
+      ]
+    }
+  ],
+  "summary": {
+    "pulse": {
+      "cases": 224,
+      "mean_abs_db": 0.02256,
+      "worst_abs_db": 0.0449,
+      "earliest": -2,
+      "latest": 3,
+      "raw": 0.688972,
+      "fixed": 0.724665,
+      "spectrum": 0.999917,
+      "error_rms": 1417.472094
+    },
+    "noise": {
+      "cases": 60,
+      "mean_abs_db": 0.03734,
+      "worst_abs_db": 0.1567,
+      "earliest": -2,
+      "latest": 4,
+      "raw": 0.676055,
+      "fixed": 0.608682,
+      "spectrum": 0.998267,
+      "error_rms": 1281.184
+    }
+  },
+  "trials": [
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0314,
+      "raw": 0.961732,
+      "fixed": 0.972165,
+      "spectrum": 0.999935,
+      "error_rms": 327.771
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0234,
+      "raw": 0.958736,
+      "fixed": 0.971999,
+      "spectrum": 0.999955,
+      "error_rms": 638.765
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0222,
+      "raw": 0.97784,
+      "fixed": 0.984851,
+      "spectrum": 0.999968,
+      "error_rms": 300.481
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.023,
+      "raw": 0.970578,
+      "fixed": 0.979145,
+      "spectrum": 0.999962,
+      "error_rms": 680.396
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0234,
+      "raw": 0.983009,
+      "fixed": 0.988544,
+      "spectrum": 0.999994,
+      "error_rms": 293.24
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0241,
+      "raw": 0.977257,
+      "fixed": 0.983805,
+      "spectrum": 0.999991,
+      "error_rms": 685.033
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0449,
+      "raw": 0.967342,
+      "fixed": 0.975535,
+      "spectrum": 0.999955,
+      "error_rms": 413.211
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 1,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0315,
+      "raw": 0.970977,
+      "fixed": 0.979825,
+      "spectrum": 0.999968,
+      "error_rms": 812.711
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0229,
+      "raw": 0.928046,
+      "fixed": 0.94948,
+      "spectrum": 0.999993,
+      "error_rms": 495.825
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0254,
+      "raw": 0.900509,
+      "fixed": 0.927417,
+      "spectrum": 0.999993,
+      "error_rms": 1112.869
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0157,
+      "raw": 0.955902,
+      "fixed": 0.969586,
+      "spectrum": 0.999995,
+      "error_rms": 482.217
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0122,
+      "raw": 0.958749,
+      "fixed": 0.973328,
+      "spectrum": 0.999996,
+      "error_rms": 930.118
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0237,
+      "raw": 0.965197,
+      "fixed": 0.976074,
+      "spectrum": 0.999997,
+      "error_rms": 480.175
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0235,
+      "raw": 0.955853,
+      "fixed": 0.967953,
+      "spectrum": 0.999997,
+      "error_rms": 1105.846
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0313,
+      "raw": 0.943503,
+      "fixed": 0.959304,
+      "spectrum": 0.999997,
+      "error_rms": 560.849
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 13,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0166,
+      "raw": 0.936249,
+      "fixed": 0.952077,
+      "spectrum": 0.999997,
+      "error_rms": 1256.911
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0328,
+      "raw": 0.881605,
+      "fixed": 0.915723,
+      "spectrum": 0.999989,
+      "error_rms": 639.891
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.023,
+      "raw": 0.879738,
+      "fixed": 0.919882,
+      "spectrum": 0.999991,
+      "error_rms": 1234.078
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0247,
+      "raw": 0.923605,
+      "fixed": 0.946147,
+      "spectrum": 0.999994,
+      "error_rms": 631.929
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0245,
+      "raw": 0.904055,
+      "fixed": 0.929459,
+      "spectrum": 0.999993,
+      "error_rms": 1420.75
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0286,
+      "raw": 0.931833,
+      "fixed": 0.949452,
+      "spectrum": 0.999994,
+      "error_rms": 708.446
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0213,
+      "raw": 0.93494,
+      "fixed": 0.954362,
+      "spectrum": 0.999995,
+      "error_rms": 1426.525
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0351,
+      "raw": 0.933099,
+      "fixed": 0.956185,
+      "spectrum": 0.999994,
+      "error_rms": 593.037
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 21,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0292,
+      "raw": 0.920637,
+      "fixed": 0.945887,
+      "spectrum": 0.999995,
+      "error_rms": 1365.778
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0338,
+      "raw": 0.732678,
+      "fixed": 0.805455,
+      "spectrum": 0.999987,
+      "error_rms": 1008.299
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0246,
+      "raw": 0.725086,
+      "fixed": 0.814226,
+      "spectrum": 0.999989,
+      "error_rms": 1964.245
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0259,
+      "raw": 0.85176,
+      "fixed": 0.898924,
+      "spectrum": 0.99999,
+      "error_rms": 925.454
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.024,
+      "raw": 0.812924,
+      "fixed": 0.86773,
+      "spectrum": 0.99999,
+      "error_rms": 2096.359
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0261,
+      "raw": 0.887847,
+      "fixed": 0.924596,
+      "spectrum": 0.99999,
+      "error_rms": 901.733
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0224,
+      "raw": 0.856917,
+      "fixed": 0.898214,
+      "spectrum": 0.999991,
+      "error_rms": 2112.931
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0446,
+      "raw": 0.795387,
+      "fixed": 0.847105,
+      "spectrum": 0.999988,
+      "error_rms": 1065.336
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 34,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0304,
+      "raw": 0.823102,
+      "fixed": 0.877313,
+      "spectrum": 0.999991,
+      "error_rms": 2094.543
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0219,
+      "raw": 0.524301,
+      "fixed": 0.667818,
+      "spectrum": 0.999977,
+      "error_rms": 1334.209
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0267,
+      "raw": 0.354131,
+      "fixed": 0.53239,
+      "spectrum": 0.99998,
+      "error_rms": 2987.623
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0303,
+      "raw": 0.707334,
+      "fixed": 0.798746,
+      "spectrum": 0.999982,
+      "error_rms": 1292.993
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0229,
+      "raw": 0.733967,
+      "fixed": 0.828364,
+      "spectrum": 0.999982,
+      "error_rms": 2489.556
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0271,
+      "raw": 0.768505,
+      "fixed": 0.841158,
+      "spectrum": 0.999988,
+      "error_rms": 1305.391
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0213,
+      "raw": 0.714324,
+      "fixed": 0.792753,
+      "spectrum": 0.999988,
+      "error_rms": 3015.587
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0431,
+      "raw": 0.641524,
+      "fixed": 0.742959,
+      "spectrum": 0.999979,
+      "error_rms": 1390.729
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 45,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0313,
+      "raw": 0.597009,
+      "fixed": 0.698409,
+      "spectrum": 0.999983,
+      "error_rms": 3118.557
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0259,
+      "raw": 0.131784,
+      "fixed": 0.118546,
+      "spectrum": 0.999953,
+      "error_rms": 1779.391
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0181,
+      "raw": -0.103983,
+      "fixed": -0.050313,
+      "spectrum": 0.999958,
+      "error_rms": 3829.66
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.021,
+      "raw": -0.047713,
+      "fixed": 0.27218,
+      "spectrum": 0.999974,
+      "error_rms": 2430.779
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0209,
+      "raw": -0.270977,
+      "fixed": 0.049766,
+      "spectrum": 0.999977,
+      "error_rms": 5405.534
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0261,
+      "raw": 0.081524,
+      "fixed": 0.316998,
+      "spectrum": 0.999979,
+      "error_rms": 2558.743
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0207,
+      "raw": 0.138566,
+      "fixed": 0.399819,
+      "spectrum": 0.999982,
+      "error_rms": 5160.087
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0328,
+      "raw": 0.118155,
+      "fixed": 0.426645,
+      "spectrum": 0.999975,
+      "error_rms": 2152.819
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 65,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0278,
+      "raw": -0.056875,
+      "fixed": 0.294045,
+      "spectrum": 0.999977,
+      "error_rms": 4977.764
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0147,
+      "raw": 0.065575,
+      "fixed": 0.314705,
+      "spectrum": 0.998905,
+      "error_rms": 1513.674
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": 0.002,
+      "raw": -0.397079,
+      "fixed": -0.03301,
+      "spectrum": 0.998874,
+      "error_rms": 3305.412
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0133,
+      "raw": -0.176028,
+      "fixed": -0.239171,
+      "spectrum": 0.999738,
+      "error_rms": 2425.546
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0068,
+      "raw": -0.429622,
+      "fixed": -0.331756,
+      "spectrum": 0.999737,
+      "error_rms": 5357.545
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.019,
+      "raw": -0.831754,
+      "fixed": -0.550637,
+      "spectrum": 0.999656,
+      "error_rms": 3362.636
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0134,
+      "raw": -0.667562,
+      "fixed": -0.951099,
+      "spectrum": 0.999652,
+      "error_rms": 6654.985
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0198,
+      "raw": -0.38446,
+      "fixed": -0.253503,
+      "spectrum": 0.999733,
+      "error_rms": 2524.372
+    },
+    {
+      "lane": "PU1",
+      "other": "WAV",
+      "code": 83,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0119,
+      "raw": -0.366462,
+      "fixed": -0.350204,
+      "spectrum": 0.999735,
+      "error_rms": 5285.87
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0303,
+      "raw": 0.977188,
+      "fixed": 0.986792,
+      "spectrum": 0.999974,
+      "error_rms": 253.322
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0258,
+      "raw": 0.966403,
+      "fixed": 0.978745,
+      "spectrum": 0.999968,
+      "error_rms": 576.945
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0214,
+      "raw": 0.98624,
+      "fixed": 0.993265,
+      "spectrum": 0.999986,
+      "error_rms": 236.592
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0247,
+      "raw": 0.980918,
+      "fixed": 0.988682,
+      "spectrum": 0.999982,
+      "error_rms": 548.204
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0225,
+      "raw": 0.991474,
+      "fixed": 0.997715,
+      "spectrum": 0.999998,
+      "error_rms": 207.487
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0241,
+      "raw": 0.988224,
+      "fixed": 0.99484,
+      "spectrum": 0.999997,
+      "error_rms": 492.011
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0367,
+      "raw": 0.980881,
+      "fixed": 0.988507,
+      "spectrum": 0.999982,
+      "error_rms": 316.407
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 1,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0279,
+      "raw": 0.98487,
+      "fixed": 0.994109,
+      "spectrum": 0.99999,
+      "error_rms": 587.909
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0217,
+      "raw": 0.952602,
+      "fixed": 0.972136,
+      "spectrum": 0.999994,
+      "error_rms": 402.236
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0248,
+      "raw": 0.935596,
+      "fixed": 0.95995,
+      "spectrum": 0.999995,
+      "error_rms": 895.677
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0208,
+      "raw": 0.977493,
+      "fixed": 0.992178,
+      "spectrum": 0.999997,
+      "error_rms": 344.866
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0156,
+      "raw": 0.967518,
+      "fixed": 0.982721,
+      "spectrum": 0.999997,
+      "error_rms": 825.196
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0271,
+      "raw": 0.973302,
+      "fixed": 0.983236,
+      "spectrum": 0.999997,
+      "error_rms": 420.796
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.023,
+      "raw": 0.977656,
+      "fixed": 0.989781,
+      "spectrum": 0.999998,
+      "error_rms": 786.754
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0284,
+      "raw": 0.965027,
+      "fixed": 0.979425,
+      "spectrum": 0.999997,
+      "error_rms": 441.48
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 13,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0203,
+      "raw": 0.973366,
+      "fixed": 0.990594,
+      "spectrum": 0.999998,
+      "error_rms": 813.333
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0318,
+      "raw": 0.939975,
+      "fixed": 0.974735,
+      "spectrum": 0.999992,
+      "error_rms": 455.518
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7752,
+        7752
+      ],
+      "db": -0.023,
+      "raw": 0.951189,
+      "fixed": 0.994555,
+      "spectrum": 0.999995,
+      "error_rms": 786.259
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0234,
+      "raw": 0.962555,
+      "fixed": 0.986124,
+      "spectrum": 0.999995,
+      "error_rms": 442.172
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0231,
+      "raw": 0.949158,
+      "fixed": 0.973729,
+      "spectrum": 0.999996,
+      "error_rms": 1033.838
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0273,
+      "raw": 0.957914,
+      "fixed": 0.974066,
+      "spectrum": 0.999995,
+      "error_rms": 556.556
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.022,
+      "raw": 0.965582,
+      "fixed": 0.985329,
+      "spectrum": 0.999997,
+      "error_rms": 1037.466
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0347,
+      "raw": 0.949301,
+      "fixed": 0.973062,
+      "spectrum": 0.999994,
+      "error_rms": 516.575
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 21,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7752,
+        7752
+      ],
+      "db": -0.0266,
+      "raw": 0.966053,
+      "fixed": 0.993584,
+      "spectrum": 0.999997,
+      "error_rms": 892.934
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0235,
+      "raw": 0.867167,
+      "fixed": 0.940704,
+      "spectrum": 0.99999,
+      "error_rms": 710.509
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0263,
+      "raw": 0.801591,
+      "fixed": 0.884988,
+      "spectrum": 0.999991,
+      "error_rms": 1668.895
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0301,
+      "raw": 0.879204,
+      "fixed": 0.922864,
+      "spectrum": 0.999991,
+      "error_rms": 836.035
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0237,
+      "raw": 0.895478,
+      "fixed": 0.948739,
+      "spectrum": 0.999993,
+      "error_rms": 1567.487
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0283,
+      "raw": 0.9212,
+      "fixed": 0.957416,
+      "spectrum": 0.999992,
+      "error_rms": 755.931
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0229,
+      "raw": 0.939345,
+      "fixed": 0.98358,
+      "spectrum": 0.999994,
+      "error_rms": 1375.58
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0333,
+      "raw": 0.896769,
+      "fixed": 0.947927,
+      "spectrum": 0.999991,
+      "error_rms": 756.521
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 34,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0281,
+      "raw": 0.876393,
+      "fixed": 0.925656,
+      "spectrum": 0.999993,
+      "error_rms": 1750.949
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0201,
+      "raw": 0.753449,
+      "fixed": 0.899645,
+      "spectrum": 0.999978,
+      "error_rms": 960.94
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0238,
+      "raw": 0.612221,
+      "fixed": 0.771577,
+      "spectrum": 0.99998,
+      "error_rms": 2314.902
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7752,
+        7752
+      ],
+      "db": -0.0233,
+      "raw": 0.88182,
+      "fixed": 0.979897,
+      "spectrum": 0.999982,
+      "error_rms": 821.188
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0237,
+      "raw": 0.830512,
+      "fixed": 0.940975,
+      "spectrum": 0.999984,
+      "error_rms": 1988.002
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0291,
+      "raw": 0.83968,
+      "fixed": 0.907365,
+      "spectrum": 0.999989,
+      "error_rms": 1086.808
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0218,
+      "raw": 0.80974,
+      "fixed": 0.880462,
+      "spectrum": 0.999991,
+      "error_rms": 2461.063
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0324,
+      "raw": 0.810252,
+      "fixed": 0.909819,
+      "spectrum": 0.999981,
+      "error_rms": 1012.479
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 45,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0276,
+      "raw": 0.771522,
+      "fixed": 0.865833,
+      "spectrum": 0.999984,
+      "error_rms": 2348.648
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0159,
+      "raw": 0.300545,
+      "fixed": 0.819882,
+      "spectrum": 0.999953,
+      "error_rms": 1596.287
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0209,
+      "raw": -0.022279,
+      "fixed": 0.528974,
+      "spectrum": 0.999958,
+      "error_rms": 3685.777
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0257,
+      "raw": 0.317374,
+      "fixed": 0.587731,
+      "spectrum": 0.999975,
+      "error_rms": 1960.487
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0205,
+      "raw": 0.421886,
+      "fixed": 0.778538,
+      "spectrum": 0.999978,
+      "error_rms": 3642.297
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0224,
+      "raw": 0.509694,
+      "fixed": 0.734743,
+      "spectrum": 0.99998,
+      "error_rms": 1866.555
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0206,
+      "raw": 0.395084,
+      "fixed": 0.625064,
+      "spectrum": 0.999982,
+      "error_rms": 4316.729
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0278,
+      "raw": 0.469961,
+      "fixed": 0.819633,
+      "spectrum": 0.999975,
+      "error_rms": 1665.888
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 65,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0259,
+      "raw": 0.313428,
+      "fixed": 0.62652,
+      "spectrum": 0.999977,
+      "error_rms": 4005.221
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0118,
+      "raw": 0.277806,
+      "fixed": 0.028382,
+      "spectrum": 0.998908,
+      "error_rms": 1331.067
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": 0.003,
+      "raw": -0.342103,
+      "fixed": 0.037526,
+      "spectrum": 0.998873,
+      "error_rms": 3243.101
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0123,
+      "raw": -0.204156,
+      "fixed": -0.150599,
+      "spectrum": 0.999736,
+      "error_rms": 2454.558
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5167,
+        5168
+      ],
+      "db": -0.0053,
+      "raw": -0.31475,
+      "fixed": -0.449902,
+      "spectrum": 0.999735,
+      "error_rms": 5137.612
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0201,
+      "raw": -0.366999,
+      "fixed": 0.548286,
+      "spectrum": 0.999656,
+      "error_rms": 2903.885
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0149,
+      "raw": -0.744021,
+      "fixed": 0.173477,
+      "spectrum": 0.999652,
+      "error_rms": 6798.795
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0154,
+      "raw": -0.389979,
+      "fixed": 0.363211,
+      "spectrum": 0.999736,
+      "error_rms": 2528.985
+    },
+    {
+      "lane": "PU1",
+      "other": "PU2",
+      "code": 83,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2583,
+        2584
+      ],
+      "db": -0.0096,
+      "raw": -0.423373,
+      "fixed": -0.059103,
+      "spectrum": 0.999737,
+      "error_rms": 5395.667
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.021,
+      "raw": 0.971019,
+      "fixed": 0.980795,
+      "spectrum": 0.99996,
+      "error_rms": 284.303
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.023,
+      "raw": 0.95721,
+      "fixed": 0.97067,
+      "spectrum": 0.999952,
+      "error_rms": 649.682
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.029,
+      "raw": 0.975604,
+      "fixed": 0.982799,
+      "spectrum": 0.999963,
+      "error_rms": 314.992
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0247,
+      "raw": 0.969365,
+      "fixed": 0.977903,
+      "spectrum": 0.99996,
+      "error_rms": 693.595
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0284,
+      "raw": 0.982439,
+      "fixed": 0.988047,
+      "spectrum": 0.999993,
+      "error_rms": 298.438
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0231,
+      "raw": 0.983823,
+      "fixed": 0.989717,
+      "spectrum": 0.999995,
+      "error_rms": 577.42
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0372,
+      "raw": 0.974988,
+      "fixed": 0.983085,
+      "spectrum": 0.999972,
+      "error_rms": 360.792
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 1,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0314,
+      "raw": 0.970409,
+      "fixed": 0.979296,
+      "spectrum": 0.999967,
+      "error_rms": 819.761
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0307,
+      "raw": 0.926349,
+      "fixed": 0.947837,
+      "spectrum": 0.999993,
+      "error_rms": 501.966
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0226,
+      "raw": 0.924503,
+      "fixed": 0.949857,
+      "spectrum": 0.999995,
+      "error_rms": 969.817
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0131,
+      "raw": 0.968817,
+      "fixed": 0.981393,
+      "spectrum": 0.999997,
+      "error_rms": 405.018
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0121,
+      "raw": 0.958075,
+      "fixed": 0.972729,
+      "spectrum": 0.999997,
+      "error_rms": 935.989
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0276,
+      "raw": 0.964955,
+      "fixed": 0.975847,
+      "spectrum": 0.999997,
+      "error_rms": 481.854
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0235,
+      "raw": 0.955827,
+      "fixed": 0.96792,
+      "spectrum": 0.999997,
+      "error_rms": 1106.532
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0309,
+      "raw": 0.942538,
+      "fixed": 0.958295,
+      "spectrum": 0.999997,
+      "error_rms": 565.104
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 13,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0182,
+      "raw": 0.951039,
+      "fixed": 0.966815,
+      "spectrum": 0.999997,
+      "error_rms": 1100.96
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0237,
+      "raw": 0.915735,
+      "fixed": 0.946417,
+      "spectrum": 0.999991,
+      "error_rms": 539.362
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0258,
+      "raw": 0.87974,
+      "fixed": 0.919877,
+      "spectrum": 0.999991,
+      "error_rms": 1234.363
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0302,
+      "raw": 0.924119,
+      "fixed": 0.946625,
+      "spectrum": 0.999993,
+      "error_rms": 630.171
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0235,
+      "raw": 0.929957,
+      "fixed": 0.953789,
+      "spectrum": 0.999995,
+      "error_rms": 1214.536
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0243,
+      "raw": 0.949043,
+      "fixed": 0.96596,
+      "spectrum": 0.999995,
+      "error_rms": 612.347
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0215,
+      "raw": 0.93451,
+      "fixed": 0.953947,
+      "spectrum": 0.999994,
+      "error_rms": 1431.64
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0347,
+      "raw": 0.933675,
+      "fixed": 0.956672,
+      "spectrum": 0.999994,
+      "error_rms": 591.161
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 21,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0293,
+      "raw": 0.921749,
+      "fixed": 0.946859,
+      "spectrum": 0.999995,
+      "error_rms": 1356.31
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0338,
+      "raw": 0.732738,
+      "fixed": 0.805542,
+      "spectrum": 0.999986,
+      "error_rms": 1008.424
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0247,
+      "raw": 0.730942,
+      "fixed": 0.819272,
+      "spectrum": 0.999989,
+      "error_rms": 1942.861
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0256,
+      "raw": 0.852753,
+      "fixed": 0.899776,
+      "spectrum": 0.99999,
+      "error_rms": 922.555
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0251,
+      "raw": 0.814007,
+      "fixed": 0.868793,
+      "spectrum": 0.99999,
+      "error_rms": 2090.853
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0289,
+      "raw": 0.89036,
+      "fixed": 0.926723,
+      "spectrum": 0.99999,
+      "error_rms": 891.712
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0225,
+      "raw": 0.907871,
+      "fixed": 0.9452,
+      "spectrum": 0.999993,
+      "error_rms": 1695.51
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0366,
+      "raw": 0.852818,
+      "fixed": 0.902319,
+      "spectrum": 0.99999,
+      "error_rms": 903.353
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 34,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.031,
+      "raw": 0.828857,
+      "fixed": 0.88253,
+      "spectrum": 0.999991,
+      "error_rms": 2059.922
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0308,
+      "raw": 0.518955,
+      "fixed": 0.662689,
+      "spectrum": 0.99998,
+      "error_rms": 1342.302
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0267,
+      "raw": 0.364518,
+      "fixed": 0.543498,
+      "spectrum": 0.999981,
+      "error_rms": 2963.371
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0308,
+      "raw": 0.717298,
+      "fixed": 0.807385,
+      "spectrum": 0.999982,
+      "error_rms": 1271.23
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0235,
+      "raw": 0.742399,
+      "fixed": 0.836256,
+      "spectrum": 0.999983,
+      "error_rms": 2450.424
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0271,
+      "raw": 0.779559,
+      "fixed": 0.850764,
+      "spectrum": 0.999988,
+      "error_rms": 1273.956
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0215,
+      "raw": 0.737166,
+      "fixed": 0.815835,
+      "spectrum": 0.999989,
+      "error_rms": 2892.375
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.042,
+      "raw": 0.651843,
+      "fixed": 0.753279,
+      "spectrum": 0.999979,
+      "error_rms": 1371.09
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 45,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0295,
+      "raw": 0.709565,
+      "fixed": 0.806497,
+      "spectrum": 0.999982,
+      "error_rms": 2647.22
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0179,
+      "raw": 0.12147,
+      "fixed": 0.333757,
+      "spectrum": 0.999953,
+      "error_rms": 1788.853
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0193,
+      "raw": -0.107746,
+      "fixed": -0.004341,
+      "spectrum": 0.999958,
+      "error_rms": 3836.29
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0268,
+      "raw": 0.007857,
+      "fixed": 0.32819,
+      "spectrum": 0.999975,
+      "error_rms": 2366.511
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0218,
+      "raw": -0.251768,
+      "fixed": 0.083693,
+      "spectrum": 0.999977,
+      "error_rms": 5364.692
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0229,
+      "raw": 0.354348,
+      "fixed": 0.579452,
+      "spectrum": 0.999979,
+      "error_rms": 2145.697
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0209,
+      "raw": 0.219758,
+      "fixed": 0.474638,
+      "spectrum": 0.999982,
+      "error_rms": 4909.927
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7751,
+        7752
+      ],
+      "db": -0.0334,
+      "raw": 0.17849,
+      "fixed": 0.475708,
+      "spectrum": 0.999974,
+      "error_rms": 2076.985
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 65,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0279,
+      "raw": 0.020906,
+      "fixed": 0.355234,
+      "spectrum": 0.999977,
+      "error_rms": 4789.394
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0151,
+      "raw": 0.148509,
+      "fixed": 0.276737,
+      "spectrum": 0.998902,
+      "error_rms": 1444.918
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": 0.0013,
+      "raw": 0.015105,
+      "fixed": -0.342479,
+      "spectrum": 0.998875,
+      "error_rms": 2778.479
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0119,
+      "raw": -0.148784,
+      "fixed": -0.272313,
+      "spectrum": 0.999737,
+      "error_rms": 2397.001
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5166,
+        5168
+      ],
+      "db": -0.0064,
+      "raw": -0.426202,
+      "fixed": -0.333961,
+      "spectrum": 0.999737,
+      "error_rms": 5349.942
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0212,
+      "raw": -0.849897,
+      "fixed": -0.370106,
+      "spectrum": 0.999656,
+      "error_rms": 3379.533
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7750,
+        7752
+      ],
+      "db": -0.0138,
+      "raw": -0.911233,
+      "fixed": -0.759501,
+      "spectrum": 0.999652,
+      "error_rms": 7122.359
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0209,
+      "raw": -0.39713,
+      "fixed": -0.244551,
+      "spectrum": 0.999735,
+      "error_rms": 2536.29
+    },
+    {
+      "lane": "PU2",
+      "other": "WAV",
+      "code": 83,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2582,
+        2584
+      ],
+      "db": -0.0113,
+      "raw": -0.307536,
+      "fixed": -0.414364,
+      "spectrum": 0.999737,
+      "error_rms": 5171.065
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0099,
+      "raw": 0.996396,
+      "fixed": 0.985071,
+      "spectrum": 0.999997,
+      "error_rms": 100.992
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.02,
+      "raw": 0.999241,
+      "fixed": 0.986345,
+      "spectrum": 0.999999,
+      "error_rms": 88.485
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0206,
+      "raw": 0.999758,
+      "fixed": 0.996411,
+      "spectrum": 0.999999,
+      "error_rms": 33.578
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0211,
+      "raw": 0.999413,
+      "fixed": 0.991185,
+      "spectrum": 0.999999,
+      "error_rms": 92.938
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7754
+      ],
+      "db": -0.0215,
+      "raw": 0.997464,
+      "fixed": 0.999671,
+      "spectrum": 0.999999,
+      "error_rms": 113.643
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0218,
+      "raw": 0.999933,
+      "fixed": 0.9961,
+      "spectrum": 0.999999,
+      "error_rms": 37.838
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0169,
+      "raw": 0.999234,
+      "fixed": 0.99091,
+      "spectrum": 0.999999,
+      "error_rms": 64.576
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 1,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0232,
+      "raw": 0.999998,
+      "fixed": 0.993593,
+      "spectrum": 0.999999,
+      "error_rms": 12.518
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.012,
+      "raw": 0.994459,
+      "fixed": 0.971516,
+      "spectrum": 0.999995,
+      "error_rms": 137.871
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0234,
+      "raw": 0.999058,
+      "fixed": 0.974622,
+      "spectrum": 0.999996,
+      "error_rms": 109.4
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0157,
+      "raw": 0.999995,
+      "fixed": 0.989999,
+      "spectrum": 0.999998,
+      "error_rms": 7.137
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0219,
+      "raw": 0.998241,
+      "fixed": 0.994598,
+      "spectrum": 0.999999,
+      "error_rms": 195.386
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0213,
+      "raw": 0.999749,
+      "fixed": 0.990118,
+      "spectrum": 0.999998,
+      "error_rms": 39.26
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0231,
+      "raw": 0.999367,
+      "fixed": 0.994563,
+      "spectrum": 0.999999,
+      "error_rms": 137.087
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0188,
+      "raw": 0.998925,
+      "fixed": 0.983697,
+      "spectrum": 0.999998,
+      "error_rms": 79.366
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 13,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0234,
+      "raw": 0.999966,
+      "fixed": 0.989179,
+      "spectrum": 0.999999,
+      "error_rms": 26.126
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0126,
+      "raw": 0.998271,
+      "fixed": 0.984646,
+      "spectrum": 0.999994,
+      "error_rms": 77.172
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0233,
+      "raw": 0.987433,
+      "fixed": 0.994164,
+      "spectrum": 0.999995,
+      "error_rms": 398.863
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0221,
+      "raw": 0.999841,
+      "fixed": 0.98618,
+      "spectrum": 0.999996,
+      "error_rms": 29.452
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0224,
+      "raw": 0.994409,
+      "fixed": 0.967234,
+      "spectrum": 0.999997,
+      "error_rms": 341.868
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.022,
+      "raw": 0.999922,
+      "fixed": 0.985821,
+      "spectrum": 0.999997,
+      "error_rms": 24.284
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0233,
+      "raw": 0.992286,
+      "fixed": 0.971412,
+      "spectrum": 0.999998,
+      "error_rms": 491.016
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.024,
+      "raw": 0.99364,
+      "fixed": 0.995729,
+      "spectrum": 0.999996,
+      "error_rms": 183.445
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 21,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0236,
+      "raw": 0.999445,
+      "fixed": 0.977019,
+      "spectrum": 0.999997,
+      "error_rms": 115.111
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0117,
+      "raw": 0.973357,
+      "fixed": 0.894346,
+      "spectrum": 0.999989,
+      "error_rms": 318.311
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0207,
+      "raw": 0.994262,
+      "fixed": 0.906806,
+      "spectrum": 0.999992,
+      "error_rms": 283.688
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0222,
+      "raw": 0.998627,
+      "fixed": 0.975125,
+      "spectrum": 0.999993,
+      "error_rms": 89.204
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0222,
+      "raw": 0.996323,
+      "fixed": 0.943959,
+      "spectrum": 0.999994,
+      "error_rms": 294.152
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7754
+      ],
+      "db": -0.0228,
+      "raw": 0.983798,
+      "fixed": 0.997555,
+      "spectrum": 0.999993,
+      "error_rms": 342.567
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0231,
+      "raw": 0.999688,
+      "fixed": 0.974878,
+      "spectrum": 0.999995,
+      "error_rms": 98.04
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0188,
+      "raw": 0.995277,
+      "fixed": 0.943144,
+      "spectrum": 0.999992,
+      "error_rms": 161.615
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 34,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0235,
+      "raw": 0.999972,
+      "fixed": 0.959944,
+      "spectrum": 0.999994,
+      "error_rms": 27.46
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0081,
+      "raw": 0.961952,
+      "fixed": 0.810048,
+      "spectrum": 0.999978,
+      "error_rms": 378.315
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0217,
+      "raw": 0.992925,
+      "fixed": 0.832312,
+      "spectrum": 0.999982,
+      "error_rms": 314.804
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 1,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0159,
+      "raw": 0.999934,
+      "fixed": 0.931765,
+      "spectrum": 0.999982,
+      "error_rms": 19.745
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 1,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0222,
+      "raw": 0.989837,
+      "fixed": 0.96335,
+      "spectrum": 0.999985,
+      "error_rms": 486.438
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 2,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0228,
+      "raw": 0.997958,
+      "fixed": 0.932598,
+      "spectrum": 0.99999,
+      "error_rms": 122.945
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 2,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0226,
+      "raw": 0.996487,
+      "fixed": 0.963494,
+      "spectrum": 0.999993,
+      "error_rms": 334.373
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 3,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0185,
+      "raw": 0.993239,
+      "fixed": 0.896812,
+      "spectrum": 0.999982,
+      "error_rms": 192.155
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 45,
+      "duty": 3,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0225,
+      "raw": 0.999898,
+      "fixed": 0.930099,
+      "spectrum": 0.999984,
+      "error_rms": 48.906
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0053,
+      "raw": 0.978676,
+      "fixed": 0.766488,
+      "spectrum": 0.999953,
+      "error_rms": 277.342
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0175,
+      "raw": 0.82622,
+      "fixed": 0.90727,
+      "spectrum": 0.999959,
+      "error_rms": 1516.745
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 1,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0175,
+      "raw": 0.998625,
+      "fixed": 0.800331,
+      "spectrum": 0.999975,
+      "error_rms": 88.861
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 1,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0195,
+      "raw": 0.91713,
+      "fixed": 0.546772,
+      "spectrum": 0.999978,
+      "error_rms": 1376.032
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 2,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0194,
+      "raw": 0.998401,
+      "fixed": 0.800006,
+      "spectrum": 0.99998,
+      "error_rms": 106.654
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 2,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0216,
+      "raw": 0.89082,
+      "fixed": 0.615462,
+      "spectrum": 0.999982,
+      "error_rms": 1832.343
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 3,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0214,
+      "raw": 0.913361,
+      "fixed": 0.942162,
+      "spectrum": 0.999975,
+      "error_rms": 673.02
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 65,
+      "duty": 3,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0217,
+      "raw": 0.990764,
+      "fixed": 0.683083,
+      "spectrum": 0.999978,
+      "error_rms": 467.444
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": 0.0135,
+      "raw": 0.668024,
+      "fixed": 0.032804,
+      "spectrum": 0.998906,
+      "error_rms": 902.335
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": 0.0053,
+      "raw": 0.907533,
+      "fixed": -0.16675,
+      "spectrum": 0.998875,
+      "error_rms": 850.581
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 1,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5170,
+        5169
+      ],
+      "db": -0.0087,
+      "raw": 0.97598,
+      "fixed": 0.464195,
+      "spectrum": 0.999738,
+      "error_rms": 346.789
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 1,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5171,
+        5169
+      ],
+      "db": -0.0096,
+      "raw": 0.772813,
+      "fixed": -0.27963,
+      "spectrum": 0.999736,
+      "error_rms": 2135.809
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 2,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7754
+      ],
+      "db": -0.0121,
+      "raw": 0.757549,
+      "fixed": 0.959086,
+      "spectrum": 0.999656,
+      "error_rms": 1223.381
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 2,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7755,
+        7754
+      ],
+      "db": -0.0136,
+      "raw": 0.996738,
+      "fixed": 0.577483,
+      "spectrum": 0.999652,
+      "error_rms": 294.106
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 3,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2587,
+        2585
+      ],
+      "db": -0.0056,
+      "raw": 0.899767,
+      "fixed": -0.094348,
+      "spectrum": 0.999736,
+      "error_rms": 679.258
+    },
+    {
+      "lane": "PU2",
+      "other": "PU1",
+      "code": 83,
+      "duty": 3,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2586,
+        2585
+      ],
+      "db": -0.0098,
+      "raw": 0.99829,
+      "fixed": 0.164172,
+      "spectrum": 0.999736,
+      "error_rms": 187.117
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.01,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.01,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 26,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0169,
+      "raw": 0.993038,
+      "fixed": 0.994944,
+      "spectrum": 0.999932,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 26,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0291,
+      "raw": 0.986555,
+      "fixed": 0.989835,
+      "spectrum": 0.999916,
+      "error_rms": 8.323
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 33,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7748,
+        7752
+      ],
+      "db": -0.0301,
+      "raw": 0.960922,
+      "fixed": 0.972311,
+      "spectrum": 0.999937,
+      "error_rms": 223.73
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 33,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.023,
+      "raw": 0.96043,
+      "fixed": 0.973693,
+      "spectrum": 0.999953,
+      "error_rms": 432.279
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 38,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0277,
+      "raw": 0.865542,
+      "fixed": 0.904316,
+      "spectrum": 0.999927,
+      "error_rms": 676.598
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 38,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.0245,
+      "raw": 0.842549,
+      "fixed": 0.885358,
+      "spectrum": 0.999925,
+      "error_rms": 1490.877
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0292,
+      "raw": 0.329453,
+      "fixed": 0.51371,
+      "spectrum": 0.999808,
+      "error_rms": 1798.317
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5165,
+        5168
+      ],
+      "db": -0.0221,
+      "raw": 0.412192,
+      "fixed": 0.594681,
+      "spectrum": 0.999825,
+      "error_rms": 3548.245
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 50,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7748,
+        7752
+      ],
+      "db": -0.0341,
+      "raw": 0.161436,
+      "fixed": 0.157446,
+      "spectrum": 0.999893,
+      "error_rms": 2186.337
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 50,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.0235,
+      "raw": 0.139056,
+      "fixed": 0.145052,
+      "spectrum": 0.999909,
+      "error_rms": 4666.577
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 56,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.087,
+      "raw": 0.026566,
+      "fixed": 0.187798,
+      "spectrum": 0.997175,
+      "error_rms": 2093.314
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 56,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.0806,
+      "raw": -0.005818,
+      "fixed": 0.070476,
+      "spectrum": 0.997171,
+      "error_rms": 4445.716
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 59,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0992,
+      "raw": 0.256736,
+      "fixed": 0.272904,
+      "spectrum": 0.994453,
+      "error_rms": 1127.699
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 59,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0941,
+      "raw": 0.004337,
+      "fixed": 0.186143,
+      "spectrum": 0.994395,
+      "error_rms": 2522.056
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.01,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.01,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 75,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.01,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 2.112
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 75,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.0425,
+      "raw": 0.999996,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 8.323
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 90,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0238,
+      "raw": 0.945481,
+      "fixed": 0.95788,
+      "spectrum": 0.999923,
+      "error_rms": 428.088
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 90,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0169,
+      "raw": 0.948575,
+      "fixed": 0.963424,
+      "spectrum": 0.999943,
+      "error_rms": 836.264
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 101,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.0277,
+      "raw": 0.699653,
+      "fixed": 0.797181,
+      "spectrum": 0.999857,
+      "error_rms": 1456.551
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 101,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": -0.0223,
+      "raw": 0.640693,
+      "fixed": 0.74889,
+      "spectrum": 0.999849,
+      "error_rms": 3323.814
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 108,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2580,
+        2584
+      ],
+      "db": -0.0285,
+      "raw": 0.057299,
+      "fixed": 0.052951,
+      "spectrum": 0.999627,
+      "error_rms": 2532.672
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 108,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2581,
+        2584
+      ],
+      "db": -0.0232,
+      "raw": -0.010649,
+      "fixed": 0.093084,
+      "spectrum": 0.999629,
+      "error_rms": 5455.884
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 115,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.083,
+      "raw": 0.039165,
+      "fixed": 0.145351,
+      "spectrum": 0.997633,
+      "error_rms": 2210.108
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 115,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5164,
+        5168
+      ],
+      "db": -0.0828,
+      "raw": -0.049465,
+      "fixed": 0.06795,
+      "spectrum": 0.997626,
+      "error_rms": 4756.936
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 120,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7749,
+        7752
+      ],
+      "db": 0.0711,
+      "raw": 0.403623,
+      "fixed": 0.480038,
+      "spectrum": 0.985698,
+      "error_rms": 752.332
+    },
+    {
+      "lane": "NOI",
+      "other": "WAV",
+      "code": 120,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7748,
+        7752
+      ],
+      "db": 0.1156,
+      "raw": -0.035653,
+      "fixed": 0.120535,
+      "spectrum": 0.985269,
+      "error_rms": 1626.486
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 21,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": 0.0247,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 21,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": 0.0247,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 26,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": 0.0016,
+      "raw": 0.99826,
+      "fixed": 0.996339,
+      "spectrum": 0.999987,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 26,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0128,
+      "raw": 0.998368,
+      "fixed": 0.994698,
+      "spectrum": 0.999991,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 33,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7752
+      ],
+      "db": -0.0107,
+      "raw": 0.984764,
+      "fixed": 0.974334,
+      "spectrum": 0.999976,
+      "error_rms": 139.617
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 33,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": -0.0198,
+      "raw": 0.986549,
+      "fixed": 0.972593,
+      "spectrum": 0.99998,
+      "error_rms": 252.335
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 38,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0165,
+      "raw": 0.982749,
+      "fixed": 0.94107,
+      "spectrum": 0.999975,
+      "error_rms": 242.353
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 38,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0229,
+      "raw": 0.994204,
+      "fixed": 0.950405,
+      "spectrum": 0.999977,
+      "error_rms": 285.471
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 45,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0158,
+      "raw": 0.886997,
+      "fixed": 0.699786,
+      "spectrum": 0.999859,
+      "error_rms": 741.637
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 45,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0209,
+      "raw": 0.974475,
+      "fixed": 0.788109,
+      "spectrum": 0.999862,
+      "error_rms": 743.102
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 50,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": -0.016,
+      "raw": 0.443276,
+      "fixed": 0.164516,
+      "spectrum": 0.999934,
+      "error_rms": 1767.824
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 50,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": -0.0227,
+      "raw": 0.627431,
+      "fixed": 0.187371,
+      "spectrum": 0.99994,
+      "error_rms": 3051.004
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 56,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0656,
+      "raw": 0.791404,
+      "fixed": 0.008636,
+      "spectrum": 0.997434,
+      "error_rms": 919.131
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 56,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0752,
+      "raw": 0.100833,
+      "fixed": 0.043916,
+      "spectrum": 0.99744,
+      "error_rms": 3981.499
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 59,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0325,
+      "raw": 0.547664,
+      "fixed": 0.133037,
+      "spectrum": 0.994634,
+      "error_rms": 883.17
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 59,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0608,
+      "raw": 0.827989,
+      "fixed": -0.097235,
+      "spectrum": 0.994585,
+      "error_rms": 1031.477
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 65,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": 0.0247,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 65,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": -0.0078,
+      "raw": 0.999996,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 4.169
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 75,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0078,
+      "raw": 0.999996,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 4.169
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 75,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": 0.0247,
+      "raw": 1.0,
+      "fixed": 1.0,
+      "spectrum": 0.999999,
+      "error_rms": 3.661
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 90,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0161,
+      "raw": 0.998085,
+      "fixed": 0.984618,
+      "spectrum": 0.999988,
+      "error_rms": 79.603
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 90,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0235,
+      "raw": 0.986667,
+      "fixed": 0.971913,
+      "spectrum": 0.999984,
+      "error_rms": 424.987
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 101,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": -0.0184,
+      "raw": 0.932671,
+      "fixed": 0.823783,
+      "spectrum": 0.999893,
+      "error_rms": 684.697
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 101,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7752
+      ],
+      "db": -0.0224,
+      "raw": 0.853462,
+      "fixed": 0.753708,
+      "spectrum": 0.999888,
+      "error_rms": 2108.593
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 108,
+      "duty": 0,
+      "volume": 112,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0164,
+      "raw": 0.688533,
+      "fixed": 0.261333,
+      "spectrum": 0.99963,
+      "error_rms": 1450.499
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 108,
+      "duty": 0,
+      "volume": 240,
+      "rows": 1,
+      "samples_from_first_lane": [
+        2585,
+        2584
+      ],
+      "db": -0.0223,
+      "raw": 0.833599,
+      "fixed": 0.363307,
+      "spectrum": 0.999633,
+      "error_rms": 2208.591
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 115,
+      "duty": 0,
+      "volume": 112,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0723,
+      "raw": 0.873986,
+      "fixed": 0.016133,
+      "spectrum": 0.997628,
+      "error_rms": 795.978
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 115,
+      "duty": 0,
+      "volume": 240,
+      "rows": 2,
+      "samples_from_first_lane": [
+        5169,
+        5168
+      ],
+      "db": -0.0774,
+      "raw": 0.211379,
+      "fixed": -0.086835,
+      "spectrum": 0.997627,
+      "error_rms": 4101.832
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 120,
+      "duty": 0,
+      "volume": 112,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7753,
+        7752
+      ],
+      "db": 0.0981,
+      "raw": 0.626391,
+      "fixed": 0.325907,
+      "spectrum": 0.985657,
+      "error_rms": 599.832
+    },
+    {
+      "lane": "NOI",
+      "other": "PU1",
+      "code": 120,
+      "duty": 0,
+      "volume": 240,
+      "rows": 3,
+      "samples_from_first_lane": [
+        7754,
+        7752
+      ],
+      "db": 0.1567,
+      "raw": -0.158114,
+      "fixed": 0.073498,
+      "spectrum": 0.985232,
+      "error_rms": 1727.306
+    }
+  ]
+}

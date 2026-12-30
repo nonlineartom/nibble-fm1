@@ -1,0 +1,102 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "PU1_struck": {
+      "cases": 1024,
+      "high_writes": 1024,
+      "mismatches": 0,
+      "examples": [],
+      "last_16_duties": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "PU1_held": {
+      "cases": 1024,
+      "high_writes": 64,
+      "mismatches": 0,
+      "examples": [],
+      "last_16_duties": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "PU2_struck": {
+      "cases": 1024,
+      "high_writes": 1024,
+      "mismatches": 0,
+      "examples": [],
+      "last_16_duties": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "PU2_held": {
+      "cases": 1024,
+      "high_writes": 64,
+      "mismatches": 0,
+      "examples": [],
+      "last_16_duties": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

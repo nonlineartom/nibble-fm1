@@ -1,0 +1,359 @@
+{
+  "model": "cgb",
+  "rate_hz": 44100,
+  "bpm": 128,
+  "aligned_at_first_trigger": true,
+  "tests": {
+    "PU1": {
+      "cases": 130,
+      "transitions": 188,
+      "max_error_samples": 1,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "length": 1,
+          "twice": false,
+          "lsdj": [
+            0,
+            66
+          ],
+          "firmware": [
+            0,
+            66
+          ]
+        },
+        {
+          "length": 2,
+          "twice": false,
+          "lsdj": [
+            0,
+            238
+          ],
+          "firmware": [
+            0,
+            238
+          ]
+        },
+        {
+          "length": 12,
+          "twice": false,
+          "lsdj": [
+            0,
+            1961
+          ],
+          "firmware": [
+            0,
+            1961
+          ]
+        },
+        {
+          "length": 64,
+          "twice": false,
+          "lsdj": [
+            0,
+            10918
+          ],
+          "firmware": [
+            0,
+            10919
+          ]
+        },
+        {
+          "length": 1,
+          "twice": true,
+          "lsdj": [
+            0,
+            66,
+            5169,
+            5234
+          ],
+          "firmware": [
+            0,
+            66,
+            5168,
+            5234
+          ]
+        },
+        {
+          "length": 2,
+          "twice": true,
+          "lsdj": [
+            0,
+            238,
+            5169,
+            5406
+          ],
+          "firmware": [
+            0,
+            238,
+            5168,
+            5406
+          ]
+        },
+        {
+          "length": 12,
+          "twice": true,
+          "lsdj": [
+            0,
+            1961,
+            5169,
+            7129
+          ],
+          "firmware": [
+            0,
+            1961,
+            5168,
+            7129
+          ]
+        },
+        {
+          "length": 64,
+          "twice": true,
+          "lsdj": [
+            0,
+            16086
+          ],
+          "firmware": [
+            0,
+            16087
+          ]
+        }
+      ]
+    },
+    "PU2": {
+      "cases": 130,
+      "transitions": 188,
+      "max_error_samples": 1,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "length": 1,
+          "twice": false,
+          "lsdj": [
+            0,
+            66
+          ],
+          "firmware": [
+            0,
+            65
+          ]
+        },
+        {
+          "length": 2,
+          "twice": false,
+          "lsdj": [
+            0,
+            238
+          ],
+          "firmware": [
+            0,
+            237
+          ]
+        },
+        {
+          "length": 12,
+          "twice": false,
+          "lsdj": [
+            0,
+            1961
+          ],
+          "firmware": [
+            0,
+            1960
+          ]
+        },
+        {
+          "length": 64,
+          "twice": false,
+          "lsdj": [
+            0,
+            10919
+          ],
+          "firmware": [
+            0,
+            10918
+          ]
+        },
+        {
+          "length": 1,
+          "twice": true,
+          "lsdj": [
+            0,
+            66,
+            5169,
+            5234
+          ],
+          "firmware": [
+            0,
+            65,
+            5168,
+            5233
+          ]
+        },
+        {
+          "length": 2,
+          "twice": true,
+          "lsdj": [
+            0,
+            238,
+            5169,
+            5406
+          ],
+          "firmware": [
+            0,
+            237,
+            5168,
+            5405
+          ]
+        },
+        {
+          "length": 12,
+          "twice": true,
+          "lsdj": [
+            0,
+            1961,
+            5169,
+            7129
+          ],
+          "firmware": [
+            0,
+            1960,
+            5168,
+            7128
+          ]
+        },
+        {
+          "length": 64,
+          "twice": true,
+          "lsdj": [
+            0,
+            16086
+          ],
+          "firmware": [
+            0,
+            16086
+          ]
+        }
+      ]
+    },
+    "NOI": {
+      "cases": 130,
+      "transitions": 188,
+      "max_error_samples": 1,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "length": 1,
+          "twice": false,
+          "lsdj": [
+            0,
+            67
+          ],
+          "firmware": [
+            0,
+            67
+          ]
+        },
+        {
+          "length": 2,
+          "twice": false,
+          "lsdj": [
+            0,
+            239
+          ],
+          "firmware": [
+            0,
+            239
+          ]
+        },
+        {
+          "length": 12,
+          "twice": false,
+          "lsdj": [
+            0,
+            1962
+          ],
+          "firmware": [
+            0,
+            1962
+          ]
+        },
+        {
+          "length": 64,
+          "twice": false,
+          "lsdj": [
+            0,
+            10920
+          ],
+          "firmware": [
+            0,
+            10920
+          ]
+        },
+        {
+          "length": 1,
+          "twice": true,
+          "lsdj": [
+            0,
+            67,
+            5168,
+            5235
+          ],
+          "firmware": [
+            0,
+            67,
+            5168,
+            5235
+          ]
+        },
+        {
+          "length": 2,
+          "twice": true,
+          "lsdj": [
+            0,
+            239,
+            5168,
+            5407
+          ],
+          "firmware": [
+            0,
+            239,
+            5168,
+            5407
+          ]
+        },
+        {
+          "length": 12,
+          "twice": true,
+          "lsdj": [
+            0,
+            1962,
+            5168,
+            7130
+          ],
+          "firmware": [
+            0,
+            1962,
+            5168,
+            7130
+          ]
+        },
+        {
+          "length": 64,
+          "twice": true,
+          "lsdj": [
+            0,
+            16087
+          ],
+          "firmware": [
+            0,
+            16088
+          ]
+        }
+      ]
+    }
+  }
+}

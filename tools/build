@@ -1,0 +1,29 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+base="$cache/base"
+if ! test -x "$base/.venv/bin/python"; then
+  echo "Run tools/setup first" >&2
+  exit 1
+fi
+FM1B_OPEN_TC="${FM1B_OPEN_TC:-$cache/tc/bin}"
+export FM1B_OPEN_TC
+if [ "$#" -gt 0 ]; then
+    exec "$base/.venv/bin/python" "$base/tools/build.py" fm1 "$@"
+fi
+
+# The pinned platform emits an advisory for the CPU multiply fault.
+# Fail a native build on that advisory, even when the compiler succeeded.
+log=$(mktemp "${TMPDIR:-/tmp}/nibble-build.XXXXXXXX")
+trap 'rm -f "$log"' EXIT
+if ! "$base/.venv/bin/python" "$base/tools/build.py" fm1 >"$log" 2>&1; then
+    cat "$log" >&2
+    exit 1
+fi
+cat "$log"
+if ! grep -Fq 'no 64-bit multiply inlined beside a load' "$log"; then
+    echo "Check the pi32v2 multiply and load instructions before using this package." >&2
+    exit 1
+fi

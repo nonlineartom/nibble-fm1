@@ -1,0 +1,140 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+# A personal copy of the tracker is never fetched by this script.
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+py="${NIBBLE_PYTHON:-$cache/base/.venv/bin/python}"
+ref=tests/reference
+mkdir -p docs build/ref
+tests/reference/compile
+case "${1:-all}" in
+  physical) "$py" "$ref/analog.py" --fetch --out docs/analog.json
+            exec "$py" "$ref/dmg_audio.py" --fetch --out docs/dmg-01.json ;;
+  dmg|cgb) models="$1";;
+  all) models="dmg cgb";;
+  *) echo "usage: tools/reference [physical|dmg|cgb|all]" >&2; exit 2;;
+esac
+export LSDJ_ROM="${LSDJ_ROM:-$cache/ref/lsdj9_4_2.gb}"
+"$py" - <<'PY'
+import hashlib,os,pathlib
+rom=pathlib.Path(os.environ["LSDJ_ROM"])
+if not rom.is_file() or hashlib.sha256(rom.read_bytes()).hexdigest()!="511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251":
+    raise SystemExit("Set LSDJ_ROM to the path of a personal copy of unmodified LSDj 9.4.2.")
+PY
+node tests/pulsesweep.cjs
+compare() {
+    echo "Testing $1 on $model"
+    "$py" "$ref/$1.py" --model "$model" --out "docs/$2-$model.json" || exit 1
+}
+transport() {
+    compare validate measurements
+    compare labels_test labels
+    compare treble_test treble
+    compare transpose_test transpose
+    compare clock_test clock
+    compare startup_test startup
+    compare attack_test attacks
+    compare spacing_test spacing
+    compare width_test widths
+    compare busy_test activity
+    compare arp_test arpeggios
+}
+instruments() {
+    compare chance_test chance
+    compare kit_test kit
+    compare levels_test levels
+    compare strobe_test strobe
+    compare expressions expressions
+    compare bend_test bends
+    compare glide_test glides
+    compare sequence_test sequences
+}
+noise() {
+    compare noise_test noise
+    compare noise_audio noise-audio
+    compare noise_modes noise-modes
+    compare noise_timing noise-timing
+    compare divider_test divider
+    compare repeated_noise noise-hits
+    compare pulse_test pulse
+    compare pulse_audio pulse-audio
+}
+pulses() {
+    compare resync_timing resync-timing
+    compare resync_test resync
+    compare gate_test gates
+    compare sweep_test sweeps
+    compare sweep_change_test sweep-change
+    compare tempo_gate_test tempo-gates
+}
+waves() {
+    compare wave_steps wave-steps
+    compare manual_test manual
+    compare refresh_test refresh
+    compare bass_test bass
+    compare synth_test synth
+    compare speech_test speech
+}
+suite() {
+    model=$1
+    batches="transport instruments noise pulses waves"
+    if [ "${NIBBLE_PARALLEL:-0}" != 1 ]; then
+        for batch in $batches; do "$batch"; done
+        return
+    fi
+    # Each test gets a fresh emulator process. Initialize the one shared
+    # blank save before splitting work to avoid concurrent file creation.
+    PYTHONPATH="$ref" "$py" -c 'from bench import Cartridge; import sys; Cartridge(sys.argv[1])' "$model"
+    pids=
+    for batch in $batches; do
+        "$batch" >"build/ref/$model-$batch.log" 2>&1 &
+        pids="$pids $!"
+    done
+    failed=0
+    for pid in $pids; do wait "$pid" || failed=1; done
+    for batch in $batches; do
+        cat "build/ref/$model-$batch.log"
+    done
+    return "$failed"
+}
+
+if [ "$models" = "dmg cgb" ]; then
+    # One checkpoint per chip, separate results and logs. Join both jobs
+    # even when one fails, before the file exchange tests share a workspace.
+    suite dmg > build/ref/dmg.log 2>&1 & mono_pid=$!
+    suite cgb > build/ref/cgb.log 2>&1 & color_pid=$!
+    echo "Running both chips. See build/ref/dmg.log and build/ref/cgb.log"
+    status=0
+    wait "$mono_pid" || status=1
+    wait "$color_pid" || status=1
+    if [ "$status" != 0 ]; then
+        tail -n 12 build/ref/dmg.log build/ref/cgb.log
+        exit 1
+    fi
+else
+    suite "$models"
+fi
+node tests/saves.cjs
+node tests/keywaves.cjs
+node tests/wave_keys.cjs
+if [ "$models" = "dmg cgb" ]; then
+    node tests/noise_keys.cjs --require-tracker
+else
+    node tests/noise_keys.cjs
+fi
+for model in $models; do
+    compare roundtrip exchange
+    compare save_boot_test save-boot
+    compare keywaves_test keywaves
+    compare pulsesweep_test pulsesweep
+    compare noise_keys_test noise-keys
+    compare wave_keys_test wave-keys
+    compare onset_test onset
+done
+if [ "${1:-all}" = all ]; then
+    "$py" "$ref/dmg_audio.py" --fetch --out docs/dmg-01.json
+    "$py" "$ref/analog.py" --fetch --out docs/analog.json
+    tools/chip-rom
+    "$py" "$ref/listen.py"
+fi

@@ -1,0 +1,207 @@
+{
+  "model": "dmg",
+  "tests": {
+    "P FAST": {
+      "samples": 924,
+      "exact": 924,
+      "within_one": 924,
+      "max_error": 0
+    },
+    "P TICK": {
+      "samples": 924,
+      "exact": 924,
+      "within_one": 924,
+      "max_error": 0
+    },
+    "P STEP": {
+      "samples": 77,
+      "exact": 77,
+      "within_one": 77,
+      "max_error": 0
+    },
+    "P DRUM": {
+      "samples": 924,
+      "exact": 924,
+      "within_one": 924,
+      "max_error": 0
+    },
+    "V FAST shape 0": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V FAST shape 1": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V FAST shape 2": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V FAST shape 3": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V FAST shape 4": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V FAST shape 5": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 0": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 1": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 2": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 3": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 4": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "V TICK shape 5": {
+      "samples": 192,
+      "exact": 192,
+      "within_one": 192,
+      "max_error": 0
+    },
+    "Fine tuning": {
+      "samples": 336,
+      "exact": 336,
+      "within_one": 336,
+      "max_error": 0
+    },
+    "R peak Hz": [
+      {
+        "ch": 0,
+        "code": 1,
+        "effect": "R80",
+        "tracker": 45,
+        "firmware": 45
+      },
+      {
+        "ch": 0,
+        "code": 1,
+        "effect": "R82",
+        "tracker": 60,
+        "firmware": 60
+      },
+      {
+        "ch": 0,
+        "code": 13,
+        "effect": "R80",
+        "tracker": 90,
+        "firmware": 90
+      },
+      {
+        "ch": 0,
+        "code": 13,
+        "effect": "R82",
+        "tracker": 119,
+        "firmware": 119
+      },
+      {
+        "ch": 0,
+        "code": 25,
+        "effect": "R80",
+        "tracker": 224,
+        "firmware": 224
+      },
+      {
+        "ch": 0,
+        "code": 25,
+        "effect": "R82",
+        "tracker": 254,
+        "firmware": 254
+      },
+      {
+        "ch": 0,
+        "code": 34,
+        "effect": "R80",
+        "tracker": 403,
+        "firmware": 403
+      },
+      {
+        "ch": 0,
+        "code": 34,
+        "effect": "R82",
+        "tracker": 433,
+        "firmware": 433
+      },
+      {
+        "ch": 0,
+        "code": 49,
+        "effect": "R80",
+        "tracker": 1030,
+        "firmware": 1030
+      },
+      {
+        "ch": 0,
+        "code": 49,
+        "effect": "R82",
+        "tracker": 1045,
+        "firmware": 1045
+      },
+      {
+        "ch": 1,
+        "code": 25,
+        "effect": "R80",
+        "tracker": 224,
+        "firmware": 224
+      },
+      {
+        "ch": 1,
+        "code": 25,
+        "effect": "R82",
+        "tracker": 254,
+        "firmware": 254
+      },
+      {
+        "ch": 2,
+        "code": 25,
+        "effect": "R80",
+        "tracker": 358,
+        "firmware": 358
+      },
+      {
+        "ch": 2,
+        "code": 25,
+        "effect": "R82",
+        "tracker": 119,
+        "firmware": 119
+      }
+    ]
+  }
+}

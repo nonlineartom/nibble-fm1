@@ -1,0 +1,45 @@
+{
+  "model": "dmg",
+  "tests": {
+    "FAST": {
+      "cases": 105,
+      "values": {
+        "samples": 6054,
+        "exact": 6054,
+        "within_one": 6054,
+        "max_error": 0
+      },
+      "mismatches": []
+    },
+    "TICK": {
+      "cases": 70,
+      "values": {
+        "samples": 920,
+        "exact": 920,
+        "within_one": 920,
+        "max_error": 0
+      },
+      "mismatches": []
+    },
+    "STEP": {
+      "cases": 105,
+      "values": {
+        "samples": 6054,
+        "exact": 6054,
+        "within_one": 6054,
+        "max_error": 0
+      },
+      "mismatches": []
+    },
+    "DRUM": {
+      "cases": 105,
+      "values": {
+        "samples": 6204,
+        "exact": 6204,
+        "within_one": 6204,
+        "max_error": 0
+      },
+      "mismatches": []
+    }
+  }
+}

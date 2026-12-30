@@ -1,0 +1,32 @@
+{
+  "channels": [
+    "L",
+    "R",
+    "PU1",
+    "PU2",
+    "WAV",
+    "NOI"
+  ],
+  "rate_hz": 44100,
+  "muted_pu2_pre_peak": 8163,
+  "muted_pu2_post_peak": 0,
+  "samples_per_channel": 338688,
+  "peaks": [
+    12653,
+    13184,
+    14242,
+    8191,
+    7385,
+    11768
+  ],
+  "mismatched_vs_stereo": [
+    0,
+    0
+  ],
+  "mismatched_vs_host_stems": [
+    0,
+    0,
+    0,
+    0
+  ]
+}

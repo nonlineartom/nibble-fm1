@@ -1,0 +1,35 @@
+{
+  "model": "dmg",
+  "tests": {
+    "manual": {
+      "tests": 22,
+      "ticks": 704,
+      "matched": 704
+    },
+    "once": {
+      "tests": 22,
+      "ticks": 704,
+      "matched": 704
+    },
+    "loop": {
+      "tests": 86,
+      "ticks": 2752,
+      "matched": 2752
+    },
+    "pingpong": {
+      "tests": 86,
+      "ticks": 2752,
+      "matched": 2752
+    },
+    "F": {
+      "tests": 40,
+      "ticks": 1280,
+      "matched": 1280
+    },
+    "W": {
+      "tests": 64,
+      "ticks": 2048,
+      "matched": 2048
+    }
+  }
+}

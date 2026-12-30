@@ -1,0 +1,137 @@
+{
+  "package_sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+  "project_sha256": "052dccfc1bdb8b36ec9ea1316dfe4408ff2b66bfe67729fddeb2b13a7d6f7c2b",
+  "save_sha256": "88a1e262bd76d3275a76154cce9c51e24361e359342b975c558406439da62062",
+  "models": [
+    {
+      "chip": "p25q80",
+      "panel": {
+        "channels_at_end": 2,
+        "packets": 16653,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0
+      },
+      "preview": true,
+      "readback": {
+        "channels_at_end": 2,
+        "packets": 4205,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 129,
+        "responses": 129,
+        "reconnects": 0
+      },
+      "bytes": 32536,
+      "audio": {
+        "dmg": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 3645,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 46828,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "9b5fe91445b74ea13b775dc51155cc5895d45d74a008647d7c9b9310e206e276",
+          "samples_checked": 352800,
+          "stems_sha256": "c90370f670e4e33c67bd8e711e2a0e1c770916c2cf0cafec76e1a7f4a092556d"
+        },
+        "cgb": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 3645,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 46828,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "1eb2f47a5c9806bd35c39f2bb3c5831a99ca8fc91db8a121cff77db384ef5694",
+          "samples_checked": 352800,
+          "stems_sha256": "ee1b593a63f5835c60fabae5137e11051819cf78a67b48c41f813fc0d485c764"
+        }
+      }
+    },
+    {
+      "chip": "uc25hq80",
+      "panel": {
+        "channels_at_end": 2,
+        "packets": 16653,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 0,
+        "responses": 0,
+        "reconnects": 0
+      },
+      "preview": true,
+      "readback": {
+        "channels_at_end": 2,
+        "packets": 4205,
+        "empty": 0,
+        "underruns": 0,
+        "requests": 129,
+        "responses": 129,
+        "reconnects": 0
+      },
+      "bytes": 32536,
+      "audio": {
+        "dmg": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 3645,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 46828,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "9b5fe91445b74ea13b775dc51155cc5895d45d74a008647d7c9b9310e206e276",
+          "samples_checked": 352800,
+          "stems_sha256": "c90370f670e4e33c67bd8e711e2a0e1c770916c2cf0cafec76e1a7f4a092556d"
+        },
+        "cgb": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 3645,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 46828,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "1eb2f47a5c9806bd35c39f2bb3c5831a99ca8fc91db8a121cff77db384ef5694",
+          "samples_checked": 352800,
+          "stems_sha256": "ee1b593a63f5835c60fabae5137e11051819cf78a67b48c41f813fc0d485c764"
+        }
+      }
+    }
+  ]
+}

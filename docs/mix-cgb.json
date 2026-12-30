@@ -1,0 +1,2505 @@
+{
+  "rate": 44100,
+  "samples": 338688,
+  "aligned_at_first_trigger": "WAV",
+  "first_register_offsets": {
+    "PU1": 17,
+    "PU2": 10595,
+    "WAV": 0,
+    "NOI": 35
+  },
+  "row_window_samples": 5292,
+  "row_rms_correlation_lr": [
+    0.9996867,
+    0.9996296
+  ],
+  "level_difference_db_lr": [
+    -0.0062,
+    -0.0147
+  ],
+  "registers": {
+    "PU1": {
+      "matched": 32,
+      "tested": 32
+    },
+    "PU2": {
+      "matched": 8,
+      "tested": 8
+    },
+    "WAV": {
+      "matched": 16,
+      "tested": 16
+    },
+    "NOI": {
+      "matched": 48,
+      "tested": 48
+    }
+  },
+  "event_log": {
+    "model": "cgb",
+    "project_sha256": "808133938a6c9c223ce3fe10fd449ca200ad3d826327e3ecc52721207a01af1c",
+    "summary": {
+      "PU1": {
+        "notes": 32,
+        "mean_absolute_samples": 0.1875,
+        "worst_samples": 1
+      },
+      "PU2": {
+        "notes": 8,
+        "mean_absolute_samples": 0.625,
+        "worst_samples": 1
+      },
+      "WAV": {
+        "notes": 16,
+        "mean_absolute_samples": 1.75,
+        "worst_samples": 7
+      },
+      "NOI": {
+        "notes": 48,
+        "mean_absolute_samples": 0.375,
+        "worst_samples": 4
+      }
+    },
+    "rows": [
+      {
+        "grid": 0,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 17,
+            "scheduled_start": 17,
+            "writes": 1,
+            "tracker_value": 501,
+            "nibble_value": 501
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 0,
+            "scheduled_start": 0,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 45,
+            "scheduled_start": 47,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 5291,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 10583,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 10580,
+            "scheduled_start": 10580,
+            "writes": 1,
+            "tracker_value": 421,
+            "nibble_value": 421
+          },
+          {
+            "phrase": 1,
+            "note": "G 3",
+            "instrument": 1,
+            "command": "C35",
+            "tracker_start": 10595,
+            "scheduled_start": 10595,
+            "writes": 1,
+            "tracker_value": 667,
+            "nibble_value": 667
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 10618,
+            "scheduled_start": 10618,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 15874,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "V42"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 15888,
+            "scheduled_start": 15888,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 21166,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 21189,
+            "scheduled_start": 21190,
+            "writes": 1,
+            "tracker_value": 334,
+            "nibble_value": 334
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 21172,
+            "scheduled_start": 21166,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 21209,
+            "scheduled_start": 21210,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 26457,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 31749,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 5",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 31746,
+            "scheduled_start": 31746,
+            "writes": 1,
+            "tracker_value": 250,
+            "nibble_value": 250
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 31771,
+            "scheduled_start": 31771,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 37040,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "K02"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 37052,
+            "scheduled_start": 37052,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 42332,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "A#4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 42350,
+            "scheduled_start": 42350,
+            "writes": 1,
+            "tracker_value": 281,
+            "nibble_value": 281
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 42332,
+            "scheduled_start": 42332,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 42379,
+            "scheduled_start": 42379,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 47623,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 52915,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 52912,
+            "scheduled_start": 52912,
+            "writes": 1,
+            "tracker_value": 334,
+            "nibble_value": 334
+          },
+          {
+            "phrase": 1,
+            "note": "C 4",
+            "instrument": 1,
+            "command": "C37",
+            "tracker_start": 52927,
+            "scheduled_start": 52927,
+            "writes": 1,
+            "tracker_value": 499,
+            "nibble_value": 499
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 52950,
+            "scheduled_start": 52950,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 58206,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 58215,
+            "scheduled_start": 58215,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 63498,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "F 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 63515,
+            "scheduled_start": 63516,
+            "writes": 1,
+            "tracker_value": 375,
+            "nibble_value": 375
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "G 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 63498,
+            "scheduled_start": 63498,
+            "writes": 1,
+            "tracker_value": 669,
+            "nibble_value": 669
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 63533,
+            "scheduled_start": 63534,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 68789,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 74081,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 74078,
+            "scheduled_start": 74079,
+            "writes": 1,
+            "tracker_value": 421,
+            "nibble_value": 421
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 74103,
+            "scheduled_start": 74103,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 79372,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "RE2"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 79392,
+            "scheduled_start": 79390,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 84664,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 84682,
+            "scheduled_start": 84682,
+            "writes": 1,
+            "tracker_value": 375,
+            "nibble_value": 375
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 84665,
+            "scheduled_start": 84664,
+            "writes": 1,
+            "tracker_value": 751,
+            "nibble_value": 751
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 84710,
+            "scheduled_start": 84710,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 89956,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 95247,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 95244,
+            "scheduled_start": 95245,
+            "writes": 1,
+            "tracker_value": 316,
+            "nibble_value": 316
+          },
+          {
+            "phrase": 1,
+            "note": "G 3",
+            "instrument": 1,
+            "command": "C35",
+            "tracker_start": 95260,
+            "scheduled_start": 95259,
+            "writes": 1,
+            "tracker_value": 499,
+            "nibble_value": 499
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 95282,
+            "scheduled_start": 95283,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 100539,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "V42"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 100552,
+            "scheduled_start": 100553,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 105830,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 105854,
+            "scheduled_start": 105854,
+            "writes": 1,
+            "tracker_value": 250,
+            "nibble_value": 250
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 105837,
+            "scheduled_start": 105830,
+            "writes": 1,
+            "tracker_value": 751,
+            "nibble_value": 751
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 105876,
+            "scheduled_start": 105876,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 111122,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 116413,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 5",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 116410,
+            "scheduled_start": 116410,
+            "writes": 1,
+            "tracker_value": 188,
+            "nibble_value": 188
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 116435,
+            "scheduled_start": 116435,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 121705,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "K02"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 121716,
+            "scheduled_start": 121717,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 126996,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "A#4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 127014,
+            "scheduled_start": 127014,
+            "writes": 1,
+            "tracker_value": 211,
+            "nibble_value": 211
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 126997,
+            "scheduled_start": 126996,
+            "writes": 1,
+            "tracker_value": 751,
+            "nibble_value": 751
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 127042,
+            "scheduled_start": 127042,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 132288,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 137579,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 137577,
+            "scheduled_start": 137577,
+            "writes": 1,
+            "tracker_value": 250,
+            "nibble_value": 250
+          },
+          {
+            "phrase": 1,
+            "note": "C 4",
+            "instrument": 1,
+            "command": "C37",
+            "tracker_start": 137592,
+            "scheduled_start": 137591,
+            "writes": 1,
+            "tracker_value": 374,
+            "nibble_value": 374
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 137615,
+            "scheduled_start": 137615,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 142871,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 142879,
+            "scheduled_start": 142880,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 148162,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "F 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 148180,
+            "scheduled_start": 148180,
+            "writes": 1,
+            "tracker_value": 281,
+            "nibble_value": 281
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "G 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 148163,
+            "scheduled_start": 148162,
+            "writes": 1,
+            "tracker_value": 501,
+            "nibble_value": 501
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 148198,
+            "scheduled_start": 148198,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 153454,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 158745,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 158743,
+            "scheduled_start": 158743,
+            "writes": 1,
+            "tracker_value": 316,
+            "nibble_value": 316
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 158768,
+            "scheduled_start": 158768,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 164037,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "RE2"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 164056,
+            "scheduled_start": 164054,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 169329,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 169346,
+            "scheduled_start": 169346,
+            "writes": 1,
+            "tracker_value": 562,
+            "nibble_value": 562
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 169329,
+            "scheduled_start": 169329,
+            "writes": 1,
+            "tracker_value": 1125,
+            "nibble_value": 1125
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 169376,
+            "scheduled_start": 169376,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 174620,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 179912,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 179909,
+            "scheduled_start": 179909,
+            "writes": 1,
+            "tracker_value": 473,
+            "nibble_value": 473
+          },
+          {
+            "phrase": 1,
+            "note": "G 3",
+            "instrument": 1,
+            "command": "C35",
+            "tracker_start": 179924,
+            "scheduled_start": 179924,
+            "writes": 1,
+            "tracker_value": 748,
+            "nibble_value": 748
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 179947,
+            "scheduled_start": 179947,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 185203,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "V42"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 185217,
+            "scheduled_start": 185217,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 190495,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 190519,
+            "scheduled_start": 190519,
+            "writes": 1,
+            "tracker_value": 375,
+            "nibble_value": 375
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 190502,
+            "scheduled_start": 190495,
+            "writes": 1,
+            "tracker_value": 1125,
+            "nibble_value": 1125
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 190538,
+            "scheduled_start": 190538,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 195786,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 201078,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "C 5",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 201075,
+            "scheduled_start": 201075,
+            "writes": 1,
+            "tracker_value": 281,
+            "nibble_value": 281
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 201100,
+            "scheduled_start": 201100,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 206369,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "K02"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 206381,
+            "scheduled_start": 206381,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 211661,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "A#4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 211678,
+            "scheduled_start": 211678,
+            "writes": 1,
+            "tracker_value": 316,
+            "nibble_value": 316
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 211661,
+            "scheduled_start": 211661,
+            "writes": 1,
+            "tracker_value": 1125,
+            "nibble_value": 1125
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 211707,
+            "scheduled_start": 211707,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 216952,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 222244,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "G 4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 222241,
+            "scheduled_start": 222241,
+            "writes": 1,
+            "tracker_value": 375,
+            "nibble_value": 375
+          },
+          {
+            "phrase": 1,
+            "note": "C 4",
+            "instrument": 1,
+            "command": "C37",
+            "tracker_start": 222257,
+            "scheduled_start": 222256,
+            "writes": 1,
+            "tracker_value": 560,
+            "nibble_value": 560
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 222279,
+            "scheduled_start": 222279,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 227535,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 227544,
+            "scheduled_start": 227544,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 232827,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "F 4",
+            "instrument": 0,
+            "command": "K09",
+            "tracker_start": 232845,
+            "scheduled_start": 232845,
+            "writes": 1,
+            "tracker_value": 421,
+            "nibble_value": 421
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "G 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 232828,
+            "scheduled_start": 232827,
+            "writes": 1,
+            "tracker_value": 751,
+            "nibble_value": 751
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 232863,
+            "scheduled_start": 232863,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 238118,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 243410,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "D#4",
+            "instrument": 0,
+            "command": "W02",
+            "tracker_start": 243407,
+            "scheduled_start": 243407,
+            "writes": 1,
+            "tracker_value": 473,
+            "nibble_value": 473
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 243432,
+            "scheduled_start": 243432,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 248702,
+        "cells": [
+          {
+            "phrase": 0,
+            "note": "",
+            "instrument": null,
+            "command": "RE2"
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 248720,
+            "scheduled_start": 248718,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 253993,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "D#5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 254011,
+            "scheduled_start": 254012,
+            "writes": 1,
+            "tracker_value": 211,
+            "nibble_value": 211
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 253994,
+            "scheduled_start": 253993,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 254033,
+            "scheduled_start": 254037,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 259285,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 264576,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "F 5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 264574,
+            "scheduled_start": 264574,
+            "writes": 1,
+            "tracker_value": 188,
+            "nibble_value": 188
+          },
+          {
+            "phrase": 1,
+            "note": "G 3",
+            "instrument": 1,
+            "command": "C35",
+            "tracker_start": 264587,
+            "scheduled_start": 264586,
+            "writes": 1,
+            "tracker_value": 667,
+            "nibble_value": 667
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 264610,
+            "scheduled_start": 264610,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 269868,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 269876,
+            "scheduled_start": 269876,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 275159,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "G 5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 275177,
+            "scheduled_start": 275177,
+            "writes": 1,
+            "tracker_value": 167,
+            "nibble_value": 167
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 275160,
+            "scheduled_start": 275159,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 275191,
+            "scheduled_start": 275191,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 280451,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 285742,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "A#5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 285740,
+            "scheduled_start": 285740,
+            "writes": 1,
+            "tracker_value": 141,
+            "nibble_value": 141
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 285763,
+            "scheduled_start": 285763,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 291034,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 291042,
+            "scheduled_start": 291042,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 296325,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "C 6",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 296343,
+            "scheduled_start": 296343,
+            "writes": 1,
+            "tracker_value": 125,
+            "nibble_value": 125
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "C 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 296326,
+            "scheduled_start": 296325,
+            "writes": 1,
+            "tracker_value": 1002,
+            "nibble_value": 1002
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 296366,
+            "scheduled_start": 296366,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 301617,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 306908,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "G 5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 306905,
+            "scheduled_start": 306906,
+            "writes": 1,
+            "tracker_value": 167,
+            "nibble_value": 167
+          },
+          {
+            "phrase": 1,
+            "note": "C 4",
+            "instrument": 1,
+            "command": "C37",
+            "tracker_start": 306919,
+            "scheduled_start": 306918,
+            "writes": 1,
+            "tracker_value": 499,
+            "nibble_value": 499
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 306942,
+            "scheduled_start": 306942,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 312200,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 312208,
+            "scheduled_start": 312208,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      },
+      {
+        "grid": 317491,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "D#5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 317509,
+            "scheduled_start": 317509,
+            "writes": 1,
+            "tracker_value": 211,
+            "nibble_value": 211
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "G 2",
+            "instrument": 2,
+            "command": "K12",
+            "tracker_start": 317492,
+            "scheduled_start": 317491,
+            "writes": 1,
+            "tracker_value": 669,
+            "nibble_value": 669
+          },
+          {
+            "phrase": 3,
+            "note": "2F",
+            "instrument": 5,
+            "command": "EA2",
+            "tracker_start": 317524,
+            "scheduled_start": 317524,
+            "writes": 1,
+            "tracker_value": 80,
+            "nibble_value": 80
+          }
+        ]
+      },
+      {
+        "grid": 322783,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          }
+        ]
+      },
+      {
+        "grid": 328075,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "C 5",
+            "instrument": 8,
+            "command": "",
+            "tracker_start": 328072,
+            "scheduled_start": 328072,
+            "writes": 1,
+            "tracker_value": 250,
+            "nibble_value": 250
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "37",
+            "instrument": 3,
+            "command": "E61",
+            "tracker_start": 328095,
+            "scheduled_start": 328095,
+            "writes": 2,
+            "tracker_value": 48,
+            "nibble_value": 48
+          }
+        ]
+      },
+      {
+        "grid": 333366,
+        "cells": [
+          {
+            "phrase": 4,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 1,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 2,
+            "note": "",
+            "instrument": null,
+            "command": ""
+          },
+          {
+            "phrase": 3,
+            "note": "39",
+            "instrument": 3,
+            "command": "E31",
+            "tracker_start": 333375,
+            "scheduled_start": 333375,
+            "writes": 2,
+            "tracker_value": 32,
+            "nibble_value": 32
+          }
+        ]
+      }
+    ]
+  },
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "project_sha256": "808133938a6c9c223ce3fe10fd449ca200ad3d826327e3ecc52721207a01af1c",
+  "voices": {
+    "passes_with_identical_register_log": 6,
+    "recombined_rms_error_pcm16": [
+      0.9633,
+      1.497
+    ],
+    "raw_usb_stems_sha256": "ada6c0d5226098b09246b9ebf12662fa03f27d195034f32bbad673b0df6d9a0f",
+    "output": "R",
+    "tap_gain": 0.5,
+    "tracks": {
+      "PU1": {
+        "spectral_cosine": 0.989761,
+        "windows": 1320,
+        "mean_per_window_cosine": 0.569597,
+        "p05_per_window_cosine": 0.0,
+        "level_difference_db": -0.0046,
+        "peak_a": 7081,
+        "peak_b": 7113,
+        "dominant_bin_matches": 1272,
+        "waveform_correlation": 0.613598,
+        "row_rms_correlation": 0.999663
+      },
+      "PU2": {
+        "spectral_cosine": 0.994666,
+        "windows": 1320,
+        "mean_per_window_cosine": 0.129035,
+        "p05_per_window_cosine": 0.0,
+        "level_difference_db": -0.0211,
+        "peak_a": 4126,
+        "peak_b": 4134,
+        "dominant_bin_matches": 1303,
+        "waveform_correlation": 0.446735,
+        "row_rms_correlation": 0.999908
+      },
+      "WAV": {
+        "spectral_cosine": 0.99966,
+        "windows": 1320,
+        "mean_per_window_cosine": 0.861811,
+        "p05_per_window_cosine": 0.0,
+        "level_difference_db": -0.0317,
+        "peak_a": 4057,
+        "peak_b": 4069,
+        "dominant_bin_matches": 1311,
+        "waveform_correlation": 0.994348,
+        "row_rms_correlation": 0.999708
+      },
+      "NOI": {
+        "spectral_cosine": 0.998493,
+        "windows": 1320,
+        "mean_per_window_cosine": 0.790397,
+        "p05_per_window_cosine": 0.0,
+        "level_difference_db": -0.0431,
+        "peak_a": 5901,
+        "peak_b": 5885,
+        "dominant_bin_matches": 1285,
+        "waveform_correlation": 0.714204,
+        "row_rms_correlation": 0.999987
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+  "emulator": "c782d1ea02d02b65b957e5b54378220f407d2886",
+  "probe_sha256": "173a3d524e2433b83eab741d82f5aaa6935928286618130b53143ce79822e5d1",
+  "duration_ms": 2410,
+  "models": [
+    {
+      "model": "p25q80",
+      "tests": [
+        {
+          "mode": 0,
+          "reset": 0,
+          "busy_polls": 0,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 0,
+          "refused": 0,
+          "reads": 407567,
+          "fetches": 577589102
+        },
+        {
+          "mode": 1,
+          "reset": 32,
+          "busy_polls": 3,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 1290,
+          "refused": 0,
+          "reads": 407567,
+          "fetches": 577586522
+        },
+        {
+          "mode": 5,
+          "reset": 0,
+          "busy_polls": 19,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 8170,
+          "refused": 0,
+          "reads": 407586,
+          "fetches": 577572762
+        },
+        {
+          "mode": 6,
+          "reset": 32,
+          "busy_polls": 0,
+          "save": "refused",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 0,
+          "stalls": 0,
+          "refused": 1,
+          "reads": 307299,
+          "fetches": 578150355
+        },
+        {
+          "mode": 7,
+          "reset": 0,
+          "busy_polls": 0,
+          "save": "refused",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 0,
+          "stalls": 0,
+          "refused": 1,
+          "reads": 307299,
+          "fetches": 578150355
+        }
+      ]
+    },
+    {
+      "model": "uc25hq80",
+      "tests": [
+        {
+          "mode": 0,
+          "reset": 0,
+          "busy_polls": 0,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 0,
+          "refused": 0,
+          "reads": 407565,
+          "fetches": 577589102
+        },
+        {
+          "mode": 1,
+          "reset": 32,
+          "busy_polls": 3,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 1290,
+          "refused": 0,
+          "reads": 407565,
+          "fetches": 577586522
+        },
+        {
+          "mode": 5,
+          "reset": 0,
+          "busy_polls": 19,
+          "save": "committed",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 215,
+          "stalls": 8170,
+          "refused": 0,
+          "reads": 407584,
+          "fetches": 577572762
+        },
+        {
+          "mode": 6,
+          "reset": 32,
+          "busy_polls": 0,
+          "save": "refused",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 0,
+          "stalls": 0,
+          "refused": 1,
+          "reads": 307299,
+          "fetches": 578150355
+        },
+        {
+          "mode": 7,
+          "reset": 0,
+          "busy_polls": 0,
+          "save": "refused",
+          "song_sha256": "aea35ad0bbb5c37760bf5537cd96c83d88f9373c666edd03ce82cec076f4b97b",
+          "windows": 0,
+          "stalls": 0,
+          "refused": 1,
+          "reads": 307299,
+          "fetches": 578150355
+        }
+      ]
+    }
+  ]
+}

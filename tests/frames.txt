@@ -1,0 +1,63 @@
+# Start the built-in keyboard exercise. It should open on the
+# populated channel without saving or requiring a connected computer.
+wait 800
+press SEL
+tap SAVE
+release SEL
+turn K2 4
+expect file 5
+wait 820
+shot key-menu.png
+tap SAVE
+expect channel 2
+expect page 2
+expect note 69
+expect slot 255
+expect dirty 0
+tap PLAY
+wait 640
+expect active 1
+expect key 69
+tap PLAY
+turn SELECT 8
+expect row 8
+expect command 6
+expect value 1
+tap FX
+expect page 7
+expect wave 1
+tap EDIT
+expect row 8
+turn K4 -1
+expect value 0
+turn K4 -1
+expect value 255
+tap FX
+expect wave 255
+tap EDIT
+turn K4 2
+expect value 1
+press SEL
+turn K4 -1
+release SEL
+expect value 241
+tap FX
+expect wave 241
+tap EDIT
+# Confirm before the template replaces any edits.
+press SEL
+tap SAVE
+release SEL
+turn K2 4
+expect file 5
+tap SAVE
+expect page 11
+expect dirty 1
+tap SAVE
+expect page 2
+expect channel 2
+expect dirty 0
+expect slot 255
+turn SELECT 8
+expect value 1
+

@@ -1,0 +1,112 @@
+# The panel keeps the diagnostic separate from the current project.
+wait 800
+expect note 60
+tap PLAY
+press SEL
+tap GLO
+tap GLO
+release SEL
+expect page 9
+expect play 1
+tap PLAY
+expect play 0
+tap GLO
+turn SELECT 4
+press SEL
+turn K1 1
+release SEL
+expect multitrack 1
+press SEL
+tap GLO
+tap GLO
+release SEL
+expect page 14
+expect check 0
+expect check_id 0
+expect check_color 0
+expect check_amp 0
+shot check.png
+listen
+where
+said Chip check DMG White key 1 Pulse 1 SQUARE
+turn K2 1
+turn K3 1
+turn K1 3
+expect check_color 1
+expect check_amp 1
+expect check_id 3
+turn K4 1
+wait 100
+expect check 1
+expect check_all 0
+where
+said CGB White key 12 Wave TRIANGLE 4 BIT Amp POCKET
+shot check-one.png
+turn K4 -1
+expect check 0
+turn K3 -1
+master 0
+usbwav check-zero.wav
+tapkey w0
+wait 450
+usbwavstop
+master 2048
+expect check_color 0
+expect check 1
+expect check_id 0
+tapkey w14
+expect check_color 1
+expect check_id 6
+expect check 1
+wait 1300
+expect check 0
+tapkey w8
+expect check_id 0
+tapkey b0
+expect check 0
+tapkey w15
+expect check_all 1
+expect check 1
+expect check_color 1
+tap PLAY
+expect check 0
+turn SELECT 4
+press SEL
+tap PLAY
+release SEL
+expect check_id 4
+expect check_all 0
+wait 1350
+expect check 0
+turn K2 -1
+usbwav check-dmg.wav
+tap PLAY
+expect check 1
+expect check_all 1
+wait 3420
+expect check_id 2
+shot check-all.png
+wait 7500
+expect check 0
+usbwavstop
+usbwav check-cgb.wav
+tapkey w15
+wait 11000
+expect check 0
+usbwavstop
+tap GLO
+expect page 9
+press SEL
+tap GLO
+release SEL
+tap PLAY
+expect check 1
+tap EDIT
+expect check 0
+expect page 2
+expect note 60
+expect play 0
+tap PLAY
+expect play 1
+tap PLAY
+expect play 0

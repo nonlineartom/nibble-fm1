@@ -1,0 +1,106 @@
+[
+  {
+    "model": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "packets": 9736,
+    "underruns": 0,
+    "clips": [
+      {
+        "sound": "BIT",
+        "key": 2,
+        "browser_frames": 11525,
+        "board_frames": 11877,
+        "band_similarity": 0.999601,
+        "onset_difference": 2049
+      },
+      {
+        "sound": "GO",
+        "key": 6,
+        "browser_frames": 10755,
+        "board_frames": 10934,
+        "band_similarity": 0.999943,
+        "onset_difference": 2305
+      },
+      {
+        "sound": "IH hold",
+        "key": 4,
+        "browser_frames": 32184,
+        "board_frames": 32460,
+        "band_similarity": 0.999986,
+        "onset_difference": 2305
+      },
+      {
+        "sound": "ZZ",
+        "key": 4,
+        "browser_frames": 4172,
+        "board_frames": 4105,
+        "band_similarity": 0.999995,
+        "onset_difference": 2305
+      }
+    ],
+    "slot": 32104,
+    "banks": [
+      618496
+    ],
+    "reopened": {
+      "sound": "ZZ",
+      "key": 4,
+      "browser_frames": 4172,
+      "board_frames": 4137,
+      "band_similarity": 0.999974,
+      "onset_difference": 2354
+    }
+  },
+  {
+    "model": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "packets": 9736,
+    "underruns": 0,
+    "clips": [
+      {
+        "sound": "BIT",
+        "key": 2,
+        "browser_frames": 11525,
+        "board_frames": 11877,
+        "band_similarity": 0.999601,
+        "onset_difference": 2049
+      },
+      {
+        "sound": "GO",
+        "key": 6,
+        "browser_frames": 10755,
+        "board_frames": 10934,
+        "band_similarity": 0.999943,
+        "onset_difference": 2305
+      },
+      {
+        "sound": "IH hold",
+        "key": 4,
+        "browser_frames": 32184,
+        "board_frames": 32460,
+        "band_similarity": 0.999986,
+        "onset_difference": 2305
+      },
+      {
+        "sound": "ZZ",
+        "key": 4,
+        "browser_frames": 4172,
+        "board_frames": 4105,
+        "band_similarity": 0.999995,
+        "onset_difference": 2305
+      }
+    ],
+    "slot": 32104,
+    "banks": [
+      618496
+    ],
+    "reopened": {
+      "sound": "ZZ",
+      "key": 4,
+      "browser_frames": 4172,
+      "board_frames": 4137,
+      "band_similarity": 0.999974,
+      "onset_difference": 2354
+    }
+  }
+]

@@ -1,0 +1,549 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "rate_hz": 44100,
+  "samples": [
+    5000,
+    33000
+  ],
+  "waveforms": [
+    {
+      "unshifted_correlation": 0.950519,
+      "correlation": 0.999986,
+      "reference_lag_samples": 0.8125,
+      "level_difference_db": -0.024,
+      "source": "PU1 A4 duty 0"
+    },
+    {
+      "unshifted_correlation": 0.912947,
+      "correlation": 0.999959,
+      "reference_lag_samples": 1.8125,
+      "level_difference_db": -0.024,
+      "source": "PU1 A4 duty 1"
+    },
+    {
+      "unshifted_correlation": 0.978677,
+      "correlation": 0.999968,
+      "reference_lag_samples": 0.8125,
+      "level_difference_db": -0.024,
+      "source": "PU1 A4 duty 2"
+    },
+    {
+      "unshifted_correlation": 0.912945,
+      "correlation": 0.999959,
+      "reference_lag_samples": 1.8125,
+      "level_difference_db": -0.024,
+      "source": "PU1 A4 duty 3"
+    },
+    {
+      "unshifted_correlation": 0.964796,
+      "correlation": 0.999946,
+      "reference_lag_samples": 1.125,
+      "level_difference_db": -0.024,
+      "source": "PU2 A4 duty 2"
+    },
+    {
+      "unshifted_correlation": 0.99994,
+      "correlation": 0.999995,
+      "reference_lag_samples": 0.125,
+      "level_difference_db": -0.023,
+      "source": "WAV A3 triangle"
+    },
+    {
+      "unshifted_correlation": 0.926879,
+      "correlation": 0.99982,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.018,
+      "source": "NOI 30 15-bit"
+    },
+    {
+      "unshifted_correlation": 0.851481,
+      "correlation": 0.998046,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.055,
+      "source": "NOI 33 15-bit"
+    },
+    {
+      "unshifted_correlation": 0.789024,
+      "correlation": 0.997469,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.081,
+      "source": "NOI 36 15-bit"
+    },
+    {
+      "unshifted_correlation": 0.792044,
+      "correlation": 0.995447,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.093,
+      "source": "NOI 38 15-bit"
+    },
+    {
+      "unshifted_correlation": 0.744827,
+      "correlation": 0.98149,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": 0.024,
+      "source": "NOI 3B 15-bit"
+    },
+    {
+      "unshifted_correlation": 0.946102,
+      "correlation": 0.99931,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.022,
+      "source": "NOI 2F 7-bit"
+    },
+    {
+      "unshifted_correlation": 0.783148,
+      "correlation": 0.997471,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": -0.081,
+      "source": "NOI 36 7-bit"
+    },
+    {
+      "unshifted_correlation": 0.754604,
+      "correlation": 0.981803,
+      "reference_lag_samples": 0.4375,
+      "level_difference_db": 0.159,
+      "source": "NOI 3B 7-bit"
+    }
+  ],
+  "registers": {
+    "PU1 divisor": {
+      "tested": 97,
+      "matched": 97
+    },
+    "PU2 divisor": {
+      "tested": 97,
+      "matched": 97
+    },
+    "WAV divisor": {
+      "tested": 97,
+      "matched": 97
+    },
+    "NOI NR43": {
+      "tested": 120,
+      "matched": 120
+    }
+  },
+  "commands": {
+    "ENV interval": {
+      "tested": 15,
+      "matched": 15
+    },
+    "E rate": {
+      "tested": 14,
+      "matched": 14
+    },
+    "O": {
+      "tested": 4,
+      "matched": 4
+    },
+    "S": {
+      "tested": 16,
+      "matched": 16
+    },
+    "W": {
+      "tested": 4,
+      "matched": 4
+    },
+    "C pitch within 1 timer unit": {
+      "tested": 5,
+      "matched": 5
+    },
+    "V pitch within 1 timer unit": {
+      "tested": 16,
+      "matched": 16
+    },
+    "P pitch within 1 timer unit": {
+      "tested": 13,
+      "matched": 13
+    }
+  },
+  "fm1_keyboard": [
+    {
+      "key": 0,
+      "midi": 53,
+      "divisor": 751,
+      "hz": 174.52996
+    },
+    {
+      "key": 1,
+      "midi": 54,
+      "divisor": 709,
+      "hz": 184.868829
+    },
+    {
+      "key": 2,
+      "midi": 55,
+      "divisor": 669,
+      "hz": 195.922272
+    },
+    {
+      "key": 3,
+      "midi": 56,
+      "divisor": 631,
+      "hz": 207.721078
+    },
+    {
+      "key": 4,
+      "midi": 57,
+      "divisor": 596,
+      "hz": 219.919463
+    },
+    {
+      "key": 5,
+      "midi": 58,
+      "divisor": 562,
+      "hz": 233.224199
+    },
+    {
+      "key": 6,
+      "midi": 59,
+      "divisor": 531,
+      "hz": 246.839925
+    },
+    {
+      "key": 7,
+      "midi": 60,
+      "divisor": 501,
+      "hz": 261.620758
+    },
+    {
+      "key": 8,
+      "midi": 61,
+      "divisor": 473,
+      "hz": 277.107822
+    },
+    {
+      "key": 9,
+      "midi": 62,
+      "divisor": 446,
+      "hz": 293.883408
+    },
+    {
+      "key": 10,
+      "midi": 63,
+      "divisor": 421,
+      "hz": 311.334917
+    },
+    {
+      "key": 11,
+      "midi": 64,
+      "divisor": 398,
+      "hz": 329.326633
+    },
+    {
+      "key": 12,
+      "midi": 65,
+      "divisor": 375,
+      "hz": 349.525333
+    },
+    {
+      "key": 13,
+      "midi": 66,
+      "divisor": 354,
+      "hz": 370.259887
+    },
+    {
+      "key": 14,
+      "midi": 67,
+      "divisor": 334,
+      "hz": 392.431138
+    },
+    {
+      "key": 15,
+      "midi": 68,
+      "divisor": 316,
+      "hz": 414.78481
+    },
+    {
+      "key": 16,
+      "midi": 69,
+      "divisor": 298,
+      "hz": 439.838926
+    },
+    {
+      "key": 17,
+      "midi": 70,
+      "divisor": 281,
+      "hz": 466.448399
+    },
+    {
+      "key": 18,
+      "midi": 71,
+      "divisor": 265,
+      "hz": 494.611321
+    },
+    {
+      "key": 19,
+      "midi": 72,
+      "divisor": 250,
+      "hz": 524.288
+    },
+    {
+      "key": 20,
+      "midi": 73,
+      "divisor": 236,
+      "hz": 555.389831
+    },
+    {
+      "key": 21,
+      "midi": 74,
+      "divisor": 223,
+      "hz": 587.766816
+    },
+    {
+      "key": 22,
+      "midi": 75,
+      "divisor": 211,
+      "hz": 621.194313
+    },
+    {
+      "key": 23,
+      "midi": 76,
+      "divisor": 199,
+      "hz": 658.653266
+    },
+    {
+      "key": 24,
+      "midi": 77,
+      "divisor": 188,
+      "hz": 697.191489
+    },
+    {
+      "key": 25,
+      "midi": 78,
+      "divisor": 177,
+      "hz": 740.519774
+    },
+    {
+      "key": 26,
+      "midi": 79,
+      "divisor": 167,
+      "hz": 784.862275
+    }
+  ],
+  "fm1_noise": [
+    215,
+    214,
+    213,
+    212,
+    199,
+    211,
+    197,
+    210,
+    183,
+    195,
+    181,
+    209,
+    167,
+    179,
+    165,
+    208,
+    151,
+    163,
+    149,
+    192,
+    135,
+    147,
+    133,
+    176,
+    119,
+    131,
+    117,
+    160,
+    103,
+    115,
+    101,
+    144,
+    87,
+    99,
+    85,
+    128,
+    71,
+    83,
+    69,
+    112,
+    55,
+    67,
+    53,
+    96,
+    39,
+    51,
+    37,
+    80,
+    23,
+    35,
+    21,
+    64,
+    7,
+    19,
+    5,
+    48,
+    3,
+    32,
+    16,
+    0,
+    223,
+    222,
+    221,
+    220,
+    207,
+    219,
+    205,
+    218,
+    191,
+    203,
+    189,
+    217,
+    175,
+    187,
+    173,
+    216,
+    159,
+    171,
+    157,
+    200,
+    143,
+    155,
+    141,
+    184,
+    127,
+    139,
+    125,
+    168,
+    111,
+    123,
+    109,
+    152,
+    95,
+    107,
+    93,
+    136,
+    79,
+    91,
+    77,
+    120,
+    63,
+    75,
+    61,
+    104,
+    47,
+    59,
+    45,
+    88,
+    31,
+    43,
+    29,
+    72,
+    15,
+    27,
+    13,
+    56,
+    11,
+    40,
+    24,
+    8
+  ],
+  "timing": [
+    {
+      "bpm": 40,
+      "lsdj_bpm": 39.996,
+      "dmg_grid_bpm": 39.996,
+      "exact_bpm": 40.0,
+      "lsdj_row_spread_ms": 2.812,
+      "dmg_grid_spread_ms": 2.789,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 75,
+      "lsdj_bpm": 74.972,
+      "dmg_grid_bpm": 74.972,
+      "exact_bpm": 75.0,
+      "lsdj_row_spread_ms": 2.812,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 100,
+      "lsdj_bpm": 99.915,
+      "dmg_grid_bpm": 99.916,
+      "exact_bpm": 100.0,
+      "lsdj_row_spread_ms": 2.834,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 120,
+      "lsdj_bpm": 120.017,
+      "dmg_grid_bpm": 120.017,
+      "exact_bpm": 120.001,
+      "lsdj_row_spread_ms": 2.857,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 3
+    },
+    {
+      "bpm": 125,
+      "lsdj_bpm": 125.011,
+      "dmg_grid_bpm": 125.011,
+      "exact_bpm": 125.0,
+      "lsdj_row_spread_ms": 0.023,
+      "dmg_grid_spread_ms": 0.023,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 128,
+      "lsdj_bpm": 127.988,
+      "dmg_grid_bpm": 127.988,
+      "exact_bpm": 127.999,
+      "lsdj_row_spread_ms": 0.023,
+      "dmg_grid_spread_ms": 0.023,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 175,
+      "lsdj_bpm": 175.015,
+      "dmg_grid_bpm": 175.015,
+      "exact_bpm": 175.0,
+      "lsdj_row_spread_ms": 2.766,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 2
+    },
+    {
+      "bpm": 200,
+      "lsdj_bpm": 200.019,
+      "dmg_grid_bpm": 200.017,
+      "exact_bpm": 200.0,
+      "lsdj_row_spread_ms": 2.834,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 2
+    },
+    {
+      "bpm": 255,
+      "lsdj_bpm": 255.105,
+      "dmg_grid_bpm": 255.108,
+      "exact_bpm": 255.0,
+      "lsdj_row_spread_ms": 2.789,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 1
+    },
+    {
+      "bpm": 256,
+      "lsdj_bpm": 255.975,
+      "dmg_grid_bpm": 255.975,
+      "exact_bpm": 255.998,
+      "lsdj_row_spread_ms": 0.068,
+      "dmg_grid_spread_ms": 0.023,
+      "max_error_samples": 2
+    },
+    {
+      "bpm": 295,
+      "lsdj_bpm": 295.219,
+      "dmg_grid_bpm": 295.222,
+      "exact_bpm": 295.0,
+      "lsdj_row_spread_ms": 2.834,
+      "dmg_grid_spread_ms": 2.812,
+      "max_error_samples": 1
+    }
+  ],
+  "discrepancies": []
+}

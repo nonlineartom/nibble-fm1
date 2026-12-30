@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171b18">
+<title>Nibble · Listening bench</title>
+<style>
+@font-face{font-family:Barlow;font-weight:400;src:url(data:font/woff2;base64,FONT_400)}
+@font-face{font-family:Barlow;font-weight:600;src:url(data:font/woff2;base64,FONT_600)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--ink:#f2f1e9;--shade:#a8aea7;--bg:#171b18;--edge:#383f38;--a:#ffaf81;--b:#d2f974;--dim:#788179;--mono:ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.44 Barlow,system-ui,sans-serif}
+main{width:min(1120px,92%);margin:auto;padding:26px 0 46px}
+header,header div,.title,.transport,.side,footer,.hardware,.meter,.seg,.tags{display:flex;align-items:center}
+header{justify-content:space-between;border-bottom:1px solid var(--edge);padding:0 0 19px}
+header div{gap:10px;font-size:30px;font-weight:600;letter-spacing:-1.7px}
+svg{width:33px;height:33px}
+header span,.label,.over,.tags,dt,.mini,summary,b{font:600 11px/1.4 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+header span{font-size:11px;color:var(--shade);margin:6px 0 0 8px}
+header a,footer a,.method a{color:var(--ink);text-underline-offset:4px}
+header a{text-decoration:none;background:#2c332d;padding:10px 16px;border-radius:6px;font-weight:600;font-size:15px}
+a:hover,button:hover{filter:brightness(1.16)}
+.title{justify-content:space-between;align-items:flex-end;margin:32px 0 24px;gap:16px}
+.title p{max-width:450px;margin:0;color:var(--shade);font-size:17px}
+h1,h2,h3{font-weight:600;letter-spacing:-.05em;line-height:1.04;margin:0}
+h1{font-size:clamp(39px,5.3vw,62px)}
+h2{font-size:31px}
+h3{font-size:22px}
+.console{display:grid;grid-template-columns:248px minmax(0,1fr);gap:28px}
+#library{display:flex;flex-direction:column;gap:3px}
+button,input{font:inherit;accent-color:var(--b)}
+button{border:0;cursor:pointer;background:#303630;color:var(--ink);padding:0;font-weight:600;border-radius:6px;transition:background .14s ease}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--a);outline-offset:4px}
+#library button{display:flex;align-items:center;text-align:left;gap:16px;background:transparent;padding:9px 12px}
+#library button:hover{background:#2a302b}
+#library button[aria-pressed=true]{background:#343d31;color:var(--b)}
+#library button b{display:block;min-width:29px;color:var(--dim)}
+#library button[aria-pressed=true] b{color:inherit}
+#library small{display:block;font-weight:400;font-size:14px;color:var(--shade)}
+.viewer{min-width:0}
+@media(min-width:931px){
+ .viewer{position:sticky;top:14px;align-self:start}
+ .viewer:has(#rowbox[open], #songinfo[open]){position:static}
+}
+.add-take{min-width:0}
+#local{border-top:1px solid var(--edge);margin-top:14px;padding:7px 10px}
+#local summary {color:var(--b)}
+#local select {min-width:0}
+#chipsettings {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0}
+#chipsettings select,#chipmeasure button {background:#242c23;padding:7px 10px;color:var(--ink);border-radius:5px;font:600 14px Barlow,system-ui}
+#chipsettings select{border:1px solid var(--edge)}
+#chipmeasure table{font:13px/1.15 var(--mono);width:100%;border-collapse:collapse;text-align:right;margin:10px 0}
+#chipmeasure th,#chipmeasure td{padding:5px;border-bottom:1px solid var(--edge)}
+#chipmeasure th{font-weight:500;color:var(--shade)}
+#chipmeasure td:first-child,#chipmeasure th:first-child{text-align:left}
+#chipmeasure button[aria-pressed=true],#chipmeasure button:hover {color:var(--b);background:#2c3729}
+#chipmeasure [aria-pressed]{width:100%;text-align:left}
+#chipmeasure button:focus-visible{outline:2px solid var(--b)}
+#chipmeasure #chipcsv{margin-left:auto}
+#chipmeasure summary{font-size:16px}
+@media(max-width:480px){
+ #chipmeasure th,#chipmeasure td{padding:4px 1px;font-size:11px}
+ #chipmeasure button{font-size:13px;padding:7px 5px}
+}
+#local p {font-size:14px;color:var(--shade);margin:4px 0 14px}
+#local button,#local select,#local input:not([type=file]){padding:7px 10px;min-height:36px;font:600 14px Barlow,system-ui;border-radius:5px}
+#local select,#local input:not([type=file]){background:#222823;border:1px solid #424c42;flex:1;width:108px}
+#local label {margin-bottom:9px;gap:8px;max-width:340px}
+#local .actions{display:flex;gap:7px;flex-wrap:wrap}
+#local #choose {background:var(--b);color:#17200c}
+#local #notice{overflow-wrap:anywhere;font-size:13px;margin:9px 0}
+#shift{font-variant-numeric:tabular-nums}
+#local.dropping {outline:2px dashed var(--b)}
+#local [hidden]{display:none}
+#sweepview{background:#101511;border:1px solid var(--edge);border-radius:8px;padding:4px;margin:0 0 14px;font:600 12px/1.3 var(--mono)}
+#sweeprows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+#sweeprows button{background:#1c221d;border:1px solid transparent;display:flex;align-items:center;justify-content:space-between;gap:.4em;padding:8px 10px;color:var(--shade)}
+#sweeprows button span{font:600 14px/1.2 Barlow;color:var(--ink)}
+#sweeprows button[aria-current=true]{border-color:var(--b);color:var(--b);background:#2c3729}
+#sweeprows button:hover{border-color:var(--ink)}
+#sweepplot{position:relative;margin-top:5px}
+#sweepplot svg{width:100%;height:78px;display:block}
+#sweepplot input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:crosshair}
+#sweepplot:has(:focus-visible){outline:2px solid var(--a)}
+#sweepplot path,#sweepplot line{stroke-width:1.6;fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+#sweepplot #sweepgrid{stroke:var(--edge);stroke-width:1}
+#sweepa{stroke:var(--a)}
+#sweepb{stroke:var(--b)}
+#sweeppos{stroke:var(--ink)}
+#sweepvalues{display:flex;align-items:center;gap:18px;padding:3px 6px 0;color:var(--shade);font-variant-numeric:tabular-nums}
+#sweepvalues span{min-width:9em}
+#sweepvalues #sweepcode{margin-left:auto;min-width:0}
+#sweepcsv{padding:5px 9px;font:inherit;color:var(--ink);background:#283129}
+@media(max-width:1080px){#sweeprows button{padding:7px 6px}}
+@media(max-width:670px){#sweeprows button{flex-direction:column;gap:1px}#sweepvalues{gap:7px;padding:3px 2px 0;font-size:10px}#sweepvalues span{min-width:8em}#sweepplot svg{height:70px}#sweepcsv{padding:6px}#sweeprows button span{font-size:13px}}
+@media(max-width:410px){#sweepview{font-size:11px}#sweepvalues{gap:4px;font-size:10px}#sweepvalues span{min-width:0}#sweepcsv{padding:5px}#sweeprows button{padding:6px 0}}
+#contactpanel{margin:5px 0 16px;border-radius:9px;padding:11px;background:#0e1310;border:1px solid var(--edge);font:600 12px/1.2 var(--mono)}
+#contactpanel .nhead,#contactpanel .ncaption{display:flex;justify-content:space-between;align-items:center;gap:7px}
+#keypads{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:10px 0}
+#keypads button{display:grid;align-items:center;grid-template-columns:auto 1fr;min-width:0;gap:1px 5px;padding:5px 8px;border:1px solid #363f39;border-radius:5px;background:#1d2420;color:var(--ink);font:600 13px/1.3 var(--mono);text-align:center}
+#keypads button:nth-child(even){margin-right:3px}
+#keypads button:nth-child(8n){margin:0}
+#keypads span{color:var(--shade);font-size:10px;grid-row:1/3}
+#keypads small{font-weight:400;font-size:11px;color:var(--shade)}
+#keypads .pairmate{border-color:#b1c28b}
+#keypads button[aria-current=true]{background:var(--b);color:var(--bg);border-color:var(--b)}
+#keypads button[aria-current=true] :is(span,small){color:#3a4a2c}
+#contactpanel button:hover{border-color:var(--ink)}
+#keychoices{display:flex;gap:4px}
+#keychoices button,#keycsv{font:600 13px Barlow;padding:7px 10px;background:#252d28;border-radius:4px}
+#keychoices button[aria-pressed=true]{color:var(--b);background:#33412e}
+#keynote{color:var(--b)}
+#keyscore{color:var(--shade)}
+@media(max-width:710px){#keypads{grid-template-columns:repeat(4,minmax(0,1fr))}#keypads button{padding:4px 6px;display:flex;justify-content:space-between}}
+@media(max-width:485px){#contactpanel{padding:8px;font-size:10px}#keychoices button,#keycsv{padding:6px;font-size:12px}#keypads button{padding:5px;display:grid}#contactpanel .ncaption{flex-wrap:wrap}}
+.banks #keypads button{grid-template-columns:1fr auto;gap:2px;margin:0;min-height:45px;padding:4px 7px}
+.banks #keypads button svg{display:block;grid-column:1/3;width:100%;height:21px;min-width:0;stroke:currentColor;fill:none}
+.banks #keypads button span{grid-row:auto;justify-self:start}
+.banks #keypads button strong{font-size:11px;justify-self:end}
+.banks #keypads button:not([aria-current=true]) svg{color:#b8c9b0}
+#bankread{display:grid;grid-template-columns:24% minmax(0,1fr);align-items:center;gap:14px;border-top:1px solid var(--edge);padding-top:8px;margin-top:8px}
+#bankshape{display:block;width:100%;height:52px;color:var(--b)}
+#banktime{color:var(--shade)}
+#bankbar{position:relative}
+#bankbars{width:100%;height:38px;display:block}
+#bankbar>input{position:absolute;left:0;top:0;width:100%;height:100%;margin:0;opacity:0;cursor:crosshair}
+#bankbar:focus-within{outline:1px solid var(--b);outline-offset:1px}
+#banktime>div+div{display:flex;justify-content:space-between;gap:3px;flex-wrap:wrap;margin:5px 0 0}
+#bankbars rect{fill:var(--b)}
+#bankbars .early{fill:var(--a)}
+#bankbars rect:not(.current){opacity:.45}
+#bankbars .cursor{opacity:1;fill:var(--ink)}
+@media(max-width:710px){.banks #keypads button{display:grid;min-height:42px;padding:4px 6px}.banks #keypads{grid-template-columns:repeat(8,minmax(0,1fr))}.banks #keypads button span{display:none}.banks #keypads button strong{grid-column:1/3;justify-self:center}.banks #keypads button svg{height:18px}.banks .ncaption{flex-wrap:wrap}#bankread{gap:7px}#banktime{font-size:10px}}
+@media(max-width:440px){.banks #keypads button{padding:4px 3px}.banks #keypads{gap:3px}#bankshape{height:42px}#bankread{grid-template-columns:19% minmax(0,1fr)}}
+#wavepair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 13px}
+#wavepair button{display:flex;align-items:center;gap:10px;padding:8px 12px;line-height:1.2;text-align:left;font:600 14px Barlow;background:#111511;color:var(--shade);border:1px solid var(--edge);border-radius:8px}
+#wavepair button[aria-current="true"]{border-color:var(--b);color:var(--ink);background:#253025}
+#wavepair button:hover{border-color:var(--ink)}
+#wavepair svg{height:40px;flex:1;min-width:36px;width:100%;max-width:132px;margin-left:auto}
+#wavepair path{fill:none;stroke:currentColor;stroke-width:1.5}
+#wavepair button[aria-current="true"] path{stroke:var(--b)}
+#wavepair small{display:block;font:600 11px var(--mono);color:var(--shade);margin-top:3px}
+@media(max-width:500px){#wavepair{gap:5px}#wavepair button{padding:6px;gap:5px}}
+#detail {overflow-wrap:anywhere}
+:is(#stems,#amps,#pitch,#path,#retrigger){display:flex;gap:4px;align-items:center;padding:3px;background:#101511;border-radius:8px;margin:8px 0 12px}
+:is(#stems,#amps,#pitch,#path,#retrigger) button{font:600 13px/1.2 var(--mono);letter-spacing:.035em;color:var(--shade);padding:9px 2px;flex:1;background:transparent;border-radius:5px}
+:is(#stems,#amps,#pitch,#path,#retrigger) button[aria-pressed=true]{color:var(--b);background:#2c3729}
+:is(#stems,#amps,#pitch,#path,#retrigger) button:hover:not([aria-pressed=true]){background:#253025}
+:is(#stems,#amps,#pitch,#path,#retrigger) button:focus-visible{outline:2px solid var(--b)}
+.side{justify-content:space-between;gap:14px}
+.over{color:var(--shade)}
+#detail{margin:9px 0 18px;color:#bdc4bb;min-height:2.8em;max-width:700px}
+.scope{background:#0c110f;border:1px solid #384237;border-radius:10px;padding:15px 16px 10px;overflow:hidden}
+.tags{justify-content:space-between;color:var(--dim)}
+#view{display:block;width:100%;height:204px;cursor:crosshair;touch-action:none;margin:6px 0 3px}
+.inspect,.inspect>div,#trial,#trial>div{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.inspect{justify-content:space-between;margin:0 0 10px}
+.inspect button,#trial button{color:var(--shade);font-size:14px;padding:7px 12px;background:#242a25}
+.inspect button[aria-pressed=true],#trial button{color:var(--ink);background:#394239}
+.inspect #blind{margin-left:auto}
+.inspect #blind[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#trial{padding:12px 14px;margin-top:14px;border-radius:8px;background:#101411;justify-content:space-between;gap:10px}
+#trial p{margin:0;font-size:14px;flex:1;min-width:168px}
+#trial button:disabled{opacity:.45;cursor:default}
+#trial #answerA{color:var(--a)}
+#trial #answerB{color:var(--b)}
+#trial #next{color:#111811;background:var(--ink)}
+#trial #tally{font:11px var(--mono);letter-spacing:.04em;color:var(--shade)}
+#unknown[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.transport{gap:12px;margin:16px 0}
+#play,#restart{width:47px;height:47px;display:grid;place-items:center;flex-shrink:0}
+#play{color:#151914;background:var(--ink)}
+#play svg,#restart svg{width:21px;height:21px}
+#restart{width:36px;background:transparent}
+#seek{flex:1;min-width:35px}
+#time{font:13px var(--mono);font-variant-numeric:tabular-nums;color:var(--shade)}
+.seg{border-radius:8px;background:#101411;padding:4px;gap:4px}
+.seg button{padding:11px 21px;background:transparent;font:600 16px Barlow,system-ui}
+.seg button span{display:inline-block;margin-right:10px;font:600 13px var(--mono)}
+#ref,.a{color:var(--a)}
+#nb,.b{color:var(--b)}
+#ref[aria-pressed=true]{background:var(--a);color:#151914}
+#nb[aria-pressed=true]{background:var(--b);color:#151914}
+.seg button:hover{background:#2a312b}
+#loop,#match {width:15px;height:15px}
+.listen{display:flex;gap:12px;align-items:center}
+.transport+.side{flex-wrap:wrap}
+#device{flex:1.25}
+label{color:var(--shade);font-size:15px;display:flex;align-items:center;gap:5px}
+.stats{border-top:1px solid var(--edge);display:grid;grid-template-columns:1fr 1fr 1fr;margin:18px 0 0;padding-top:16px}
+dt{color:var(--shade)}
+dd{font:23px/1.3 var(--mono);margin:4px 0 0;letter-spacing:-1px}
+dd small{font-size:14px;color:var(--shade);letter-spacing:0}
+#help{margin:10px 0 0;color:var(--shade);font-size:14px;min-height:3em}
+.bench{margin:35px 0 8px;border-top:1px solid var(--edge);padding:28px 0 16px}
+.bench p,.method{color:var(--shade)}
+@media(min-width:931px) and (max-height:905px){
+ .viewer:has(.banks) :is(#detail,#retrigger,#contactpanel){margin-block:6px 9px;min-height:0}
+ .viewer:has(.banks) .transport{margin:9px 0}
+ .viewer:has(.banks) #view{height:clamp(105px,calc(100vh - 660px),185px)}
+ .viewer:has(.banks) .scope{padding-block:9px 7px}
+}
+@media(max-width:930px) and (max-height:886px){
+ .viewer:has(.banks) #view{height:126px}
+ .viewer:has(.banks) #detail{margin-bottom:8px}
+ .viewer:has(.banks) .transport{margin-block:10px}
+}
+.hardware{align-items:flex-start;gap:40px;margin:18px 0 0}
+.hardware>div{flex:1}
+.hardware .n{font:26px/1.3 var(--mono);letter-spacing:-1px}
+.hardware p{margin:6px 0;font-size:15px}
+summary{cursor:pointer;color:var(--ink);padding:10px 0}
+footer{border-top:1px solid var(--edge);margin-top:28px;padding-top:17px;justify-content:space-between;gap:16px}
+.mini{font-size:10px;color:var(--shade)}
+@media(max-width:930px){
+ .console{grid-template-columns:1fr;gap:20px}
+ #library{flex-flow:row nowrap;overflow:auto;padding-bottom:5px;scrollbar-width:thin}
+ #library button{white-space:nowrap;flex-wrap:nowrap;gap:8px;padding:8px 12px;background:#222823}
+ .title{display:block}
+ .title p{margin-top:10px;max-width:610px}
+ #detail{min-height:0}
+}
+@media(max-width:650px){
+ main{width:92%;padding-top:18px}
+ header span{display:none}
+ .title{margin:26px 0 18px}
+ .title p{font-size:15px}
+ .hardware{display:grid;gap:13px}
+ .hardware>div{border-left:2px solid var(--edge);padding-left:14px}
+ .seg button{padding:10px 10px;font-size:15px}
+ .inspect button{font-size:13px;padding:7px 9px}
+ .inspect #blind{margin-left:0}
+ .inspect{gap:6px}
+ .side{gap:5px;flex-wrap:wrap}
+ .seg button span{margin-right:6px}
+ .scope{padding:10px}
+ .side.titleline{align-items:flex-start}
+ #view{height:174px}
+ .stats{gap:7px}
+ dt{font-size:9px;letter-spacing:.01em}
+ dd{font-size:18px}
+ dd small{font-size:12px}
+ .transport{gap:6px}
+ #time{font-size:11px}
+ .mini{font-size:9px}
+ .over{font-size:10px;max-width:90px;text-align:right}
+ .bench{margin-top:20px}
+ footer{align-items:flex-start}
+}
+/* SONG_CSS */
+/* ROW_STYLE */
+/* PIN_STYLE */
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#d2f974"/><path d="M5 22h4V11h5v11h5V11h8" stroke="#141914" stroke-width="3" fill="none"/></svg>Nibble<span>FM-1 tracker</span></div>
+ <nav class="topactions"><button id="compare-song" type="button">Compare a song</button><a href="Nibble.html">Open tracker &#8599;</a></nav>
+</header>
+<div class="title"><h1>Listening bench</h1><p>Switch between LSDj 9.4.2 and Nibble on the same playhead. For single notes, you can also hear the Game Boy sound registers driven directly in SameBoy.</p></div>
+<div class="console">
+ <div class="add-take">
+  <nav id="library" aria-label="Listening tests"></nav>
+  <details id="local">
+   <summary>Add a recording</summary>
+   <label>Test <select id="rec-kind"><option value="song">Bit Test</option><option value="chip">Chip Check</option></select></label>
+   <p id="song-hint">Record all 64 rows of Bit Test from the beginning. Open a WAV or drop it here. Your recording stays in this tab.</p>
+   <p id="chip-hint" hidden>Record <a href="Chip-Check.gb" download>Chip Check</a> from START through DONE. Leave the gaps intact. Open or drop a WAV. Audio stays here.</p>
+   <label id="song-target">Compare to <select id="target" aria-label="Compare your recording to"><option value="0">LSDj DMG</option><option value="1">Nibble DMG</option><option value="2">LSDj CGB</option><option value="3">Nibble CGB</option></select></label>
+   <input type="file" id="takefile" accept=".wav,.wave,audio/wav,audio/x-wav" hidden>
+   <div class="actions"><button id="choose" type="button">Open WAV</button><button id="remove" type="button" hidden>Remove</button></div>
+   <p id="notice" role="status">7.68 to 60 seconds. Mono or the first two channels. PCM or float.</p>
+   <div id="adjust" hidden>
+    <label>Start sample <input type="number" id="shift" min="0" step="1" inputmode="numeric"></label>
+    <button id="realign" type="button">Auto align</button>
+   </div>
+  </details>
+ </div>
+ <section class="viewer" aria-label="Compare recordings">
+  <div class="side titleline"><h2 id="name"></h2><span class="over" id="tag"></span>
+   <div id="revision" role="group" aria-label="Bit Test Game Boy model" hidden>
+    <button id="onmono" title="Original Game Boy">DMG-B</button>
+    <button id="oncolor" title="Game Boy Color">CGB-E</button>
+   </div>
+  </div>
+  <p id="detail"></p>
+  <div id="stems" role="group" aria-label="Bit Test voices" hidden>
+   <button>Mix</button>
+   <button title="First pulse only">PU1</button>
+   <button title="Second pulse only">PU2</button>
+   <button title="Wave only">WAV</button>
+   <button title="Noise only">NOI</button>
+   <button id="device" title="Compare the compiled firmware in the FM-1 emulator with LSDj" hidden>FM-1 sim</button>
+  </div>
+  <div id="amps" role="group" aria-label="Nibble amplifier model" hidden>
+   <button>DMG</button><button>Pocket</button><button>Color</button>
+  </div>
+  <div id="retrigger" role="group" aria-label="Restart comparison" hidden>
+   <button>DMG-B</button><button>CGB-E</button>
+  </div>
+  <div id="wavepair" role="group" aria-label="Jump to a wave frame" hidden>
+   <button><span>Triangle<small>FRAME 00</small></span><svg viewBox="0 0 130 40" aria-hidden="true"><path/></svg></button>
+   <button><span>Ramp<small>FRAME 01</small></span><svg viewBox="0 0 130 40" aria-hidden="true"><path/></svg></button>
+  </div>
+  <div id="contactpanel" hidden>
+   <div class="nhead">
+    <div id="keychoices" role="group" aria-label="Key playback range"><button data-loop="0" aria-pressed="true">All keys</button><button data-loop="2">Loop pair</button><button data-loop="1">Loop key</button></div>
+    <button id="keycsv">Save CSV</button>
+   </div>
+   <div id="keypads" role="group" aria-label="Play a white key. Odd keys use long noise. Even keys use short noise."></div>
+   <div class="ncaption"><span id="keynote"></span><span id="keyscore"></span></div>
+   <div id="bankread" hidden>
+    <svg id="bankshape" viewBox="-2 -1 132 34" preserveAspectRatio="none" aria-label="Current 32-point WAV shape" role="img">
+     <path d="M0 16H128" stroke="#445243" stroke-width="0.75" stroke-dasharray="2 2"/>
+     <path id="bankpath" fill="none" stroke="currentColor" stroke-width="1.35" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div id="banktime">
+     <div id="bankbar"><svg id="bankbars" viewBox="0 0 320 38" preserveAspectRatio="none" aria-hidden="true"></svg>
+     <input type="range" id="bankseek" min="0" max="31" step="1" aria-label="Jump to a WAV transfer"></div>
+     <div><span id="bankid"></span><span id="bankdelta"></span></div>
+    </div>
+   </div>
+  </div>
+  <div id="sweepview" hidden>
+   <div id="sweeprows" role="group" aria-label="Jump to a PU1 command"></div>
+   <div id="sweepplot">
+    <svg id="sweepsteps" viewBox="0 0 1000 94" preserveAspectRatio="none" aria-hidden="true">
+     <path id="sweepgrid"/><path id="sweepa"/><path id="sweepb"/>
+     <line id="sweeppos" y1="0" y2="94"/>
+    </svg>
+    <input type="range" id="sweepseek" min="0" max="81999" step="1" aria-label="Sample in pulse timer trace">
+   </div>
+   <div id="sweepvalues">
+    <span class="a" id="sweepHzA"></span><span class="b" id="sweepHzB"></span>
+    <span id="sweepcode" title="Channel 1 sweep register"></span>
+    <button id="sweepcsv" title="Download every timer change" aria-label="Download pulse timer CSV">CSV ↓</button>
+   </div>
+  </div>
+  <div id="pitch" role="group" aria-label="Noise pitch behavior on both instruments" hidden>
+   <button>FREE</button><button>SAFE</button>
+  </div>
+  <div id="path" role="group" aria-label="Game Boy program and chip revision on A" hidden>
+   <button>LSDj DMG</button><button>Chip DMG</button><button>LSDj CGB</button><button>Chip CGB</button>
+  </div>
+  <div class="inspect">
+   <div role="group" aria-label="Display">
+    <button id="timeview" aria-pressed="true">Waveform</button>
+    <button id="frequency" aria-pressed="false">Spectrum</button>
+   </div>
+   <div id="channelpair" role="group" aria-label="Displayed channel">
+    <button id="left" aria-label="Left channel" aria-pressed="true">L</button>
+    <button id="right" aria-label="Right channel" aria-pressed="false">R</button>
+   </div>
+   <button id="blind" aria-pressed="false">Blind test</button>
+  </div>
+  <div class="scope">
+   <div class="tags"><span class="a" id="alabel">A &nbsp; LSDj</span><span id="rateinfo">44.1 kHz</span></div>
+   <canvas id="view" aria-label="Synchronized waveforms. Use the position slider to seek."></canvas>
+   <div class="tags"><span class="b" id="blabel">B &nbsp; Nibble</span><span id="unit"></span></div>
+  </div>
+  <div class="transport">
+   <button id="play" type="button" aria-label="Play" title="Space"></button>
+   <button id="restart" aria-label="Restart" title="Restart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M4 9a9 9 0 1 1 1 9"/></svg></button>
+   <input type="range" id="seek" min="0" max="1" step="0.001" value="0" aria-label="Position">
+   <output id="time"></output>
+  </div>
+  <div class="side">
+   <div class="seg"><button id="ref" title="A" aria-pressed="true"><span>A</span>LSDj</button><button id="nb" title="B" aria-pressed="false"><span>B</span>Nibble</button><button id="unknown" title="Play the hidden source (X)" aria-pressed="false" hidden>X</button></div>
+   <div class="listen">
+    <label title="Turn down the louder take to the same RMS level for listening only"><input type="checkbox" id="match"> Match level</label>
+    <label><input type="checkbox" id="loop" checked> Loop</label>
+   </div>
+  </div>
+  <div id="trial" hidden>
+   <p id="task" role="status"></p>
+   <span id="tally"></span>
+   <div>
+    <button id="answerA">X is A</button><button id="answerB">X is B</button>
+    <button id="next" hidden>Next trial</button>
+   </div>
+  </div>
+  <dl class="stats">
+   <div><dt id="metric"></dt><dd id="score"></dd></div>
+   <div><dt>Level B − A</dt><dd id="db"></dd></div>
+   <div><dt id="laghead"></dt><dd id="lag"></dd></div>
+  </dl>
+  <p id="help"></p>
+  <details id="pinbox" hidden>
+    <summary>Inspect digital levels <span class="over" id="pinbadge"></span></summary>
+    <div class="pinbar">
+      <div id="pinpair" role="group" aria-label="Inspect a waveform from Key Waves">
+        <button type="button">Triangle 00</button>
+        <button type="button">Ramp 01</button>
+      </div>
+      <strong id="pinpitch"></strong>
+      <button id="pinzoom" type="button" aria-pressed="false">Zoom to edge</button>
+      <button id="getpins" type="button">Save CSV</button>
+    </div>
+    <div class="pinplot">
+      <div class="tags"><span class="a">DMG-B gates</span><span>4,194,304 Hz</span></div>
+      <svg id="pinlines" role="img" viewBox="0 0 800 184" preserveAspectRatio="none" aria-label="Two aligned digital traces with the selected transition marked">
+        <path id="pingrid"/><path id="pina"/><path id="pinb"/><path id="pinmark"/>
+      </svg>
+      <div class="tags"><span class="b">Nibble DAC input</span><span id="pinspan"></span></div>
+    </div>
+    <div class="pinbar pinmove">
+      <button type="button" id="pinprev" aria-label="Previous change">←</button>
+      <input type="range" id="pinseek" min="0" step="1" value="0" aria-label="Digital transition">
+      <button type="button" id="pinnext" aria-label="Next change">→</button>
+      <button type="button" id="pinworst">Largest gap</button>
+    </div>
+    <dl id="pinread" aria-live="polite" aria-atomic="true">
+      <div><dt>Change</dt><dd id="pinat"></dd></div>
+      <div><dt>Level</dt><dd id="pincode"></dd></div>
+      <div><dt>DMG clocks</dt><dd id="pinclock"></dd></div>
+      <div><dt>Nibble − DMG</dt><dd id="pindiff"></dd></div>
+    </dl>
+    <p id="pinresult"></p>
+    <p class="pinnote">This separate test compares the four-bit levels of a <a href="https://github.com/msinger/dmg-sim/tree/786f8c8aaac7ae507eac2a59f2a7d3d5e91dfe66">DMG-B circuit simulation</a> and Nibble before either output filter. Both start at the first rise in the shape. Choose Largest gap to magnify one change. Each division then spans one DMG clock. The audio above stays on its original timeline.</p>
+  </details>
+  <details id="rowbox" hidden>
+    <summary>Inspect note timing <span class="over" id="here"></span></summary>
+    <div class="rowtools">
+      <div id="blocks" role="group" aria-label="Go to a group of 16 rows"></div>
+      <button id="repeat16" aria-pressed="false">Loop 16 rows</button>
+      <button id="getrows" title="Export all 104 note measurements">Save CSV</button>
+    </div>
+    <div id="rowkeys" role="group" aria-label="Seek to a row"></div>
+    <table id="rowdata">
+      <caption class="visually-hidden">Bit Test notes and the last trigger for each note</caption>
+      <thead>
+       <tr><th>Lane</th><th>Cell</th><th class="a">A reg</th><th class="b">B reg</th>
+           <th class="a">A start</th><th class="b">B start</th><th>B − A</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p class="rowhelp" id="rowhelp"></p>
+    <p class="rowhelp">Cells show note, instrument and command. Registers are hexadecimal, with NR43 for noise. Times are samples from the Nibble row boundary. A uses LSDj’s last trigger for the note, B uses the engine’s scheduled time. A negative difference means B is earlier. Empty cells can still sound.</p>
+  </details>
+  <section id="chipmeasure" aria-label="Chip Check measurements" hidden>
+   <div id="chipsettings">
+    <label>Compare to <select id="chipref"><option value="0">Nibble DMG</option><option value="1">Chip DMG</option><option value="2">LSDj DMG</option><option value="3">Nibble CGB</option><option value="4">Chip CGB</option><option value="5">LSDj CGB</option></select></label>
+    <label>Input <select id="chipchannel"><option value="0">Left</option><option value="1">Right</option></select></label>
+    <button type="button" id="chipcsv">Save readings</button>
+   </div>
+   <table aria-label="Select a reading to hear it">
+    <thead><tr><th>Listen</th><th>Input Hz</th><th>Δ cents</th><th>Δ dB</th><th>Score</th></tr></thead>
+    <tbody id="chiprows"></tbody>
+   </table>
+  </section>
+  <details id="songinfo" hidden>
+   <summary>Project and register details</summary>
+   <p id="songfacts"></p>
+   <div class="song-actions">
+    <button id="trace" type="button">Save register log</button>
+    <button id="song-edit" type="button">Change settings</button>
+    <button id="song-remove" type="button">Clear files</button>
+   </div>
+  </details>
+ </section>
+</div>
+<section class="bench">
+ <h2>Physical Game Boy checks</h2>
+ <p>These are separate tests against published DMG-01 recordings. Nibble used the same pulse and noise register settings. The built-in comparisons come from the emulator and firmware.</p>
+ <div class="hardware" id="hardware"></div>
+</section>
+<details class="method"><summary>Measurement details and sources</summary>
+ <p>The built-in examples use original test material. A uses the unchanged tracker or Chip Check in <a href="https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5">SameBoy 1.0.5</a> with accurate high-pass filtering. B uses the same C synthesis and timing code as the FM-1 build. Neither side has been mastered, equalized or time-stretched. Switching sources uses a short fade. In Bit Test, FM-1 sim plays the speaker output of the compiled package in the FM-1 processor emulator. Both speaker captures use MASTER at 850/1023. It is a simulation with no physical audio path.</p>
+ <p>Switch DMG-B and CGB-E to change both timer models. Nibble uses the same DMG output filter for both. Inspect note timing shows the pitch register or noise setting for 104 events. A comes from writes made by LSDj. B comes from the C sequencer, including the time it schedules the last trigger. These are logical times, so a perfect match here can still sound different. Save CSV includes absolute sample numbers. The table above shows offsets from each row. Loop 16 rows repeats one block of each recording.</p>
+ <p>On a DMG tone or Key Waves, open Inspect digital levels to compare the two oscillator signals on a separate clock. An original test program sets the circuit registers directly. For Nibble the values come from the C engine at the input to its anti-alias filter. The pin data excludes the initial register transfer. Time is measured from one transition and the rate stays fixed. One Nibble time step is 1/32 of an audio sample, about 0.709 microseconds. Change, Level and DMG clocks describe the selected transition. The CSV includes the values and times on both sides.</p>
+ <p>In Key Waves, A plays a fresh LSDj save of the keyboard example. B plays the first stereo channel of the simulated FM-1 USB output when available. One A4 changes shape at row 08. The two drawings show the 64 four-bit levels written to Game Boy wave RAM. Click either to seek. Both sides start from the first trigger and use the same one-second excerpt, with no movement of the second attack.</p>
+ <p>In Pulse Sweep, each button jumps to an S command on the held C4. The orange line follows the carrier timer while LSDj runs. The green line follows Nibble’s C engine. Both show 131,072 divided by the pulse timer period, sampled at 44.1 kHz. The USB audio is checked separately against the same engine. The step count omits 24 samples on each side of a command to isolate sustained changes. The plot, CSV and waveform score retain the complete clip, including temporary gates and register writes.</p>
+ <p>In Pulse restart and Wave restart, switching chip changes both A and B. In Start timing, only A changes. One version waits six more video frames before Play. Both versions begin at the first trigger. The peak uses a 1 Hz frequency grid over samples 2,048 through 16,383.</p>
+ <p>Bit Test begins at the first trigger, on WAV. In Mix you can display either stereo channel. Select PU1, PU2, WAV or NOI to isolate a voice without moving the playhead. The Game Boy passes use the same register writes at the same sample positions. Each solo uses the right output with a fully muted pass subtracted to remove the shared startup transient. The FM-1 solos use individual USB taps at half amplitude for the same mixer scale. Each solo score compares the spectra across all 64 rows. For the single-note tests, the smaller view shows 12 ms around a movable sample position. The reported waveform score is normalized correlation over samples 5,000 to 32,999 after removing DC. Noise allows one fixed delay of up to two samples in either direction. Pulse and wave allow a reference lag below 150 samples. The plotted and audible signals retain their original phase.</p>
+ <p>For Square through Fast noise, the LSDj buttons play one tracker note. The Chip buttons run our <a href="Chip-Check.gb" download>Chip Check ROM</a> on the same emulated sound chip, with no tracker. DMG means DMG-B and CGB means CGB-E. Both B takes use the DMG output filter and the corresponding timer model. The direct pulse and wave comparisons allow twelve samples in either direction. The four-bit wave starts at its final pitch in Chip Check, while the tracker briefly uses another timer. For a hardware check, run the ROM on your own Game Boy and press START once for all seven signals.</p>
+ <p>In Synth keys, pick a bank to compare a complete forward and reverse pass at A4. The small waves show each bank’s first frame. The larger one follows LSDj’s wave RAM. Select Loop bank to repeat one key or drag across the timing bars to inspect an update. Each contact starts at the first NR34 trigger on A and the independently measured engine onset on B. The CSV includes the packed levels and both timelines, with 44,100 samples per second.</p>
+ <p>Low pulse keeps the same DMG-B reference on A. B uses Nibble’s DMG, Pocket or Color output stage. We compared these filters with <a href="https://psgcabal.github.io/gbsoundcomparison/">published plots of a single pulse period on hardware</a>. The figures above use different tests with audio recordings. Low pulse shows 32 ms and uses samples 5,000 to 32,999 with no alignment adjustment. The optional filters represent individual examples. Color revisions in particular can vary.</p>
+ <p>On Short DMG and Short CGB, FREE and SAFE change the noise instrument on both A and B. In SAFE each pitch change retriggers the shift register. The FREE result can depend on chip revision and start time. The reference for each button is a separate performance of the same one-note test.</p>
+ <p>In Spectrum view both traces use the same logarithmic frequency axis. The graph uses a 1,024-sample Hann window at the playhead. Move across it to read a frequency bin. The changing tones have a spectrum score. It measures cosine similarity of the concatenated FFT magnitudes over 169 windows, 256 samples apart. Each window has its mean removed. This score ignores phase. A close spectral match can still sound different.</p>
+ <p>Blind test assigns X to A or B at random for each of eight trials. Listen with A, B and X on the same timeline, then choose which reference you think matches X. In blind mode every switch fades down and back up. Choose Match level to reduce a loudness cue. It turns down the louder take to match the quieter one using the RMS of the whole clip across all channels. It never boosts audio and does not change the plots or measurements. Equal electrical levels can still sound different. Changing tests clears the score.</p>
+ <p>For a song comparison the browser checks your local, unmodified <a href="https://www.littlesounddj.com/lsd/latest/rom_images/stable/">LSDj 9.4.2</a> program, then runs it in SameBoy with a separate save in memory. The worker uses a silent startup program. Your original files stay unchanged. Each side starts at its own first trigger. The FM-1 mixer is neutral, with the DMG output filter and the timer matching the chosen chip. The spectrum score pools both channels across 1,024-sample Hann windows with 512-sample hops. Waveform is the centered sample correlation at the same speed. Neither score adjusts for phase. Kit sounds, speech and random commands can differ.</p>
+ <p>For a local Bit Test recording, the first two channels are resampled to 44.1 kHz if needed. The alignment uses one fixed offset, with no tempo correction. Choose which reference to use for A. A mono file is compared with the mean of the left and right reference samples. The level and correlation values refer to your selected window. Repeated sections can make the automatic start ambiguous. You can adjust the first sample by hand.</p>
+ <p>In Add a recording, select Chip Check for a complete seven-tone WAV. Detection uses AC power and the spacing of the gaps. Pick your recorded channel and reference, then select a row to compare the first second of that signal. Each score is the cosine similarity of two average spectra over samples 5,000 to 32,999. The calculation uses the square root of the summed power at each frequency across 1,024-sample Hann windows with 512-sample hops. It ignores phase. The first four tests estimate the fundamental near the requested pitch. Cents and dB show your recording relative to A. The capture clock, analogue path and gain also affect these values. No speed or pitch correction is applied. Save readings downloads a local CSV.</p>
+ <p>For the hardware checks we measured <a id="pulses" href="#">published DMG-01 pulse tests</a> and <a id="noise" href="#">noise tests</a>. The pulse result uses a steady note with timer register 0x6D7. Sweep values are median absolute relative frequency errors across 19 windows. The noise summary shows the range of three full-clip correlation scores. For test cases, limits and methods see the <a href="../docs/Authenticity.md">test report</a> in the source package.</p>
+</details>
+<footer><span class="mini">Space &nbsp; Play / pause &nbsp;&nbsp; A / B &nbsp; Switch &nbsp;&nbsp; ← / → &nbsp; Test</span><span class="mini">Nibble 1.0 RC1 &nbsp; · &nbsp; Offline</span></footer>
+</main>
+<dialog id="songwindow" aria-labelledby="songtitle">
+ <div class="songtitle"><b>Local comparison</b><button type="button" id="dismiss-song" aria-label="Close">&#215;</button></div>
+ <h2 id="songtitle">Compare a song</h2>
+ <p>Use your copy of LSDj to hear the same project on both engines. Files stay in this tab.</p>
+ <div id="pickers">
+  <div class="pick">
+   <div><b>01 &nbsp; LSDj 9.4.2</b><span id="rom-name">Unmodified .gb file</span></div>
+   <input type="file" id="program" accept=".gb,.gbc" hidden>
+   <button type="button" id="pick-rom">Choose ROM</button>
+  </div>
+  <div class="pick">
+   <div><b>02 &nbsp; Project</b><span id="project-name">Bit Test · included</span></div>
+   <input type="file" id="project" accept=".nib,.lsdsng,.sav" hidden>
+   <button type="button" id="pick-project">Choose song</button>
+  </div>
+ </div>
+ <p class="tiny">Use .nib, .lsdsng or the working song in a .sav. Start on row 00. <button type="button" id="use-default" hidden>Use Bit Test</button></p>
+ <div class="song-options">
+  <label>Game Boy model<select id="chip"><option value="dmg">Original · DMG-B</option><option value="cgb">Color · CGB-E</option></select></label>
+  <label>Duration<select id="duration"><option value="338688">7.68 s · Bit Test</option><option value="176400">4 seconds</option><option value="352800">8 seconds</option><option value="705600">16 seconds</option></select></label>
+ </div>
+ <div class="song-progress" hidden><progress max="100" id="progress"></progress></div>
+ <p role="status" id="song-status">Choose the unzipped program or drop both files here.</p>
+ <div class="song-actions">
+  <button type="button" id="forget" hidden>Clear files</button>
+  <button type="button" id="run-song" disabled>Compare</button>
+ </div>
+</dialog>
+<script type="application/octet-stream" id="bench-wasm">BUILT_DUET</script>
+<script type="application/x-nibble" id="bench-worker">BUILT_WORKER</script>
+<script>
+const takes=BUILT_TAKES,hardware=BUILT_HARDWARE;
+const boardExample = null /* BOARD_EXAMPLE */
+/* SCOPE_JS */
+/* ROW_JS */
+/* PIN_JS */
+/* SWEEP_JS */
+/* CONTACT_JS */
+/* COMPARE_JS */
+/* CAPTURE_JS */
+/* CHIP_JS */
+/* SONG_JS */
+</script>
+<!-- Nibble · MPL-2.0. Barlow SIL Open Font License
+BUILT_OFL -->
+<!-- BUILT_CREDITS -->
+</body>
+</html>

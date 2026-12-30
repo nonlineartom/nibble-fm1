@@ -1,0 +1,44 @@
+# The Files menu selects the same project as New > Pulse Sweep.
+wait 820
+press SEL
+tap SAVE
+release SEL
+turn K2 5
+expect file 6
+turn PRESET -1
+expect file 5
+turn PRESET 1
+expect file 6
+turn PRESET 1
+expect file 0
+turn PRESET -1
+expect file 6
+tap SAVE
+expect slot 255
+expect dirty 0
+expect row 0
+expect channel 0
+expect nr10 39
+expect sweep 67
+expect code 25
+expect command 15
+expect value 21
+turn SELECT 4
+wait 1220
+expect value 8
+expect nr10 47
+shot held-sweep.png
+turn SELECT 4
+expect nr10 39
+turn SELECT 4
+expect nr10 0
+tap FX
+expect page 3
+expect sweep 67
+tap EDIT
+expect row 12
+tap PLAY
+wait 230
+expect active 1
+tap PLAY
+

@@ -1,0 +1,949 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "stride": [
+    1,
+    7,
+    11,
+    13,
+    5
+  ],
+  "count": 1792,
+  "transitions": {
+    "seed": 3047,
+    "pattern_sha256": "6b088b5896c12b272bfd5713e06db8b70f8ae4d1b2bb8ed847aac507f5ad44f9",
+    "groups": {
+      "repeat": {
+        "cases": 39,
+        "ticks": 2652
+      },
+      "forward": {
+        "cases": 4,
+        "ticks": 272
+      },
+      "wrap": {
+        "cases": 4,
+        "ticks": 272
+      },
+      "left": {
+        "cases": 12,
+        "ticks": 816
+      },
+      "right": {
+        "cases": 12,
+        "ticks": 816
+      },
+      "track_hops": {
+        "cases": 8,
+        "ticks": 544
+      },
+      "table_hops": {
+        "cases": 8,
+        "ticks": 544
+      },
+      "self": {
+        "cases": 4,
+        "ticks": 272
+      },
+      "missed": {
+        "cases": 4,
+        "ticks": 272
+      },
+      "held_chord": {
+        "cases": 6,
+        "ticks": 408
+      },
+      "tied_chord": {
+        "cases": 6,
+        "ticks": 408
+      },
+      "chords": {
+        "cases": 64,
+        "ticks": 4736
+      },
+      "slide": {
+        "cases": 64,
+        "ticks": 4736
+      },
+      "hop": {
+        "cases": 64,
+        "ticks": 4736
+      },
+      "table": {
+        "cases": 64,
+        "ticks": 4736
+      },
+      "twist": {
+        "cases": 64,
+        "ticks": 4736
+      },
+      "tablehop": {
+        "cases": 64,
+        "ticks": 4736
+      }
+    }
+  },
+  "phrase": {
+    "0y": {
+      "B00": {
+        "trials": 2240,
+        "chance": 0.0,
+        "tracker": 0,
+        "firmware": 0,
+        "max_error": 0.0
+      },
+      "B01": {
+        "trials": 2240,
+        "chance": 0.06666666666666665,
+        "tracker": 169,
+        "firmware": 158,
+        "max_error": 0.008779761904761915
+      },
+      "B02": {
+        "trials": 2240,
+        "chance": 0.1333333333333333,
+        "tracker": 310,
+        "firmware": 294,
+        "max_error": 0.005059523809523847
+      },
+      "B03": {
+        "trials": 2240,
+        "chance": 0.19999999999999996,
+        "tracker": 471,
+        "firmware": 442,
+        "max_error": 0.01026785714285719
+      },
+      "B04": {
+        "trials": 2240,
+        "chance": 0.2666666666666667,
+        "tracker": 608,
+        "firmware": 558,
+        "max_error": 0.017559523809523858
+      },
+      "B05": {
+        "trials": 2240,
+        "chance": 0.33333333333333337,
+        "tracker": 759,
+        "firmware": 715,
+        "max_error": 0.014136904761904823
+      },
+      "B06": {
+        "trials": 2240,
+        "chance": 0.4,
+        "tracker": 907,
+        "firmware": 885,
+        "max_error": 0.004910714285714324
+      },
+      "B07": {
+        "trials": 2240,
+        "chance": 0.4666666666666667,
+        "tracker": 1061,
+        "firmware": 1053,
+        "max_error": 0.006994047619047594
+      },
+      "B08": {
+        "trials": 2240,
+        "chance": 0.5333333333333333,
+        "tracker": 1192,
+        "firmware": 1205,
+        "max_error": 0.004613095238095277
+      },
+      "B09": {
+        "trials": 2240,
+        "chance": 0.6,
+        "tracker": 1368,
+        "firmware": 1272,
+        "max_error": 0.03214285714285714
+      },
+      "B0A": {
+        "trials": 2240,
+        "chance": 0.6666666666666667,
+        "tracker": 1488,
+        "firmware": 1499,
+        "max_error": 0.0025297619047618403
+      },
+      "B0B": {
+        "trials": 2240,
+        "chance": 0.7333333333333334,
+        "tracker": 1658,
+        "firmware": 1651,
+        "max_error": 0.006845238095238071
+      },
+      "B0C": {
+        "trials": 2240,
+        "chance": 0.8,
+        "tracker": 1785,
+        "firmware": 1781,
+        "max_error": 0.004910714285714324
+      },
+      "B0D": {
+        "trials": 2240,
+        "chance": 0.8666666666666667,
+        "tracker": 1951,
+        "firmware": 1971,
+        "max_error": 0.013244047619047628
+      },
+      "B0E": {
+        "trials": 2240,
+        "chance": 0.9333333333333333,
+        "tracker": 2080,
+        "firmware": 2101,
+        "max_error": 0.004761904761904745
+      },
+      "B0F": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      }
+    },
+    "x0": {
+      "B00": {
+        "trials": 2240,
+        "chance": 0.0,
+        "tracker": 0,
+        "firmware": 0,
+        "max_error": 0.0
+      },
+      "B10": {
+        "trials": 2240,
+        "chance": 0.06666666666666665,
+        "tracker": 152,
+        "firmware": 158,
+        "max_error": 0.003869047619047633
+      },
+      "B20": {
+        "trials": 2240,
+        "chance": 0.1333333333333333,
+        "tracker": 312,
+        "firmware": 294,
+        "max_error": 0.005952380952380987
+      },
+      "B30": {
+        "trials": 2240,
+        "chance": 0.19999999999999996,
+        "tracker": 460,
+        "firmware": 442,
+        "max_error": 0.005357142857142894
+      },
+      "B40": {
+        "trials": 2240,
+        "chance": 0.2666666666666667,
+        "tracker": 607,
+        "firmware": 558,
+        "max_error": 0.017559523809523858
+      },
+      "B50": {
+        "trials": 2240,
+        "chance": 0.33333333333333337,
+        "tracker": 757,
+        "firmware": 715,
+        "max_error": 0.014136904761904823
+      },
+      "B60": {
+        "trials": 2240,
+        "chance": 0.4,
+        "tracker": 895,
+        "firmware": 885,
+        "max_error": 0.004910714285714324
+      },
+      "B70": {
+        "trials": 2240,
+        "chance": 0.4666666666666667,
+        "tracker": 1050,
+        "firmware": 1053,
+        "max_error": 0.0034226190476190355
+      },
+      "B80": {
+        "trials": 2240,
+        "chance": 0.5333333333333333,
+        "tracker": 1190,
+        "firmware": 1205,
+        "max_error": 0.004613095238095277
+      },
+      "B90": {
+        "trials": 2240,
+        "chance": 0.6,
+        "tracker": 1349,
+        "firmware": 1272,
+        "max_error": 0.03214285714285714
+      },
+      "BA0": {
+        "trials": 2240,
+        "chance": 0.6666666666666667,
+        "tracker": 1489,
+        "firmware": 1499,
+        "max_error": 0.0025297619047618403
+      },
+      "BB0": {
+        "trials": 2240,
+        "chance": 0.7333333333333334,
+        "tracker": 1646,
+        "firmware": 1651,
+        "max_error": 0.0037202380952380265
+      },
+      "BC0": {
+        "trials": 2240,
+        "chance": 0.8,
+        "tracker": 1790,
+        "firmware": 1781,
+        "max_error": 0.004910714285714324
+      },
+      "BD0": {
+        "trials": 2240,
+        "chance": 0.8666666666666667,
+        "tracker": 1928,
+        "firmware": 1971,
+        "max_error": 0.013244047619047628
+      },
+      "BE0": {
+        "trials": 2240,
+        "chance": 0.9333333333333333,
+        "tracker": 2103,
+        "firmware": 2101,
+        "max_error": 0.005505952380952417
+      },
+      "BF0": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      }
+    },
+    "xx": {
+      "B00": {
+        "trials": 2240,
+        "chance": 0.0,
+        "tracker": 0,
+        "firmware": 0,
+        "max_error": 0.0
+      },
+      "B11": {
+        "trials": 2240,
+        "chance": 0.12888888888888894,
+        "tracker": 307,
+        "firmware": 291,
+        "max_error": 0.0081646825396825
+      },
+      "B22": {
+        "trials": 2240,
+        "chance": 0.24888888888888894,
+        "tracker": 574,
+        "firmware": 551,
+        "max_error": 0.0073611111111110406
+      },
+      "B33": {
+        "trials": 2240,
+        "chance": 0.36,
+        "tracker": 833,
+        "firmware": 789,
+        "max_error": 0.011875000000000024
+      },
+      "B44": {
+        "trials": 2240,
+        "chance": 0.4622222222222222,
+        "tracker": 1043,
+        "firmware": 1025,
+        "max_error": 0.004632936507936503
+      },
+      "B55": {
+        "trials": 2240,
+        "chance": 0.5555555555555556,
+        "tracker": 1251,
+        "firmware": 1226,
+        "max_error": 0.008234126984126955
+      },
+      "B66": {
+        "trials": 2240,
+        "chance": 0.64,
+        "tracker": 1449,
+        "firmware": 1419,
+        "max_error": 0.0068749999999999645
+      },
+      "B77": {
+        "trials": 2240,
+        "chance": 0.7155555555555555,
+        "tracker": 1623,
+        "firmware": 1592,
+        "max_error": 0.008998015873015963
+      },
+      "B88": {
+        "trials": 2240,
+        "chance": 0.7822222222222223,
+        "tracker": 1751,
+        "firmware": 1768,
+        "max_error": 0.007063492063491994
+      },
+      "B99": {
+        "trials": 2240,
+        "chance": 0.84,
+        "tracker": 1875,
+        "firmware": 1896,
+        "max_error": 0.00642857142857145
+      },
+      "BAA": {
+        "trials": 2240,
+        "chance": 0.8888888888888888,
+        "tracker": 1996,
+        "firmware": 1974,
+        "max_error": 0.007638888888888862
+      },
+      "BBB": {
+        "trials": 2240,
+        "chance": 0.9288888888888889,
+        "tracker": 2082,
+        "firmware": 2070,
+        "max_error": 0.00478174603174597
+      },
+      "BCC": {
+        "trials": 2240,
+        "chance": 0.96,
+        "tracker": 2150,
+        "firmware": 2167,
+        "max_error": 0.0074107142857142705
+      },
+      "BDD": {
+        "trials": 2240,
+        "chance": 0.9822222222222222,
+        "tracker": 2199,
+        "firmware": 2198,
+        "max_error": 0.0009722222222222632
+      },
+      "BEE": {
+        "trials": 2240,
+        "chance": 0.9955555555555555,
+        "tracker": 2232,
+        "firmware": 2228,
+        "max_error": 0.000912698412698365
+      },
+      "BFF": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      }
+    },
+    "sum15": {
+      "B0F": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      },
+      "B1E": {
+        "trials": 2240,
+        "chance": 0.9377777777777778,
+        "tracker": 2102,
+        "firmware": 2091,
+        "max_error": 0.004295634920635005
+      },
+      "B2D": {
+        "trials": 2240,
+        "chance": 0.8844444444444445,
+        "tracker": 1996,
+        "firmware": 2000,
+        "max_error": 0.008412698412698427
+      },
+      "B3C": {
+        "trials": 2240,
+        "chance": 0.84,
+        "tracker": 1870,
+        "firmware": 1888,
+        "max_error": 0.005178571428571366
+      },
+      "B4B": {
+        "trials": 2240,
+        "chance": 0.8044444444444444,
+        "tracker": 1819,
+        "firmware": 1826,
+        "max_error": 0.010734126984127013
+      },
+      "B5A": {
+        "trials": 2240,
+        "chance": 0.7777777777777778,
+        "tracker": 1746,
+        "firmware": 1700,
+        "max_error": 0.018849206349206393
+      },
+      "B69": {
+        "trials": 2240,
+        "chance": 0.76,
+        "tracker": 1712,
+        "firmware": 1687,
+        "max_error": 0.0068749999999999645
+      },
+      "B78": {
+        "trials": 2240,
+        "chance": 0.7511111111111111,
+        "tracker": 1697,
+        "firmware": 1675,
+        "max_error": 0.00647817460317468
+      },
+      "B87": {
+        "trials": 2240,
+        "chance": 0.7511111111111111,
+        "tracker": 1687,
+        "firmware": 1695,
+        "max_error": 0.00558531746031754
+      },
+      "B96": {
+        "trials": 2240,
+        "chance": 0.76,
+        "tracker": 1711,
+        "firmware": 1738,
+        "max_error": 0.015892857142857153
+      },
+      "BA5": {
+        "trials": 2240,
+        "chance": 0.7777777777777778,
+        "tracker": 1748,
+        "firmware": 1703,
+        "max_error": 0.017509920634920628
+      },
+      "BB4": {
+        "trials": 2240,
+        "chance": 0.8044444444444444,
+        "tracker": 1801,
+        "firmware": 1800,
+        "max_error": 0.0008730158730158033
+      },
+      "BC3": {
+        "trials": 2240,
+        "chance": 0.84,
+        "tracker": 1872,
+        "firmware": 1916,
+        "max_error": 0.015357142857142847
+      },
+      "BD2": {
+        "trials": 2240,
+        "chance": 0.8844444444444445,
+        "tracker": 1974,
+        "firmware": 1985,
+        "max_error": 0.0031944444444444997
+      },
+      "BE1": {
+        "trials": 2240,
+        "chance": 0.9377777777777778,
+        "tracker": 2112,
+        "firmware": 2101,
+        "max_error": 0.005079365079365017
+      },
+      "BF0": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      }
+    },
+    "x8": {
+      "B08": {
+        "trials": 2240,
+        "chance": 0.5333333333333333,
+        "tracker": 1197,
+        "firmware": 1185,
+        "max_error": 0.004315476190476231
+      },
+      "B18": {
+        "trials": 2240,
+        "chance": 0.5644444444444445,
+        "tracker": 1292,
+        "firmware": 1273,
+        "max_error": 0.012341269841269709
+      },
+      "B28": {
+        "trials": 2240,
+        "chance": 0.5955555555555556,
+        "tracker": 1345,
+        "firmware": 1305,
+        "max_error": 0.012966269841269917
+      },
+      "B38": {
+        "trials": 2240,
+        "chance": 0.6266666666666667,
+        "tracker": 1407,
+        "firmware": 1414,
+        "max_error": 0.004583333333333273
+      },
+      "B48": {
+        "trials": 2240,
+        "chance": 0.6577777777777778,
+        "tracker": 1499,
+        "firmware": 1455,
+        "max_error": 0.011418650793650786
+      },
+      "B58": {
+        "trials": 2240,
+        "chance": 0.6888888888888889,
+        "tracker": 1552,
+        "firmware": 1548,
+        "max_error": 0.003968253968253954
+      },
+      "B68": {
+        "trials": 2240,
+        "chance": 0.72,
+        "tracker": 1627,
+        "firmware": 1597,
+        "max_error": 0.007053571428571437
+      },
+      "B78": {
+        "trials": 2240,
+        "chance": 0.7511111111111111,
+        "tracker": 1697,
+        "firmware": 1707,
+        "max_error": 0.010942460317460379
+      },
+      "B88": {
+        "trials": 2240,
+        "chance": 0.7822222222222223,
+        "tracker": 1751,
+        "firmware": 1726,
+        "max_error": 0.01168650793650794
+      },
+      "B98": {
+        "trials": 2240,
+        "chance": 0.8133333333333334,
+        "tracker": 1816,
+        "firmware": 1841,
+        "max_error": 0.00854166666666667
+      },
+      "BA8": {
+        "trials": 2240,
+        "chance": 0.8444444444444444,
+        "tracker": 1895,
+        "firmware": 1885,
+        "max_error": 0.0029265873015873467
+      },
+      "BB8": {
+        "trials": 2240,
+        "chance": 0.8755555555555555,
+        "tracker": 1964,
+        "firmware": 1980,
+        "max_error": 0.008373015873015865
+      },
+      "BC8": {
+        "trials": 2240,
+        "chance": 0.9066666666666666,
+        "tracker": 2018,
+        "firmware": 2052,
+        "max_error": 0.009404761904761916
+      },
+      "BD8": {
+        "trials": 2240,
+        "chance": 0.9377777777777778,
+        "tracker": 2094,
+        "firmware": 2103,
+        "max_error": 0.0029563492063492403
+      },
+      "BE8": {
+        "trials": 2240,
+        "chance": 0.9688888888888889,
+        "tracker": 2176,
+        "firmware": 2171,
+        "max_error": 0.0025396825396825085
+      },
+      "BF8": {
+        "trials": 2240,
+        "chance": 1.0,
+        "tracker": 2240,
+        "firmware": 2240,
+        "max_error": 0.0
+      }
+    }
+  },
+  "kit": {
+    "masks": {
+      "B00": "00",
+      "BF0": "10",
+      "B0F": "02",
+      "BFF": "12"
+    },
+    "counts": {
+      "B08": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.4666666666666667,
+          "tracker": 834,
+          "firmware": 842,
+          "max_error": 0.0031994047619047783
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.0,
+          "tracker": 0,
+          "firmware": 0,
+          "max_error": 0.0
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.5333333333333333,
+          "tracker": 958,
+          "firmware": 950,
+          "max_error": 0.0031994047619047228
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.0,
+          "tracker": 0,
+          "firmware": 0,
+          "max_error": 0.0
+        }
+      },
+      "B80": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.4666666666666667,
+          "tracker": 837,
+          "firmware": 842,
+          "max_error": 0.0031994047619047783
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.5333333333333333,
+          "tracker": 955,
+          "firmware": 950,
+          "max_error": 0.0031994047619047228
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.0,
+          "tracker": 0,
+          "firmware": 0,
+          "max_error": 0.0
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.0,
+          "tracker": 0,
+          "firmware": 0,
+          "max_error": 0.0
+        }
+      },
+      "B88": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.2177777777777778,
+          "tracker": 400,
+          "firmware": 401,
+          "max_error": 0.005994543650793632
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.24888888888888888,
+          "tracker": 434,
+          "firmware": 449,
+          "max_error": 0.006701388888888882
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.24888888888888888,
+          "tracker": 437,
+          "firmware": 437,
+          "max_error": 0.005027281746031731
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.28444444444444444,
+          "tracker": 521,
+          "firmware": 505,
+          "max_error": 0.006292162698412707
+        }
+      },
+      "BAA": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.11111111111111113,
+          "tracker": 187,
+          "firmware": 201,
+          "max_error": 0.006758432539682557
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.22222222222222224,
+          "tracker": 390,
+          "firmware": 409,
+          "max_error": 0.006014384920634913
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.22222222222222224,
+          "tracker": 406,
+          "firmware": 398,
+          "max_error": 0.004340277777777762
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.4444444444444444,
+          "tracker": 809,
+          "firmware": 784,
+          "max_error": 0.0070064484126984294
+        }
+      },
+      "B18": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.4355555555555556,
+          "tracker": 771,
+          "firmware": 796,
+          "max_error": 0.008640873015872963
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.03111111111111111,
+          "tracker": 63,
+          "firmware": 54,
+          "max_error": 0.00404513888888889
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.49777777777777776,
+          "tracker": 878,
+          "firmware": 875,
+          "max_error": 0.009496527777777763
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.035555555555555556,
+          "tracker": 80,
+          "firmware": 67,
+          "max_error": 0.009087301587301588
+        }
+      },
+      "B3B": {
+        "silent": {
+          "trials": 1792,
+          "chance": 0.21333333333333337,
+          "tracker": 364,
+          "firmware": 381,
+          "max_error": 0.010208333333333375
+        },
+        "left": {
+          "trials": 1792,
+          "chance": 0.053333333333333344,
+          "tracker": 107,
+          "firmware": 91,
+          "max_error": 0.006376488095238088
+        },
+        "right": {
+          "trials": 1792,
+          "chance": 0.5866666666666667,
+          "tracker": 1050,
+          "firmware": 1062,
+          "max_error": 0.0059672619047619335
+        },
+        "both": {
+          "trials": 1792,
+          "chance": 0.14666666666666667,
+          "tracker": 271,
+          "firmware": 258,
+          "max_error": 0.004561011904761908
+        }
+      }
+    }
+  },
+  "table": {
+    "B02": {
+      "trials": 1792,
+      "chance": 0.0,
+      "tracker": 0,
+      "firmware": 0,
+      "max_error": 0.0
+    },
+    "B12": {
+      "trials": 1792,
+      "chance": 0.0625,
+      "tracker": 100,
+      "firmware": 109,
+      "max_error": 0.0066964285714285685
+    },
+    "B82": {
+      "trials": 1792,
+      "chance": 0.5,
+      "tracker": 886,
+      "firmware": 875,
+      "max_error": 0.01171875
+    },
+    "BE2": {
+      "trials": 1792,
+      "chance": 0.875,
+      "tracker": 1555,
+      "firmware": 1553,
+      "max_error": 0.008370535714285698
+    },
+    "BF2": {
+      "trials": 1792,
+      "chance": 0.9375,
+      "tracker": 1666,
+      "firmware": 1680,
+      "max_error": 0.0078125
+    }
+  },
+  "offsets": {
+    "M12 Z22": {
+      "tracker": {
+        "12": 188,
+        "13": 210,
+        "14": 180,
+        "22": 204,
+        "23": 158,
+        "24": 185,
+        "32": 174,
+        "33": 178,
+        "34": 203
+      },
+      "firmware": {
+        "12": 198,
+        "13": 199,
+        "14": 177,
+        "22": 180,
+        "23": 226,
+        "24": 180,
+        "32": 162,
+        "33": 189,
+        "34": 169
+      }
+    },
+    "M15 Z30": {
+      "tracker": {
+        "15": 429,
+        "25": 418,
+        "35": 419,
+        "45": 414
+      },
+      "firmware": {
+        "15": 424,
+        "25": 422,
+        "35": 437,
+        "45": 397
+      }
+    },
+    "M31 Z04": {
+      "tracker": {
+        "31": 342,
+        "32": 341,
+        "33": 306,
+        "34": 325,
+        "35": 366
+      },
+      "firmware": {
+        "31": 326,
+        "32": 371,
+        "33": 323,
+        "34": 322,
+        "35": 338
+      }
+    },
+    "M12 Z00": {
+      "tracker": {
+        "12": 1680
+      },
+      "firmware": {
+        "12": 1680
+      }
+    }
+  }
+}

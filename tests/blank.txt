@@ -1,0 +1,128 @@
+wait 800
+press SEL
+tap SAVE
+release SEL
+expect page 11
+expect file 1
+turn K2 1
+expect file 2
+tap SAVE
+expect dirty 0
+expect chain 255
+expect phrase 255
+expect page 2
+tap PLAY
+expect play 0
+tap REC
+key 7 down 110
+wait 80
+key 7 up
+wait 70
+expect row 1
+expect phrase 0
+expect chain 0
+key 10 down 120
+wait 60
+key 10 up
+wait 45
+expect row 2
+press SEL
+tap REC
+release SEL
+expect row 3
+tap REC
+expect armed 0
+turn SELECT -1
+expect row 2
+expect command 9
+turn SELECT -2
+expect note 60
+expect instrument 0
+press SEL
+key 0 down 100
+wait 44
+key 0 up
+wait 30
+key 4 down 100
+wait 44
+key 4 up
+wait 30
+expect range 0
+expect row 2
+tap ENV
+release SEL
+expect range -1
+turn SELECT 2
+press SEL
+tap LFO
+release SEL
+expect row 4
+expect note 60
+turn SELECT 1
+expect note 63
+turn SELECT 1
+expect command 9
+tap SEQ
+expect page 1
+turn SELECT 1
+turn K1 1
+turn K2 5
+expect phrase 0
+press SEL
+tap EDIT
+release SEL
+expect phrase 1
+tap EDIT
+expect row 6
+expect command 9
+turn SELECT -6
+expect note 60
+turn K1 2
+expect note 62
+tap SEQ
+turn SELECT -1
+expect phrase 0
+expect note 60
+tap EDIT
+press SEQ
+key 26 down 120
+wait 50
+key 26 up
+wait 44
+release SEQ
+expect page 2
+expect row 15
+expect note 62
+press SEL
+tap PLAY
+release SEL
+expect mode 2
+expect play 1
+tap SAVE
+expect dirty 1
+expect slot 255
+tap PLAY
+expect play 0
+tap HOME
+expect page 0
+turn K2 2
+expect chain 1
+expect channel 1
+tap SEQ
+turn K1 1
+expect phrase 0
+tap EDIT
+tap PLAY
+wait 2100
+expect play 1
+tap PLAY
+tap SAVE
+expect dirty 0
+expect slot 0
+reboot
+wait 900
+expect page 2
+expect chain 0
+expect phrase 0
+expect note 60
+expect dirty 0

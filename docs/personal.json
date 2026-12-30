@@ -1,0 +1,118 @@
+{
+  "tracker_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "duet_sha256": "ec8194e01917cd2841817f347298dfeaf1b5a165670595a7ceb959ad23839a32",
+  "project_sha256": "37f9a2c906036ad5fd53e5a9441fb6b0addc74a49e02c8b80f40ccb29e660b63",
+  "rate": 44100,
+  "models": [
+    {
+      "chip": "dmg",
+      "registers": {
+        "PU1": {
+          "matched": 32,
+          "tested": 32
+        },
+        "PU2": {
+          "matched": 8,
+          "tested": 8
+        },
+        "WAV": {
+          "matched": 16,
+          "tested": 16
+        },
+        "NOI": {
+          "matched": 48,
+          "tested": 48
+        }
+      },
+      "frames": 338688,
+      "writes": 8213,
+      "first_write_sample": -1146,
+      "skipped": [
+        1199,
+        0
+      ],
+      "native_mismatches": 0,
+      "full_boot_to_browser": {
+        "waveform_lr": [
+          0.72926857,
+          0.72377376
+        ],
+        "waveform": 0.7265075136273268,
+        "spectrum": 0.9883736521478017,
+        "level_db": 0.023374854040134015,
+        "row_rms_lr": [
+          0.99964726,
+          0.99963333
+        ]
+      },
+      "tracker_to_firmware": {
+        "waveform_lr": [
+          0.83237138,
+          0.82439371
+        ],
+        "waveform": 0.8283610204985803,
+        "spectrum": 0.9912291912362046,
+        "level_db": -0.031935765531596674,
+        "row_rms_lr": [
+          0.99973838,
+          0.99971542
+        ]
+      }
+    },
+    {
+      "chip": "cgb",
+      "registers": {
+        "PU1": {
+          "matched": 32,
+          "tested": 32
+        },
+        "PU2": {
+          "matched": 8,
+          "tested": 8
+        },
+        "WAV": {
+          "matched": 16,
+          "tested": 16
+        },
+        "NOI": {
+          "matched": 48,
+          "tested": 48
+        }
+      },
+      "frames": 338688,
+      "writes": 8219,
+      "first_write_sample": -1029,
+      "skipped": [
+        1794,
+        0
+      ],
+      "native_mismatches": 0,
+      "full_boot_to_browser": {
+        "waveform_lr": [
+          0.8174772,
+          0.81717205
+        ],
+        "waveform": 0.8173237879034275,
+        "spectrum": 0.9928416721751956,
+        "level_db": -0.015956373706908722,
+        "row_rms_lr": [
+          0.99995624,
+          0.99992218
+        ]
+      },
+      "tracker_to_firmware": {
+        "waveform_lr": [
+          0.77542239,
+          0.77041374
+        ],
+        "waveform": 0.7729054547658426,
+        "spectrum": 0.9903298876587169,
+        "level_db": -0.0017510536283904775,
+        "row_rms_lr": [
+          0.99968606,
+          0.99955523
+        ]
+      }
+    }
+  ]
+}

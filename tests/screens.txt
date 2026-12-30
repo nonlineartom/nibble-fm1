@@ -1,0 +1,65 @@
+wait 700
+shot phrase.png
+tap PLAY
+wait 370
+shot playing.png
+tap PLAY
+tap HOME
+shot song.png
+tap SEQ
+shot chain.png
+tap EDIT
+turn K3 1
+shot effect.png
+tap ENV
+shot inst.png
+tap ARP
+shot table.png
+tap LFO
+shot groove.png
+tap FX
+shot synth.png
+tap FX
+shot wave.png
+tap GLO
+shot project.png
+expect timer 1
+turn SELECT 3
+turn K4 1
+expect timer 2
+shot timer.png
+turn K4 -2
+expect timer 0
+turn K4 1
+expect timer 1
+turn SELECT -3
+press SEL
+tap GLO
+release SEL
+wait 120
+shot mixer.png
+expect amp 0
+press SEL
+turn K4 1
+expect amp 1
+turn K4 1
+expect amp 2
+release SEL
+wait 1250
+shot amp.png
+press SEL
+turn K4 -2
+expect amp 0
+release SEL
+press SEL
+tap SEQ
+release SEL
+wait 100
+shot live.png
+press SEL
+tap SAVE
+release SEL
+wait 100
+shot files.png
+tap SEL
+shot help.png

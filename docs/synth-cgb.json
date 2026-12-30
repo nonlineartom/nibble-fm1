@@ -1,0 +1,117 @@
+{
+  "model": "cgb",
+  "tests": {
+    "saw": {
+      "samples": 4608,
+      "exact": 4608,
+      "within_one": 4608,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "square": {
+      "samples": 4608,
+      "exact": 4608,
+      "within_one": 4608,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "triangle": {
+      "samples": 4608,
+      "exact": 4608,
+      "within_one": 4608,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "all filters": {
+      "samples": 13824,
+      "exact": 13824,
+      "within_one": 13824,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "pinch": {
+      "samples": 960,
+      "exact": 960,
+      "within_one": 960,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "warp": {
+      "samples": 960,
+      "exact": 960,
+      "within_one": 960,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "sync": {
+      "samples": 960,
+      "exact": 960,
+      "within_one": 960,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "sync2": {
+      "samples": 960,
+      "exact": 960,
+      "within_one": 960,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "clip": {
+      "samples": 1440,
+      "exact": 1440,
+      "within_one": 1440,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "fold": {
+      "samples": 1440,
+      "exact": 1440,
+      "within_one": 1440,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "wrap": {
+      "samples": 1440,
+      "exact": 1440,
+      "within_one": 1440,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "W.F0 phase": {
+      "samples": 4096,
+      "exact": 4096,
+      "within_one": 4096,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "W.F0 distortion": {
+      "samples": 7776,
+      "exact": 7776,
+      "within_one": 7776,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "W.F1": {
+      "samples": 992,
+      "exact": 992,
+      "within_one": 992,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "Mixed banks": {
+      "samples": 65536,
+      "exact": 65536,
+      "within_one": 65536,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    },
+    "Extreme banks": {
+      "samples": 32768,
+      "exact": 32768,
+      "within_one": 32768,
+      "max_error": 0,
+      "mean_absolute_error": 0.0
+    }
+  }
+}

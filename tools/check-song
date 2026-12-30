@@ -1,0 +1,20 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+# Exercise the optional Compare.html worker, including both startup paths.
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+export NODE_PATH="$cache/dev/node_modules${NODE_PATH:+:$NODE_PATH}"
+export LSDJ_ROM="${LSDJ_ROM:-$cache/ref/lsdj9_4_2.gb}"
+if ! test -f "$LSDJ_ROM"; then
+    echo "Set LSDJ_ROM to a personal copy of unmodified LSDj 9.4.2." >&2
+    exit 1
+fi
+for file in build/browser/four.wav build/ref/duet.wasm build/ref/output.sav release/Compare.html; do
+    if ! test -f "$file"; then
+        echo "Missing $file. Run tools/test --quick and tools/reference first." >&2
+        exit 1
+    fi
+done
+node tests/duet.cjs
+exec "${NIBBLE_PYTHON:-$cache/base/.venv/bin/python}" tests/reference/browser_test.py

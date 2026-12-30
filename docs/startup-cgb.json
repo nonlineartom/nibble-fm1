@@ -1,0 +1,26 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "Project": {
+      "tempos": 256,
+      "groove": 1,
+      "frames": 162,
+      "intervals": 45523,
+      "matched_grid": 45523,
+      "failures": [],
+      "max_interval_error_samples": 3,
+      "max_time_error_samples": 3
+    },
+    "Long starts": {
+      "tempos": 12,
+      "groove": 6,
+      "frames": 520,
+      "intervals": 1128,
+      "matched_grid": 1128,
+      "failures": [],
+      "max_interval_error_samples": 3,
+      "max_time_error_samples": 3
+    }
+  }
+}

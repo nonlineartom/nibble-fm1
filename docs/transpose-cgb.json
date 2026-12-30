@@ -1,0 +1,368 @@
+{
+  "model": "cgb",
+  "tests": {
+    "chain": {
+      "cases": 2304,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "track": 0,
+          "note": 1,
+          "chain": -128,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 1591,
+          "firmware": 1591
+        },
+        {
+          "track": 0,
+          "note": 1,
+          "chain": -64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 1262,
+          "firmware": 1262
+        },
+        {
+          "track": 0,
+          "note": 1,
+          "chain": 0,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 2004,
+          "firmware": 2004
+        },
+        {
+          "track": 0,
+          "note": 1,
+          "chain": 64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 50,
+          "firmware": 50
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": -128,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 1591,
+          "firmware": 1591
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": -64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 1262,
+          "firmware": 1262
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": 0,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 501,
+          "firmware": 501
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": 64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 12,
+          "firmware": 12
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": -128,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 1591,
+          "firmware": 1591
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": -64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 316,
+          "firmware": 316
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": 0,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 8,
+          "firmware": 8
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": 64,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 2004,
+          "firmware": 2004
+        }
+      ]
+    },
+    "noise": {
+      "cases": 363,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "track": 3,
+          "note": 1,
+          "chain": -1,
+          "project": 0,
+          "enabled": true,
+          "lsdj": -1,
+          "firmware": -1
+        },
+        {
+          "track": 3,
+          "note": 1,
+          "chain": 29,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 115,
+          "firmware": 115
+        },
+        {
+          "track": 3,
+          "note": 1,
+          "chain": 59,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 0,
+          "firmware": 0
+        },
+        {
+          "track": 3,
+          "note": 1,
+          "chain": 89,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 123,
+          "firmware": 123
+        },
+        {
+          "track": 3,
+          "note": 1,
+          "chain": 119,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 8,
+          "firmware": 8
+        },
+        {
+          "track": 3,
+          "note": 61,
+          "chain": -32,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 103,
+          "firmware": 103
+        },
+        {
+          "track": 3,
+          "note": 61,
+          "chain": -2,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 16,
+          "firmware": 16
+        },
+        {
+          "track": 3,
+          "note": 61,
+          "chain": 28,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 111,
+          "firmware": 111
+        },
+        {
+          "track": 3,
+          "note": 61,
+          "chain": 58,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 24,
+          "firmware": 24
+        },
+        {
+          "track": 3,
+          "note": 120,
+          "chain": -92,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 160,
+          "firmware": 160
+        },
+        {
+          "track": 3,
+          "note": 120,
+          "chain": -62,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 32,
+          "firmware": 32
+        },
+        {
+          "track": 3,
+          "note": 120,
+          "chain": -32,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 168,
+          "firmware": 168
+        },
+        {
+          "track": 3,
+          "note": 120,
+          "chain": -2,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 40,
+          "firmware": 40
+        }
+      ]
+    },
+    "project and switch": {
+      "cases": 1568,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "track": 0,
+          "note": 1,
+          "chain": -24,
+          "project": 1,
+          "enabled": false,
+          "lsdj": 2004,
+          "firmware": 2004
+        },
+        {
+          "track": 2,
+          "note": 1,
+          "chain": 5,
+          "project": 1,
+          "enabled": true,
+          "lsdj": 1417,
+          "firmware": 1417
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": -1,
+          "project": 0,
+          "enabled": false,
+          "lsdj": 501,
+          "firmware": 501
+        },
+        {
+          "track": 2,
+          "note": 25,
+          "chain": 24,
+          "project": 0,
+          "enabled": true,
+          "lsdj": 125,
+          "firmware": 125
+        },
+        {
+          "track": 0,
+          "note": 80,
+          "chain": 5,
+          "project": 12,
+          "enabled": false,
+          "lsdj": 21,
+          "firmware": 21
+        },
+        {
+          "track": 2,
+          "note": 97,
+          "chain": -12,
+          "project": 12,
+          "enabled": true,
+          "lsdj": 8,
+          "firmware": 8
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": 24,
+          "project": 24,
+          "enabled": false,
+          "lsdj": 8,
+          "firmware": 8
+        },
+        {
+          "track": 2,
+          "note": 1,
+          "chain": 0,
+          "project": -1,
+          "enabled": false,
+          "lsdj": 2004,
+          "firmware": 2004
+        },
+        {
+          "track": 0,
+          "note": 25,
+          "chain": -12,
+          "project": -1,
+          "enabled": true,
+          "lsdj": 1062,
+          "firmware": 1062
+        },
+        {
+          "track": 2,
+          "note": 25,
+          "chain": 12,
+          "project": -12,
+          "enabled": false,
+          "lsdj": 501,
+          "firmware": 501
+        },
+        {
+          "track": 0,
+          "note": 80,
+          "chain": 0,
+          "project": -12,
+          "enabled": true,
+          "lsdj": 42,
+          "firmware": 42
+        },
+        {
+          "track": 2,
+          "note": 97,
+          "chain": -24,
+          "project": -24,
+          "enabled": false,
+          "lsdj": 8,
+          "firmware": 8
+        },
+        {
+          "track": 0,
+          "note": 97,
+          "chain": 12,
+          "project": -24,
+          "enabled": true,
+          "lsdj": 16,
+          "firmware": 16
+        }
+      ]
+    }
+  }
+}

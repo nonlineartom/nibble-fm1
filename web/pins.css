@@ -1,0 +1,50 @@
+/* SPDX-License-Identifier: MPL-2.0 */
+#pinbox {border-top:1px solid var(--edge);margin-top:12px;padding:3px 0 0;font-variant-numeric:tabular-nums}
+#pinbadge {float:right;color:var(--b);letter-spacing:.02em}
+.pinbar, #pinpair {display:flex;align-items:center;flex-wrap:wrap;gap:7px}
+.pinbar {margin:6px 0 11px}
+.pinbar button {padding:9px 12px;text-align:center;font:600 12px/1.2 var(--mono);background:#282e29}
+.pinbar button:disabled{opacity:.37;cursor:default}
+.pinbar strong {font:500 13px/1.2 var(--mono);color:var(--shade)}
+#pinpair {gap:2px;background:#0d120f;border-radius:8px;padding:3px}
+#pinpair button {color:var(--shade);background:transparent}
+#pinpair button[aria-pressed=true] {background:#2c3729;color:var(--b)}
+#pinzoom{margin-left:auto}
+#pinzoom[aria-pressed=true]{background:#32412b;color:var(--b)}
+.pinplot .tags span:nth-child(2){text-transform:none;letter-spacing:.02em;color:var(--shade)}
+.pinplot {background:#0c110f;border:1px solid #384237;border-radius:10px;padding:13px 16px 12px}
+#pinlines {cursor:crosshair;display:block;touch-action:pan-y;width:100%;height:174px;margin:5px 0}
+#pinlines path {fill:none;vector-effect:non-scaling-stroke;stroke-width:1.55}
+#pinlines #pingrid {stroke:#26302a;stroke-width:1}
+#pina {stroke:var(--a)}
+#pinb {stroke:var(--b)}
+#pinlines #pinmark {stroke:#f2f1e9;stroke-width:1.25;stroke-dasharray:3,3}
+.pinmove {margin:9px 0 15px}
+.pinmove button:not(#pinworst) {font-size:18px;padding:6px 11px}
+#pinseek {flex:1;min-width:40px;cursor:ew-resize}
+#pinread {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px 10px;margin:0}
+#pinread dd {font-size:18px;letter-spacing:-.03em;margin:4px 0 0}
+#pinresult,.pinnote {margin:10px 0 0;font-size:14px;line-height:1.4}
+.pinnote,.pinnote a{color:var(--shade)}
+.pinnote a{text-underline-offset:3px}
+@media(max-width:700px){
+ #pinread{grid-template-columns:1fr 1fr}
+ #pinpitch{font-size:12px;max-width:100%;width:100%}
+ #pinzoom{margin-left:0}
+ #getpins{margin-left:auto}
+ #pinpair{width:100%;box-sizing:border-box}
+ #pinpair button{flex:1}
+}
+@media(max-width:520px){
+ .pinplot{padding:11px}
+ #pinlines{height:133px}
+ .pinbar button{padding:8px}
+ #pinbadge{font-size:10px}
+ .pinbar strong{max-width:100%}
+ #pinbox summary{display:flex;justify-content:space-between;gap:10px;align-items:center}
+ #pinbox summary::before {content:"▸";color:var(--b)}
+ #pinbox[open] summary::before {content:"▾"}
+ #pinbadge{margin-left:auto;text-align:right}
+ .pinmove{gap:5px}
+ #pinworst{font-size:11px}
+}

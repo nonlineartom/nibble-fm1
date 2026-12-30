@@ -1,0 +1,35 @@
+{
+  "model": "cgb",
+  "tests": {
+    "Relative shape": {
+      "cases": 256,
+      "ticks": 1024,
+      "failures": {}
+    },
+    "Scale boundaries": {
+      "cases": 56,
+      "ticks": 496,
+      "failures": {}
+    },
+    "Bends": {
+      "cases": 60,
+      "ticks": 1440,
+      "failures": {}
+    },
+    "Vibrato": {
+      "cases": 192,
+      "ticks": 6144,
+      "failures": {}
+    },
+    "Chords": {
+      "cases": 48,
+      "ticks": 1056,
+      "failures": {}
+    },
+    "L rows": {
+      "cases": 36,
+      "ticks": 720,
+      "failures": {}
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Independent loops keep the envelope and transpose moving past column B's hop.
+wait 600
+tap ARP
+expect page 4
+expect table 0
+turn SELECT 2
+tap ARP
+turn K3 8
+key 7 down 120
+wait 75
+shot columns.png
+key 7 up

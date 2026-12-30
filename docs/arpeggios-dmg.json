@@ -1,0 +1,93 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "pattern_sha256": "ec7ffa3d7e1f23bbc59448eefa05a4b532c73b1727e3037cca6271c5907c58fe",
+  "tempos": [
+    125,
+    103,
+    157
+  ],
+  "seeds": [
+    176920480,
+    248176801
+  ],
+  "tests": {
+    "pitches": {
+      "tested": 31989,
+      "mismatches": 0,
+      "examples": []
+    },
+    "updates": {
+      "triggers": 30678,
+      "mean_abs": 1.54971,
+      "median": 1.0,
+      "p95": 5.0,
+      "max": 39,
+      "within_two": 27856,
+      "worst": {
+        "bpm": 157,
+        "pattern": 88,
+        "row": 7,
+        "tick": 0,
+        "lane": "PU1",
+        "difference": 39
+      }
+    }
+  },
+  "audio": {
+    "pulse": {
+      "cases": 96,
+      "raw": 0.649379,
+      "one_sample": 0.657673,
+      "mean_abs_db": 0.083946,
+      "spectrum": 0.994138,
+      "worst_raw": -0.053312,
+      "worst_abs_db": 0.695774
+    },
+    "plain": {
+      "cases": 96,
+      "raw": 0.562848,
+      "one_sample": 0.549204,
+      "mean_abs_db": 0.257351,
+      "spectrum": 0.992069,
+      "worst_raw": -0.568519,
+      "worst_abs_db": 1.382846
+    },
+    "mixed": {
+      "cases": 96,
+      "raw": 0.468183,
+      "one_sample": 0.481189,
+      "mean_abs_db": 0.199697,
+      "spectrum": 0.992074,
+      "worst_raw": -0.331074,
+      "worst_abs_db": 1.803016
+    },
+    "repeat": {
+      "cases": 96,
+      "raw": 0.595391,
+      "one_sample": 0.610493,
+      "mean_abs_db": 0.332307,
+      "spectrum": 0.990213,
+      "worst_raw": 0.000564,
+      "worst_abs_db": 1.677107
+    },
+    "PU1": {
+      "cases": 192,
+      "raw": 0.572489,
+      "one_sample": 0.576931,
+      "mean_abs_db": 0.225149,
+      "spectrum": 0.991731,
+      "worst_raw": -0.239525,
+      "worst_abs_db": 1.803016
+    },
+    "PU2": {
+      "cases": 192,
+      "raw": 0.565411,
+      "one_sample": 0.572348,
+      "mean_abs_db": 0.211502,
+      "spectrum": 0.992516,
+      "worst_raw": -0.568519,
+      "worst_abs_db": 1.746769
+    }
+  }
+}

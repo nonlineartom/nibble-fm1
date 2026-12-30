@@ -1,0 +1,57 @@
+{
+  "source": "https://psgcabal.github.io/gbsoundcomparison/",
+  "rate_hz": 44100,
+  "divisor": 2004,
+  "frequency_hz": 65.40518962075848,
+  "image_columns": 337,
+  "edge_columns_excluded": 6,
+  "samples_per_half": 156,
+  "firmware_cycles": 36,
+  "measurement": "relative RMS error of the half-cycle trace, gain adjusted",
+  "cases": [
+    {
+      "unit": "DMG-CPU-06",
+      "source": "https://psgcabal.github.io/gbsoundcomparison/aquellexws/img/wf_dmg.png",
+      "sha256": "c569641d48901291a6387e23b546f4570abaa98bac96f4479895ae334f0902cd",
+      "relative_error_pct": {
+        "DMG": 2.224,
+        "Pocket": 75.691,
+        "Color": 99.368
+      },
+      "use": "calibration"
+    },
+    {
+      "unit": "MGB-LCPU-02",
+      "source": "https://psgcabal.github.io/gbsoundcomparison/aquellexws/img/wf_pocket.png",
+      "sha256": "77f7c54f1fa88395f2f5fef1b1d7ead78004d95603dec196658e161d358c04e3",
+      "relative_error_pct": {
+        "DMG": 73.677,
+        "Pocket": 2.351,
+        "Color": 69.439
+      },
+      "use": "calibration"
+    },
+    {
+      "unit": "CGB-CPU-03",
+      "source": "https://psgcabal.github.io/gbsoundcomparison/aquellexws/img/wf_gbc.png",
+      "sha256": "471cce35c3340260424a7e0518d59af63f80d5cf8114bb5494c6ad02edbeac11",
+      "relative_error_pct": {
+        "DMG": 99.154,
+        "Pocket": 69.78,
+        "Color": 3.786
+      },
+      "use": "calibration"
+    },
+    {
+      "unit": "CGB-CPU-02",
+      "source": "https://psgcabal.github.io/gbsoundcomparison/aquellexws/img/wf_cgb%5B02%5D.png",
+      "sha256": "02f7ad7f707f0c2449f735b9020949e8b7e473403935f0a874c8e654a6c5d58f",
+      "relative_error_pct": {
+        "DMG": 99.307,
+        "Pocket": 61.288,
+        "Color": 43.913
+      },
+      "use": "additional comparison"
+    }
+  ]
+}

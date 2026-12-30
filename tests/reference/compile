@@ -1,0 +1,9 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+set -eu
+cd "$(dirname "$0")/../.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+sb="${SAMEBOY_DIR:-$cache/ref/sameboy}"
+mkdir -p build/ref
+cc -O2 -DGB_INTERNAL -fPIC -shared -I"$sb" tests/reference/sameboy.c "$sb/build/lib/libsameboy.a" -lm -o build/ref/gbbench.so
+cc -std=c99 -O2 -fPIC -shared -DNB_TRACE_TIMING -Ifm1 -ffp-contract=off tests/reference/nibble.c fm1/engine.c tests/reference/observer.c fm1/project.c -lm -o build/ref/nbbench.so

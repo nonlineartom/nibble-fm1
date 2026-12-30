@@ -1,0 +1,78 @@
+# Manual selects one of 16 frames. Animated patches select a complete
+# bank. The note for auditions follows the previous WAV key.
+wait 810
+listen
+turn ALGO 2
+tap ENV
+expect channel 2
+expect ins 2
+expect wave_play 3
+expect wave_start 0
+wait 680
+shot wave-inst.png
+press SEQ
+key 2 down 106
+wait 114
+expect wave_start 16
+expect key 69
+expect active 1
+where
+said Synth keys PINGPONG white key 2 bank 01 start frame 10
+shot synth-keys.png
+key 2 up
+release SEQ
+expect page 3
+turn K3 -3
+expect wave_play 0
+key 7 down 96
+wait 380
+expect key 60
+key 7 up
+press SEQ
+key 4 down 105
+wait 160
+expect wave_start 18
+expect wave_ram 18
+expect key 60
+expect wave_pick 2
+where
+said Frame keys MANUAL white key 3 bank 01 start frame 12
+shot frame-keys.png
+key 4 up
+wait 780
+tap OCT+
+expect octave 0
+expect wave_start 34
+turn SELECT -1
+expect wave_start 33
+key 26 down 92
+wait 150
+expect wave_start 47
+expect wave_ram 47
+expect key 60
+key 26 up
+release SEQ
+expect page 3
+# The entire gesture undoes as one, including a long pause between taps.
+press SEL
+tap OCT-
+release SEL
+expect wave_start 16
+press SEL
+tap OCT+
+release SEL
+expect wave_start 47
+# FX opens exactly this wave, ready to edit.
+tap FX
+expect page 6
+expect wave 47
+tap FX
+expect page 7
+expect wave 47
+tap EDIT
+expect page 2
+expect row 0
+expect code 13
+expect instrument 2
+expect armed 0
+

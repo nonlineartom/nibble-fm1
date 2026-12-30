@@ -1,0 +1,19 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+# Assemble only original test material. No cartridge ROM input.
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+tools="${RGBDS_DIR:-$(dirname "$(find "$cache/ref/rgbds" -type f -name rgbasm -print -quit 2>/dev/null)")}"
+if ! test -x "$tools/rgbasm"; then
+    echo 'Run tools/setup --reference or set RGBDS_DIR to the RGBDS binaries.' >&2
+    exit 1
+fi
+dest=build/chipcheck
+mkdir -p "$dest"
+python3 gameboy/tiles.py
+"$tools/rgbasm" -Wall -Werror -o "$dest/check.o" gameboy/chip.asm
+"$tools/rgblink" -p 0 -n "$dest/check.sym" -o "$dest/check.gb" "$dest/check.o"
+"$tools/rgbfix" -v -c -p 0 -t "NIBBLE CHECK" "$dest/check.gb"
+test "$(wc -c < "$dest/check.gb")" -eq 32768
+echo "$dest/check.gb"

@@ -1,0 +1,35 @@
+{
+  "model": "dmg",
+  "tests": {
+    "Delays and note cuts": {
+      "cases": 29,
+      "ticks": 1392,
+      "failures": {}
+    },
+    "Hops": {
+      "cases": 10,
+      "ticks": 260,
+      "failures": {}
+    },
+    "Mixer": {
+      "cases": 18,
+      "ticks": 304,
+      "failures": {}
+    },
+    "Grooves": {
+      "cases": 7,
+      "ticks": 280,
+      "failures": {}
+    },
+    "Tables": {
+      "cases": 10,
+      "ticks": 400,
+      "failures": {}
+    },
+    "Table envelope": {
+      "cases": 10,
+      "ticks": 400,
+      "failures": {}
+    }
+  }
+}

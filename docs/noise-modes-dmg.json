@@ -1,0 +1,5185 @@
+{
+  "model": "dmg",
+  "order": [
+    "LSDj",
+    "Nibble"
+  ],
+  "rate_hz": 44100,
+  "excluded_onset": 2048,
+  "tests": {
+    "FREE": {
+      "clocks": {
+        "trials": [
+          {
+            "wait": 0,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 1,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 2,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 3,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 4,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 5,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 6,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 7,
+            "triggers": 1,
+            "last_above_450": [
+              44099,
+              20422
+            ],
+            "tail_rms": [
+              3834.865,
+              0.0
+            ]
+          },
+          {
+            "wait": 8,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 9,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 10,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 11,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 12,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 13,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 14,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 15,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 16,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 17,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 18,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 19,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 20,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 21,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 22,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 23,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 24,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 25,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 26,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 27,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 28,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 29,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 30,
+            "triggers": 1,
+            "last_above_450": [
+              20422,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          },
+          {
+            "wait": 31,
+            "triggers": 1,
+            "last_above_450": [
+              20423,
+              20422
+            ],
+            "tail_rms": [
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "silent_final_quarter": [
+          31,
+          32
+        ]
+      },
+      "settings": {
+        "cases": 156,
+        "pooled_cosine": 0.940733,
+        "mean_cosine_audible": 0.939575,
+        "both_quiet": 0,
+        "single_quiet": 0,
+        "trials": [
+          {
+            "code": 13,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              3220.8174,
+              3209.675
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999548
+          },
+          {
+            "code": 13,
+            "command": "PFC",
+            "triggers": 2,
+            "rms": [
+              3246.5926,
+              3280.9812
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.825488
+          },
+          {
+            "code": 13,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3395.8147,
+              3386.6201
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999981
+          },
+          {
+            "code": 13,
+            "command": "PFE",
+            "triggers": 2,
+            "rms": [
+              2400.8327,
+              2387.1725
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.984339
+          },
+          {
+            "code": 13,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              2217.4875,
+              2211.0101
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999663
+          },
+          {
+            "code": 13,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              2057.7262,
+              2052.0575
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999993
+          },
+          {
+            "code": 25,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              3071.8226,
+              3060.6087
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999507
+          },
+          {
+            "code": 25,
+            "command": "PFC",
+            "triggers": 2,
+            "rms": [
+              2709.1646,
+              2700.5113
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.868502
+          },
+          {
+            "code": 25,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3757.0083,
+              3746.528
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999905
+          },
+          {
+            "code": 25,
+            "command": "PFE",
+            "triggers": 2,
+            "rms": [
+              1478.3239,
+              1474.6191
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999858
+          },
+          {
+            "code": 25,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3250.6236,
+              3082.3481
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.897456
+          },
+          {
+            "code": 25,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              3682.2691,
+              3672.26
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999986
+          },
+          {
+            "code": 34,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              2957.031,
+              2946.6616
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999079
+          },
+          {
+            "code": 34,
+            "command": "PFC",
+            "triggers": 2,
+            "rms": [
+              2978.1897,
+              2967.1692
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.981468
+          },
+          {
+            "code": 34,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3706.1814,
+              3691.3444
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99937
+          },
+          {
+            "code": 34,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3089.0962,
+              3080.7194
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99999
+          },
+          {
+            "code": 34,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3894.2257,
+              3807.6802
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.807711
+          },
+          {
+            "code": 34,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              3963.9892,
+              3953.3238
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999942
+          },
+          {
+            "code": 46,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              2921.2366,
+              2911.13
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997582
+          },
+          {
+            "code": 46,
+            "command": "PFC",
+            "triggers": 2,
+            "rms": [
+              3182.4715,
+              3172.416
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998575
+          },
+          {
+            "code": 46,
+            "command": "P02",
+            "triggers": 2,
+            "rms": [
+              2525.2464,
+              2511.4812
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998613
+          },
+          {
+            "code": 46,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3848.2994,
+              3837.7874
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999951
+          },
+          {
+            "code": 46,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3924.8179,
+              3910.7893
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.809931
+          },
+          {
+            "code": 46,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              3833.7998,
+              3818.6653
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999453
+          },
+          {
+            "code": 55,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              2999.6844,
+              2991.3313
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991171
+          },
+          {
+            "code": 55,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3352.5844,
+              3342.4949
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999865
+          },
+          {
+            "code": 55,
+            "command": "P02",
+            "triggers": 2,
+            "rms": [
+              1765.3998,
+              1756.5167
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998372
+          },
+          {
+            "code": 55,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3909.6086,
+              3896.5041
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999756
+          },
+          {
+            "code": 55,
+            "command": "V35",
+            "triggers": 2,
+            "rms": [
+              3070.6242,
+              3055.757
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.796799
+          },
+          {
+            "code": 55,
+            "command": "C37",
+            "triggers": 18,
+            "rms": [
+              2716.7307,
+              2696.9024
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997981
+          },
+          {
+            "code": 73,
+            "command": "P04",
+            "triggers": 1,
+            "rms": [
+              3374.7621,
+              3410.9463
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.971915
+          },
+          {
+            "code": 73,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3260.8714,
+              3292.1984
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.787422
+          },
+          {
+            "code": 73,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3359.419,
+              3350.247
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999945
+          },
+          {
+            "code": 73,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              2364.4526,
+              2351.8845
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.847935
+          },
+          {
+            "code": 73,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              2101.7873,
+              2095.4603
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999505
+          },
+          {
+            "code": 73,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              2558.6751,
+              2551.7183
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999994
+          },
+          {
+            "code": 85,
+            "command": "P04",
+            "triggers": 1,
+            "rms": [
+              3319.7687,
+              3309.8154
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99056
+          },
+          {
+            "code": 85,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3075.3136,
+              3071.8082
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.841691
+          },
+          {
+            "code": 85,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3922.9859,
+              3911.9874
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9829
+          },
+          {
+            "code": 85,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              2324.5811,
+              2318.2797
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999947
+          },
+          {
+            "code": 85,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3506.5266,
+              3496.9428
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998453
+          },
+          {
+            "code": 85,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              3797.0797,
+              3786.7792
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999986
+          },
+          {
+            "code": 94,
+            "command": "P04",
+            "triggers": 1,
+            "rms": [
+              3223.1573,
+              2932.5619
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.884721
+          },
+          {
+            "code": 94,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3067.3459,
+              3055.6171
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999464
+          },
+          {
+            "code": 94,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3727.0134,
+              3711.5197
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.927856
+          },
+          {
+            "code": 94,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3161.7793,
+              3153.1963
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999989
+          },
+          {
+            "code": 94,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3902.9802,
+              3904.9979
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.861476
+          },
+          {
+            "code": 94,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              3991.9956,
+              3981.2208
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999942
+          },
+          {
+            "code": 106,
+            "command": "P04",
+            "triggers": 1,
+            "rms": [
+              2960.4308,
+              2949.0275
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999268
+          },
+          {
+            "code": 106,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3183.6761,
+              3150.1132
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.939097
+          },
+          {
+            "code": 106,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              2637.6322,
+              2693.3062
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.972615
+          },
+          {
+            "code": 106,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3813.3909,
+              3819.8033
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.983119
+          },
+          {
+            "code": 106,
+            "command": "V35",
+            "triggers": 1,
+            "rms": [
+              3930.3374,
+              3917.4593
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.864807
+          },
+          {
+            "code": 106,
+            "command": "C37",
+            "triggers": 1,
+            "rms": [
+              2513.2611,
+              2503.0119
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999503
+          },
+          {
+            "code": 115,
+            "command": "P04",
+            "triggers": 1,
+            "rms": [
+              3218.1751,
+              3221.776
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.776776
+          },
+          {
+            "code": 115,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3454.6066,
+              3445.2503
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999182
+          },
+          {
+            "code": 115,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              2199.123,
+              2172.2464
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.736255
+          },
+          {
+            "code": 115,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3925.43,
+              3912.5299
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999706
+          },
+          {
+            "code": 115,
+            "command": "V35",
+            "triggers": 2,
+            "rms": [
+              3102.0867,
+              3116.966
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.964186
+          },
+          {
+            "code": 115,
+            "command": "C37",
+            "triggers": 18,
+            "rms": [
+              2544.6905,
+              2524.4781
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997603
+          },
+          {
+            "code": 43,
+            "command": "P02",
+            "triggers": 2,
+            "rms": [
+              2844.3365,
+              2830.8018
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99891
+          },
+          {
+            "code": 43,
+            "command": "V78",
+            "triggers": 4,
+            "rms": [
+              3558.2158,
+              3572.1058
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.841129
+          },
+          {
+            "code": 15,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3206.2133,
+              3218.0821
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.847507
+          },
+          {
+            "code": 15,
+            "command": "V0F",
+            "triggers": 2,
+            "rms": [
+              2739.238,
+              2755.0872
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.849578
+          },
+          {
+            "code": 72,
+            "command": "P08",
+            "triggers": 1,
+            "rms": [
+              3387.7077,
+              3348.7361
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.883516
+          },
+          {
+            "code": 72,
+            "command": "V5F",
+            "triggers": 4,
+            "rms": [
+              3154.6533,
+              3035.4936
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.84834
+          },
+          {
+            "code": 14,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3234.8953,
+              3227.6732
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.8715
+          },
+          {
+            "code": 14,
+            "command": "C7B",
+            "triggers": 1,
+            "rms": [
+              3037.9641,
+              3029.7298
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999993
+          },
+          {
+            "code": 36,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3920.6126,
+              3909.2172
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999866
+          },
+          {
+            "code": 36,
+            "command": "C63",
+            "triggers": 1,
+            "rms": [
+              3985.6707,
+              3974.1574
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999937
+          },
+          {
+            "code": 54,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3389.981,
+              3345.0324
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.909667
+          },
+          {
+            "code": 54,
+            "command": "V84",
+            "triggers": 1,
+            "rms": [
+              3310.8469,
+              3284.509
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.779749
+          },
+          {
+            "code": 48,
+            "command": "P10",
+            "triggers": 3,
+            "rms": [
+              2993.1335,
+              2998.2923
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.925513
+          },
+          {
+            "code": 48,
+            "command": "VE8",
+            "triggers": 14,
+            "rms": [
+              3550.8301,
+              3535.8178
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.875868
+          },
+          {
+            "code": 97,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3073.294,
+              3031.0573
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.849006
+          },
+          {
+            "code": 97,
+            "command": "C0C",
+            "triggers": 1,
+            "rms": [
+              3961.3421,
+              3951.2737
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999925
+          },
+          {
+            "code": 107,
+            "command": "P10",
+            "triggers": 3,
+            "rms": [
+              3057.9185,
+              3057.6922
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.916148
+          },
+          {
+            "code": 107,
+            "command": "VDC",
+            "triggers": 12,
+            "rms": [
+              3028.519,
+              3032.1419
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.945082
+          },
+          {
+            "code": 100,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3940.6152,
+              3928.2379
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999769
+          },
+          {
+            "code": 100,
+            "command": "V09",
+            "triggers": 2,
+            "rms": [
+              3338.2373,
+              3347.7043
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9828
+          },
+          {
+            "code": 109,
+            "command": "PF0",
+            "triggers": 2,
+            "rms": [
+              3375.3534,
+              3360.5013
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.867745
+          },
+          {
+            "code": 109,
+            "command": "VDC",
+            "triggers": 12,
+            "rms": [
+              3073.8078,
+              3155.2387
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.899872
+          },
+          {
+            "code": 88,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3061.7189,
+              3028.9339
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.843519
+          },
+          {
+            "code": 88,
+            "command": "V26",
+            "triggers": 1,
+            "rms": [
+              3636.8973,
+              3619.004
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.954101
+          },
+          {
+            "code": 102,
+            "command": "PFF",
+            "triggers": 1,
+            "rms": [
+              3968.2883,
+              3957.4727
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999949
+          },
+          {
+            "code": 102,
+            "command": "C33",
+            "triggers": 1,
+            "rms": [
+              3990.2201,
+              3979.757
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999861
+          },
+          {
+            "code": 76,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3199.1077,
+              3201.9886
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.804916
+          },
+          {
+            "code": 76,
+            "command": "V38",
+            "triggers": 2,
+            "rms": [
+              2775.8587,
+              2770.415
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.980132
+          },
+          {
+            "code": 116,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3381.511,
+              3539.844
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.829084
+          },
+          {
+            "code": 116,
+            "command": "V5F",
+            "triggers": 4,
+            "rms": [
+              3236.4152,
+              3205.0083
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.903929
+          },
+          {
+            "code": 20,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3095.7542,
+              3087.357
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999987
+          },
+          {
+            "code": 20,
+            "command": "CC4",
+            "triggers": 1,
+            "rms": [
+              3206.7501,
+              3198.0777
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999988
+          },
+          {
+            "code": 60,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3375.5367,
+              3370.2549
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.984641
+          },
+          {
+            "code": 60,
+            "command": "C25",
+            "triggers": 18,
+            "rms": [
+              1431.6289,
+              1430.7739
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996094
+          },
+          {
+            "code": 75,
+            "command": "PF8",
+            "triggers": 2,
+            "rms": [
+              3132.6239,
+              3180.9309
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.790762
+          },
+          {
+            "code": 75,
+            "command": "V94",
+            "triggers": 1,
+            "rms": [
+              2300.2462,
+              2297.3392
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998653
+          },
+          {
+            "code": 113,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3936.5358,
+              3919.2931
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997979
+          },
+          {
+            "code": 113,
+            "command": "V83",
+            "triggers": 1,
+            "rms": [
+              3554.2251,
+              3532.2002
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.952707
+          },
+          {
+            "code": 62,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3468.4916,
+              3557.3715
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.795428
+          },
+          {
+            "code": 62,
+            "command": "CAC",
+            "triggers": 1,
+            "rms": [
+              2022.0765,
+              2016.5775
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999993
+          },
+          {
+            "code": 93,
+            "command": "PFF",
+            "triggers": 1,
+            "rms": [
+              3638.2585,
+              3628.3788
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999988
+          },
+          {
+            "code": 93,
+            "command": "C97",
+            "triggers": 1,
+            "rms": [
+              3983.6485,
+              3971.8853
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999937
+          },
+          {
+            "code": 45,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3272.7935,
+              3250.7079
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.879638
+          },
+          {
+            "code": 45,
+            "command": "C42",
+            "triggers": 1,
+            "rms": [
+              3932.055,
+              3920.9199
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999763
+          },
+          {
+            "code": 47,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3402.96,
+              3383.6959
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998715
+          },
+          {
+            "code": 47,
+            "command": "VE4",
+            "triggers": 1,
+            "rms": [
+              3890.4775,
+              3863.4987
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.792481
+          },
+          {
+            "code": 32,
+            "command": "PFF",
+            "triggers": 1,
+            "rms": [
+              3532.3756,
+              3522.8234
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999992
+          },
+          {
+            "code": 32,
+            "command": "V62",
+            "triggers": 1,
+            "rms": [
+              3804.7142,
+              3708.3697
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.791067
+          },
+          {
+            "code": 92,
+            "command": "PFF",
+            "triggers": 1,
+            "rms": [
+              3556.9797,
+              3547.3186
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999989
+          },
+          {
+            "code": 92,
+            "command": "V43",
+            "triggers": 1,
+            "rms": [
+              3916.1665,
+              3905.0547
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997713
+          },
+          {
+            "code": 38,
+            "command": "P02",
+            "triggers": 2,
+            "rms": [
+              3359.0336,
+              3344.3013
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999173
+          },
+          {
+            "code": 38,
+            "command": "CB3",
+            "triggers": 1,
+            "rms": [
+              3915.5861,
+              3906.0003
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999915
+          },
+          {
+            "code": 7,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              2002.5834,
+              1997.1347
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999994
+          },
+          {
+            "code": 7,
+            "command": "CB1",
+            "triggers": 1,
+            "rms": [
+              2117.5814,
+              2111.8233
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999994
+          },
+          {
+            "code": 33,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3224.6685,
+              3092.8203
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.882883
+          },
+          {
+            "code": 33,
+            "command": "V03",
+            "triggers": 1,
+            "rms": [
+              3875.455,
+              3866.9895
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.977496
+          },
+          {
+            "code": 106,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3183.5817,
+              3150.1132
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.939103
+          },
+          {
+            "code": 106,
+            "command": "C30",
+            "triggers": 1,
+            "rms": [
+              3929.2984,
+              3918.7316
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999895
+          },
+          {
+            "code": 10,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3311.9495,
+              3272.9596
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.857202
+          },
+          {
+            "code": 10,
+            "command": "V4B",
+            "triggers": 2,
+            "rms": [
+              3312.7798,
+              2586.6241
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.758025
+          },
+          {
+            "code": 94,
+            "command": "P10",
+            "triggers": 2,
+            "rms": [
+              3268.0981,
+              3225.5478
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.838325
+          },
+          {
+            "code": 94,
+            "command": "VA2",
+            "triggers": 1,
+            "rms": [
+              3950.861,
+              3944.8907
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.984669
+          },
+          {
+            "code": 105,
+            "command": "P08",
+            "triggers": 2,
+            "rms": [
+              2970.5822,
+              2907.9328
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.81883
+          },
+          {
+            "code": 105,
+            "command": "C92",
+            "triggers": 1,
+            "rms": [
+              3823.0592,
+              3805.2699
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999233
+          },
+          {
+            "code": 115,
+            "command": "P10",
+            "triggers": 3,
+            "rms": [
+              3020.87,
+              2279.5247
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.656261
+          },
+          {
+            "code": 115,
+            "command": "V9E",
+            "triggers": 5,
+            "rms": [
+              3306.4521,
+              3215.6067
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.862045
+          },
+          {
+            "code": 8,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3277.502,
+              3226.8897
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.873525
+          },
+          {
+            "code": 8,
+            "command": "VD9",
+            "triggers": 12,
+            "rms": [
+              3169.604,
+              3117.8335
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.955987
+          },
+          {
+            "code": 61,
+            "command": "PFC",
+            "triggers": 1,
+            "rms": [
+              3538.7329,
+              3519.0997
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.785773
+          },
+          {
+            "code": 61,
+            "command": "VA4",
+            "triggers": 6,
+            "rms": [
+              1829.9755,
+              1796.998
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.810013
+          },
+          {
+            "code": 23,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3355.8719,
+              3346.7207
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999984
+          },
+          {
+            "code": 23,
+            "command": "VCF",
+            "triggers": 18,
+            "rms": [
+              2782.9397,
+              2776.0313
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999892
+          },
+          {
+            "code": 79,
+            "command": "PFF",
+            "triggers": 1,
+            "rms": [
+              1897.1591,
+              1891.9652
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999994
+          },
+          {
+            "code": 79,
+            "command": "V7B",
+            "triggers": 3,
+            "rms": [
+              3222.8483,
+              3180.1756
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.916273
+          },
+          {
+            "code": 81,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3633.2228,
+              3623.3719
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999988
+          },
+          {
+            "code": 81,
+            "command": "V37",
+            "triggers": 1,
+            "rms": [
+              3144.0485,
+              3083.2734
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9135
+          },
+          {
+            "code": 28,
+            "command": "P01",
+            "triggers": 1,
+            "rms": [
+              3706.5059,
+              3696.3875
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999965
+          },
+          {
+            "code": 28,
+            "command": "V3F",
+            "triggers": 3,
+            "rms": [
+              3211.156,
+              3279.4359
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.911455
+          },
+          {
+            "code": 85,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              2324.5122,
+              2318.2797
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999945
+          },
+          {
+            "code": 85,
+            "command": "C66",
+            "triggers": 1,
+            "rms": [
+              3788.5696,
+              3778.3156
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999986
+          },
+          {
+            "code": 26,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3729.431,
+              3718.8804
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999897
+          },
+          {
+            "code": 26,
+            "command": "CF5",
+            "triggers": 1,
+            "rms": [
+              3861.08,
+              3850.7676
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999956
+          },
+          {
+            "code": 104,
+            "command": "P10",
+            "triggers": 3,
+            "rms": [
+              3076.8681,
+              3117.2034
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.841252
+          },
+          {
+            "code": 104,
+            "command": "V6C",
+            "triggers": 3,
+            "rms": [
+              3095.5928,
+              3159.4964
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.927144
+          },
+          {
+            "code": 71,
+            "command": "P02",
+            "triggers": 1,
+            "rms": [
+              3192.2372,
+              3183.6021
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999984
+          },
+          {
+            "code": 71,
+            "command": "C0C",
+            "triggers": 1,
+            "rms": [
+              2272.0784,
+              2265.8978
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999994
+          },
+          {
+            "code": 96,
+            "command": "PFE",
+            "triggers": 1,
+            "rms": [
+              3327.0939,
+              3318.2028
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999478
+          },
+          {
+            "code": 96,
+            "command": "C11",
+            "triggers": 1,
+            "rms": [
+              4003.1069,
+              3991.9859
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999951
+          },
+          {
+            "code": 55,
+            "command": "P04",
+            "triggers": 2,
+            "rms": [
+              2999.6962,
+              2991.3313
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99117
+          },
+          {
+            "code": 55,
+            "command": "CDA",
+            "triggers": 18,
+            "rms": [
+              2352.7421,
+              2337.8388
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998396
+          },
+          {
+            "code": 13,
+            "command": "PFC",
+            "triggers": 2,
+            "rms": [
+              3246.5859,
+              3280.9812
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.8255
+          },
+          {
+            "code": 13,
+            "command": "V1B",
+            "triggers": 2,
+            "rms": [
+              3348.7606,
+              3322.9054
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.918213
+          },
+          {
+            "code": 103,
+            "command": "P08",
+            "triggers": 2,
+            "rms": [
+              2962.7336,
+              2949.5436
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.842168
+          },
+          {
+            "code": 103,
+            "command": "V47",
+            "triggers": 1,
+            "rms": [
+              3686.3729,
+              3669.5749
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.970299
+          },
+          {
+            "code": 29,
+            "command": "PF0",
+            "triggers": 3,
+            "rms": [
+              3172.5171,
+              3143.2528
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.862963
+          },
+          {
+            "code": 29,
+            "command": "C91",
+            "triggers": 1,
+            "rms": [
+              3795.5843,
+              3785.2927
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99998
+          }
+        ]
+      }
+    },
+    "SAFE": {
+      "clocks": {
+        "trials": [
+          {
+            "wait": 0,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.133,
+              3823.332
+            ]
+          },
+          {
+            "wait": 1,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 2,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 3,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.176,
+              3823.332
+            ]
+          },
+          {
+            "wait": 4,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.128,
+              3823.332
+            ]
+          },
+          {
+            "wait": 5,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.133,
+              3823.332
+            ]
+          },
+          {
+            "wait": 6,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.261,
+              3823.332
+            ]
+          },
+          {
+            "wait": 7,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.539,
+              3823.332
+            ]
+          },
+          {
+            "wait": 8,
+            "triggers": 52,
+            "last_above_450": [
+              44098,
+              44099
+            ],
+            "tail_rms": [
+              3839.275,
+              3823.332
+            ]
+          },
+          {
+            "wait": 9,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.128,
+              3823.332
+            ]
+          },
+          {
+            "wait": 10,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 11,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.149,
+              3823.332
+            ]
+          },
+          {
+            "wait": 12,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.173,
+              3823.332
+            ]
+          },
+          {
+            "wait": 13,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.261,
+              3823.332
+            ]
+          },
+          {
+            "wait": 14,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 15,
+            "triggers": 52,
+            "last_above_450": [
+              44098,
+              44099
+            ],
+            "tail_rms": [
+              3839.275,
+              3823.332
+            ]
+          },
+          {
+            "wait": 16,
+            "triggers": 52,
+            "last_above_450": [
+              44098,
+              44099
+            ],
+            "tail_rms": [
+              3839.275,
+              3823.332
+            ]
+          },
+          {
+            "wait": 17,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 18,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.261,
+              3823.332
+            ]
+          },
+          {
+            "wait": 19,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.261,
+              3823.332
+            ]
+          },
+          {
+            "wait": 20,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.129,
+              3823.332
+            ]
+          },
+          {
+            "wait": 21,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.189,
+              3823.332
+            ]
+          },
+          {
+            "wait": 22,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 23,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.176,
+              3823.332
+            ]
+          },
+          {
+            "wait": 24,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.133,
+              3823.332
+            ]
+          },
+          {
+            "wait": 25,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.176,
+              3823.332
+            ]
+          },
+          {
+            "wait": 26,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.164,
+              3823.332
+            ]
+          },
+          {
+            "wait": 27,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.173,
+              3823.332
+            ]
+          },
+          {
+            "wait": 28,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.153,
+              3823.332
+            ]
+          },
+          {
+            "wait": 29,
+            "triggers": 52,
+            "last_above_450": [
+              44098,
+              44099
+            ],
+            "tail_rms": [
+              3839.275,
+              3823.332
+            ]
+          },
+          {
+            "wait": 30,
+            "triggers": 52,
+            "last_above_450": [
+              44098,
+              44099
+            ],
+            "tail_rms": [
+              3839.266,
+              3823.332
+            ]
+          },
+          {
+            "wait": 31,
+            "triggers": 52,
+            "last_above_450": [
+              44099,
+              44099
+            ],
+            "tail_rms": [
+              3839.173,
+              3823.332
+            ]
+          }
+        ],
+        "silent_final_quarter": [
+          0,
+          0
+        ]
+      },
+      "settings": {
+        "cases": 156,
+        "pooled_cosine": 0.995936,
+        "mean_cosine_audible": 0.995731,
+        "both_quiet": 9,
+        "single_quiet": 0,
+        "trials": [
+          {
+            "code": 13,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2662.0295,
+              2650.8565
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999337
+          },
+          {
+            "code": 13,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              3039.3414,
+              3026.8497
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.986828
+          },
+          {
+            "code": 13,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2087.5238,
+              2081.9716
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999883
+          },
+          {
+            "code": 13,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              2318.3958,
+              2304.8725
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993797
+          },
+          {
+            "code": 13,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              0.0425,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 13,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              0.0,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 25,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2659.5679,
+              2648.3487
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99936
+          },
+          {
+            "code": 25,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2667.1698,
+              2656.905
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9866
+          },
+          {
+            "code": 25,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3331.5663,
+              3322.2289
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999846
+          },
+          {
+            "code": 25,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              274.4308,
+              275.7822
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995303
+          },
+          {
+            "code": 25,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              1543.5638,
+              1539.6267
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999801
+          },
+          {
+            "code": 25,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              1967.3802,
+              1963.2014
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999865
+          },
+          {
+            "code": 34,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2447.0041,
+              2435.4524
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99925
+          },
+          {
+            "code": 34,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2114.4366,
+              2105.1259
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.978563
+          },
+          {
+            "code": 34,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3508.9945,
+              3494.1841
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99934
+          },
+          {
+            "code": 34,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              1545.6011,
+              1541.6672
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999906
+          },
+          {
+            "code": 34,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3063.8994,
+              3055.8963
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99793
+          },
+          {
+            "code": 34,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              3631.6329,
+              3621.4105
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999801
+          },
+          {
+            "code": 46,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2341.5381,
+              2329.921
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991423
+          },
+          {
+            "code": 46,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2031.263,
+              2024.5424
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997605
+          },
+          {
+            "code": 46,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2488.4594,
+              2474.585
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998735
+          },
+          {
+            "code": 46,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              2921.5038,
+              2913.6727
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999865
+          },
+          {
+            "code": 46,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3692.2024,
+              3679.3479
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996315
+          },
+          {
+            "code": 46,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              3696.0139,
+              3676.8471
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999454
+          },
+          {
+            "code": 55,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2463.0206,
+              2455.0088
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.98854
+          },
+          {
+            "code": 55,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2463.8098,
+              2455.8473
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999725
+          },
+          {
+            "code": 55,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              1049.1219,
+              1040.2703
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994963
+          },
+          {
+            "code": 55,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              3550.476,
+              3538.602
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999624
+          },
+          {
+            "code": 55,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3079.1451,
+              3061.8187
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993164
+          },
+          {
+            "code": 55,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              2805.5629,
+              2784.3576
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998364
+          },
+          {
+            "code": 73,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              3011.3589,
+              3000.3327
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.990088
+          },
+          {
+            "code": 73,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2709.195,
+              2702.0848
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991136
+          },
+          {
+            "code": 73,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2782.7816,
+              2775.5924
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999934
+          },
+          {
+            "code": 73,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              2329.482,
+              2316.2187
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995214
+          },
+          {
+            "code": 73,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              626.7065,
+              625.0153
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999987
+          },
+          {
+            "code": 73,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              0.0547,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 85,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              3006.8328,
+              2995.5797
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993011
+          },
+          {
+            "code": 85,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2543.9129,
+              2531.2268
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.990765
+          },
+          {
+            "code": 85,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3828.5985,
+              3818.1141
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997908
+          },
+          {
+            "code": 85,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              845.6918,
+              844.3401
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999526
+          },
+          {
+            "code": 85,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              2475.1283,
+              2447.7402
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999791
+          },
+          {
+            "code": 85,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              3021.2088,
+              3013.7589
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999863
+          },
+          {
+            "code": 94,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2579.2247,
+              2568.7588
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.988513
+          },
+          {
+            "code": 94,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2371.9523,
+              2361.6118
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999221
+          },
+          {
+            "code": 94,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3726.3006,
+              3710.9923
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994216
+          },
+          {
+            "code": 94,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              2218.6315,
+              2212.6476
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999948
+          },
+          {
+            "code": 94,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3770.1912,
+              3762.5699
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991472
+          },
+          {
+            "code": 94,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              3921.6229,
+              3910.8711
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999908
+          },
+          {
+            "code": 106,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2018.9047,
+              2010.1743
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996434
+          },
+          {
+            "code": 106,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2465.4707,
+              2458.7235
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995346
+          },
+          {
+            "code": 106,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2484.4941,
+              2470.548
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9984
+          },
+          {
+            "code": 106,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              3560.1974,
+              3551.2099
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999657
+          },
+          {
+            "code": 106,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3931.1605,
+              3918.0348
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.98974
+          },
+          {
+            "code": 106,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              3844.5961,
+              3829.1604
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999432
+          },
+          {
+            "code": 115,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2011.1194,
+              2008.1533
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.989822
+          },
+          {
+            "code": 115,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2855.6604,
+              2846.883
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999776
+          },
+          {
+            "code": 115,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              1007.8782,
+              1000.0331
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995699
+          },
+          {
+            "code": 115,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              3893.4433,
+              3880.4742
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998484
+          },
+          {
+            "code": 115,
+            "command": "V35",
+            "triggers": 32,
+            "rms": [
+              3073.5863,
+              3056.8172
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.986426
+          },
+          {
+            "code": 115,
+            "command": "C37",
+            "triggers": 52,
+            "rms": [
+              2618.367,
+              2598.3345
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997273
+          },
+          {
+            "code": 43,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2815.3624,
+              2801.3837
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998916
+          },
+          {
+            "code": 43,
+            "command": "V78",
+            "triggers": 52,
+            "rms": [
+              2994.2525,
+              2980.722
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994558
+          },
+          {
+            "code": 15,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2682.0812,
+              2670.7264
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99682
+          },
+          {
+            "code": 15,
+            "command": "V0F",
+            "triggers": 35,
+            "rms": [
+              2414.6928,
+              2403.5948
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996009
+          },
+          {
+            "code": 72,
+            "command": "P08",
+            "triggers": 52,
+            "rms": [
+              2732.8355,
+              2724.981
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991008
+          },
+          {
+            "code": 72,
+            "command": "V5F",
+            "triggers": 52,
+            "rms": [
+              2735.5456,
+              2726.1426
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993516
+          },
+          {
+            "code": 14,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2861.7617,
+              2852.267
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993296
+          },
+          {
+            "code": 14,
+            "command": "C7B",
+            "triggers": 52,
+            "rms": [
+              0.0,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 36,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              3755.3469,
+              3744.4033
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999847
+          },
+          {
+            "code": 36,
+            "command": "C63",
+            "triggers": 52,
+            "rms": [
+              3595.1985,
+              3584.4051
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9998
+          },
+          {
+            "code": 54,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2719.4961,
+              2710.0214
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99707
+          },
+          {
+            "code": 54,
+            "command": "V84",
+            "triggers": 52,
+            "rms": [
+              3313.0962,
+              3293.5942
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.989995
+          },
+          {
+            "code": 48,
+            "command": "P10",
+            "triggers": 52,
+            "rms": [
+              2574.616,
+              2564.7554
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995621
+          },
+          {
+            "code": 48,
+            "command": "VE8",
+            "triggers": 52,
+            "rms": [
+              3313.7662,
+              3304.9442
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999414
+          },
+          {
+            "code": 97,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2234.6199,
+              2225.3719
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996962
+          },
+          {
+            "code": 97,
+            "command": "C0C",
+            "triggers": 35,
+            "rms": [
+              3958.8561,
+              3948.7728
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999895
+          },
+          {
+            "code": 107,
+            "command": "P10",
+            "triggers": 52,
+            "rms": [
+              2461.9977,
+              2451.1019
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.987343
+          },
+          {
+            "code": 107,
+            "command": "VDC",
+            "triggers": 52,
+            "rms": [
+              2467.0077,
+              2454.1224
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997378
+          },
+          {
+            "code": 100,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              3941.0324,
+              3928.6635
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999708
+          },
+          {
+            "code": 100,
+            "command": "V09",
+            "triggers": 35,
+            "rms": [
+              3307.7935,
+              3292.966
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.990783
+          },
+          {
+            "code": 109,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2747.7598,
+              2737.3156
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998907
+          },
+          {
+            "code": 109,
+            "command": "VDC",
+            "triggers": 52,
+            "rms": [
+              2576.3626,
+              2577.8831
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996406
+          },
+          {
+            "code": 88,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2310.243,
+              2300.5816
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.987393
+          },
+          {
+            "code": 88,
+            "command": "V26",
+            "triggers": 39,
+            "rms": [
+              3133.2274,
+              3124.9337
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997355
+          },
+          {
+            "code": 102,
+            "command": "PFF",
+            "triggers": 13,
+            "rms": [
+              3939.6857,
+              3932.7589
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99812
+          },
+          {
+            "code": 102,
+            "command": "C33",
+            "triggers": 35,
+            "rms": [
+              3992.561,
+              3982.1012
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999805
+          },
+          {
+            "code": 76,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2711.8114,
+              2702.0545
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991529
+          },
+          {
+            "code": 76,
+            "command": "V38",
+            "triggers": 50,
+            "rms": [
+              1952.1966,
+              1941.6373
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994605
+          },
+          {
+            "code": 116,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2889.8272,
+              2883.6226
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.986414
+          },
+          {
+            "code": 116,
+            "command": "V5F",
+            "triggers": 52,
+            "rms": [
+              2706.1221,
+              2694.6896
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991224
+          },
+          {
+            "code": 20,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              2159.0665,
+              2153.3532
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999945
+          },
+          {
+            "code": 20,
+            "command": "CC4",
+            "triggers": 52,
+            "rms": [
+              1925.5657,
+              1921.3661
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999882
+          },
+          {
+            "code": 60,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2861.8943,
+              2851.8833
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995926
+          },
+          {
+            "code": 60,
+            "command": "C25",
+            "triggers": 52,
+            "rms": [
+              1474.4461,
+              1471.1838
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996363
+          },
+          {
+            "code": 75,
+            "command": "PF8",
+            "triggers": 52,
+            "rms": [
+              2726.8232,
+              2716.4785
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992545
+          },
+          {
+            "code": 75,
+            "command": "V94",
+            "triggers": 52,
+            "rms": [
+              0.0,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 113,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              3882.9822,
+              3871.1915
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999496
+          },
+          {
+            "code": 113,
+            "command": "V83",
+            "triggers": 52,
+            "rms": [
+              3559.7633,
+              3537.1508
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.983581
+          },
+          {
+            "code": 62,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2702.3584,
+              2691.2196
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993291
+          },
+          {
+            "code": 62,
+            "command": "CAC",
+            "triggers": 52,
+            "rms": [
+              0.0,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 93,
+            "command": "PFF",
+            "triggers": 13,
+            "rms": [
+              3240.0412,
+              3231.5466
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999956
+          },
+          {
+            "code": 93,
+            "command": "C97",
+            "triggers": 52,
+            "rms": [
+              3933.1325,
+              3921.5194
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999847
+          },
+          {
+            "code": 45,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2707.1829,
+              2697.1494
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994464
+          },
+          {
+            "code": 45,
+            "command": "C42",
+            "triggers": 52,
+            "rms": [
+              3707.5298,
+              3695.5504
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999739
+          },
+          {
+            "code": 47,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              3409.0804,
+              3389.3535
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998682
+          },
+          {
+            "code": 47,
+            "command": "VE4",
+            "triggers": 52,
+            "rms": [
+              3689.8431,
+              3669.3811
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993924
+          },
+          {
+            "code": 32,
+            "command": "PFF",
+            "triggers": 13,
+            "rms": [
+              2153.9237,
+              2148.2705
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999949
+          },
+          {
+            "code": 32,
+            "command": "V62",
+            "triggers": 26,
+            "rms": [
+              3043.5161,
+              3033.4652
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99391
+          },
+          {
+            "code": 92,
+            "command": "PFF",
+            "triggers": 13,
+            "rms": [
+              3093.3147,
+              3085.2729
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999954
+          },
+          {
+            "code": 92,
+            "command": "V43",
+            "triggers": 20,
+            "rms": [
+              3798.9875,
+              3789.2774
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.997329
+          },
+          {
+            "code": 38,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3251.1495,
+              3236.593
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999176
+          },
+          {
+            "code": 38,
+            "command": "CB3",
+            "triggers": 52,
+            "rms": [
+              3598.2334,
+              3588.0664
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999787
+          },
+          {
+            "code": 7,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              0.0182,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 7,
+            "command": "CB1",
+            "triggers": 52,
+            "rms": [
+              0.0,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 33,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2604.26,
+              2593.9959
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994961
+          },
+          {
+            "code": 33,
+            "command": "V03",
+            "triggers": 10,
+            "rms": [
+              3409.4885,
+              3400.3566
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999757
+          },
+          {
+            "code": 106,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2465.4706,
+              2458.7235
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995346
+          },
+          {
+            "code": 106,
+            "command": "C30",
+            "triggers": 52,
+            "rms": [
+              3933.3963,
+              3922.8417
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999849
+          },
+          {
+            "code": 10,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2727.0923,
+              2718.028
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991908
+          },
+          {
+            "code": 10,
+            "command": "V4B",
+            "triggers": 49,
+            "rms": [
+              2580.5528,
+              2572.7902
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998577
+          },
+          {
+            "code": 94,
+            "command": "P10",
+            "triggers": 52,
+            "rms": [
+              2601.4503,
+              2589.5613
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.986147
+          },
+          {
+            "code": 94,
+            "command": "VA2",
+            "triggers": 46,
+            "rms": [
+              3859.2225,
+              3848.8785
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.990649
+          },
+          {
+            "code": 105,
+            "command": "P08",
+            "triggers": 52,
+            "rms": [
+              2187.4892,
+              2175.9421
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992907
+          },
+          {
+            "code": 105,
+            "command": "C92",
+            "triggers": 52,
+            "rms": [
+              3827.0221,
+              3809.1618
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999174
+          },
+          {
+            "code": 115,
+            "command": "P10",
+            "triggers": 52,
+            "rms": [
+              2406.9163,
+              2395.654
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992617
+          },
+          {
+            "code": 115,
+            "command": "V9E",
+            "triggers": 52,
+            "rms": [
+              2756.2062,
+              2741.2845
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.991949
+          },
+          {
+            "code": 8,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2791.9424,
+              2781.5556
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.998757
+          },
+          {
+            "code": 8,
+            "command": "VD9",
+            "triggers": 52,
+            "rms": [
+              2349.4917,
+              2337.9327
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993057
+          },
+          {
+            "code": 61,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              2691.1776,
+              2679.7508
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.994926
+          },
+          {
+            "code": 61,
+            "command": "VA4",
+            "triggers": 52,
+            "rms": [
+              1927.2342,
+              1909.7638
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992714
+          },
+          {
+            "code": 23,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              2655.1479,
+              2648.3414
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999935
+          },
+          {
+            "code": 23,
+            "command": "VCF",
+            "triggers": 52,
+            "rms": [
+              2451.6354,
+              2445.2568
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999873
+          },
+          {
+            "code": 79,
+            "command": "PFF",
+            "triggers": 13,
+            "rms": [
+              483.6952,
+              482.6168
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999897
+          },
+          {
+            "code": 79,
+            "command": "V7B",
+            "triggers": 52,
+            "rms": [
+              2972.8781,
+              2961.2281
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992835
+          },
+          {
+            "code": 81,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              3310.3623,
+              3301.5852
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.99996
+          },
+          {
+            "code": 81,
+            "command": "V37",
+            "triggers": 50,
+            "rms": [
+              2087.6566,
+              2059.7248
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.98532
+          },
+          {
+            "code": 28,
+            "command": "P01",
+            "triggers": 13,
+            "rms": [
+              3207.3235,
+              3198.7552
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999935
+          },
+          {
+            "code": 28,
+            "command": "V3F",
+            "triggers": 50,
+            "rms": [
+              2758.2376,
+              2748.8344
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.996457
+          },
+          {
+            "code": 85,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              845.7216,
+              844.3401
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999526
+          },
+          {
+            "code": 85,
+            "command": "C66",
+            "triggers": 35,
+            "rms": [
+              3138.5216,
+              3130.3416
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999968
+          },
+          {
+            "code": 26,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              3430.4168,
+              3420.6868
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999842
+          },
+          {
+            "code": 26,
+            "command": "CF5",
+            "triggers": 52,
+            "rms": [
+              2796.3161,
+              2790.5819
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999731
+          },
+          {
+            "code": 104,
+            "command": "P10",
+            "triggers": 52,
+            "rms": [
+              2518.8242,
+              2508.8547
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.995439
+          },
+          {
+            "code": 104,
+            "command": "V6C",
+            "triggers": 52,
+            "rms": [
+              2406.8654,
+              2389.4424
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.982106
+          },
+          {
+            "code": 71,
+            "command": "P02",
+            "triggers": 26,
+            "rms": [
+              2539.0608,
+              2532.5343
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999917
+          },
+          {
+            "code": 71,
+            "command": "C0C",
+            "triggers": 35,
+            "rms": [
+              0.0477,
+              0.0
+            ],
+            "quiet": [
+              true,
+              true
+            ],
+            "spectral_cosine": null
+          },
+          {
+            "code": 96,
+            "command": "PFE",
+            "triggers": 26,
+            "rms": [
+              2485.9755,
+              2477.6211
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999101
+          },
+          {
+            "code": 96,
+            "command": "C11",
+            "triggers": 35,
+            "rms": [
+              3975.3129,
+              3964.1688
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999912
+          },
+          {
+            "code": 55,
+            "command": "P04",
+            "triggers": 52,
+            "rms": [
+              2463.015,
+              2455.0088
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.988539
+          },
+          {
+            "code": 55,
+            "command": "CDA",
+            "triggers": 52,
+            "rms": [
+              2435.5797,
+              2420.7116
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.9987
+          },
+          {
+            "code": 13,
+            "command": "PFC",
+            "triggers": 52,
+            "rms": [
+              3039.3629,
+              3026.8497
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.98683
+          },
+          {
+            "code": 13,
+            "command": "V1B",
+            "triggers": 46,
+            "rms": [
+              2431.831,
+              2424.0369
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992813
+          },
+          {
+            "code": 103,
+            "command": "P08",
+            "triggers": 52,
+            "rms": [
+              2253.2199,
+              2241.3974
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.993182
+          },
+          {
+            "code": 103,
+            "command": "V47",
+            "triggers": 49,
+            "rms": [
+              3638.6591,
+              3622.3142
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.989317
+          },
+          {
+            "code": 29,
+            "command": "PF0",
+            "triggers": 52,
+            "rms": [
+              2608.822,
+              2599.1441
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.992557
+          },
+          {
+            "code": 29,
+            "command": "C91",
+            "triggers": 52,
+            "rms": [
+              2478.4006,
+              2471.9566
+            ],
+            "quiet": [
+              false,
+              false
+            ],
+            "spectral_cosine": 0.999861
+          }
+        ]
+      }
+    }
+  }
+}

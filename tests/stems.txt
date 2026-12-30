@@ -1,0 +1,63 @@
+# USB 6-channel capture and preferences. Keep the external return out of the capture.
+wait 650
+expect multitrack 0
+expect usb_audio_stereo 1
+tap GLO
+turn SELECT 4
+expect row 4
+turn K1 1
+expect multitrack 0
+press SEL
+turn K1 1
+release SEL
+expect multitrack 1
+expect usb_audio_stereo 0
+expect pre 1
+expect trim 1
+turn K4 -8
+expect usb_play_gain 2048
+shot usb.png
+tap EDIT
+usbwav mix6.wav
+tap PLAY
+wait 7800
+usbwavstop
+tap GLO
+press SEL
+turn K1 -1
+release SEL
+expect usb_audio_stereo 0
+tap PLAY
+# Mute PU2. The raw tap keeps its signal and the post tap goes silent.
+press SEL
+tapkey b5
+release SEL
+expect mask 2
+usbwav pre.wav
+tap PLAY
+wait 1970
+usbwavstop
+tap PLAY
+turn K2 -1
+expect pre 0
+usbwav post.wav
+tap PLAY
+wait 1970
+usbwavstop
+tap PLAY
+turn K3 -1
+expect trim 0
+tap SAVE
+reboot
+wait 600
+expect multitrack 1
+expect usb_audio_stereo 0
+expect pre 0
+expect trim 0
+expect usb_play_gain 2048
+tap GLO
+turn SELECT 4
+press SEL
+turn K1 -1
+release SEL
+expect usb_audio_stereo 1

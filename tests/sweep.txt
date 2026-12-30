@@ -1,0 +1,43 @@
+# PU1 starts with a neutral patch. Enter S69, a gentle upward sweep.
+wait 780
+listen
+turn K3 6
+expect command 15
+press SEL
+turn K4 6
+release SEL
+expect value 105
+expect nr10 39
+wait 1110
+where
+said S69 PU1 SWEEP NR10 27 PACE 2 UP 7 FX PATCH 00
+shot sweep.png
+tap FX
+expect page 3
+expect sweep 127
+wait 910
+where
+said SWEEP 7F NR10 00 SWEEP OFF
+shot sweep-patch.png
+turn K4 1
+expect sweep 112
+press SEL
+turn K4 1
+release SEL
+expect sweep 0
+wait 950
+where
+said SWEEP 00 NR10 7F PACE 7 DOWN 7
+tap EDIT
+expect row 0
+expect nr10 22
+turn K4 7
+expect value 96
+press SEL
+turn K4 10
+release SEL
+expect value 0
+expect nr10 127
+turn ALGO 1
+expect nr10 -1
+

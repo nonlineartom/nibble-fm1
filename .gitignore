@@ -1,0 +1,6 @@
+fm1/build/
+fm1/web/words/
+build/
+.DS_Store
+__pycache__/
+.ruff_cache/

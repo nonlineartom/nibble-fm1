@@ -1,0 +1,51 @@
+{
+  "model": "dmg",
+  "profile": "DMG-B",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "project_sha256": "052dccfc1bdb8b36ec9ea1316dfe4408ff2b66bfe67729fddeb2b13a7d6f7c2b",
+  "save_sha256": "88a1e262bd76d3275a76154cce9c51e24361e359342b975c558406439da62062",
+  "wave_ram": "0123456789abcdeffedcba987654321000112233445566778899aabbccddeeff",
+  "level_matches": 64,
+  "trigger_samples": [
+    0,
+    41342,
+    82697
+  ],
+  "divider": 149,
+  "preload": 32,
+  "hz": 439.838926,
+  "frames": 82000,
+  "clip": [
+    19300,
+    63400
+  ],
+  "stats": {
+    "spectral_cosine": 0.999996,
+    "windows": 317,
+    "mean_per_window_cosine": 0.999996,
+    "p05_per_window_cosine": 0.999993,
+    "level_difference_db": -0.0241,
+    "peak_a": 7499,
+    "peak_b": 7487,
+    "dominant_bin_matches": 317,
+    "waveform_correlation": 0.9999134,
+    "triangle": {
+      "range_samples": [
+        2080,
+        39000
+      ],
+      "correlation": 0.9998765,
+      "diagnostic_lag": 0
+    },
+    "ramp": {
+      "range_samples": [
+        44200,
+        80000
+      ],
+      "correlation": 0.9999828,
+      "diagnostic_lag": 0
+    }
+  },
+  "pair_sha256": "b61c7e70cf34609c66414680e399b0fa20cbbc6b6617fc47b088940c4dd9f219",
+  "wasm_samples_verified": 164000
+}

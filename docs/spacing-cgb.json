@@ -1,0 +1,2716 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "sweep": {
+    "cases": 256,
+    "intervals": 512,
+    "exact": 512,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 512,
+    "worst_samples": 1,
+    "mean_samples": 0.30469,
+    "worst": {
+      "mask": 3,
+      "commands": "S27 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 1,
+          "tracker": 356,
+          "schedule": 356,
+          "sample": 7,
+          "switched": 8
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 750,
+          "schedule": 750,
+          "sample": 15,
+          "switched": 16
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 3,
+        "commands": "S27 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 1,
+            "tracker": 356,
+            "schedule": 356,
+            "sample": 7,
+            "switched": 8
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 750,
+            "schedule": 750,
+            "sample": 15,
+            "switched": 16
+          }
+        ]
+      },
+      {
+        "mask": 3,
+        "commands": "S27 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 1,
+            "tracker": 406,
+            "schedule": 406,
+            "sample": 9,
+            "switched": 9
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 850,
+            "schedule": 850,
+            "sample": 18,
+            "switched": 18
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 3,
+      "commands": "S27 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 1,
+          "tracker": 356,
+          "schedule": 356,
+          "sample": 7,
+          "switched": 8
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 750,
+          "schedule": 750,
+          "sample": 15,
+          "switched": 16
+        }
+      ]
+    }
+  },
+  "envelope": {
+    "cases": 192,
+    "intervals": 288,
+    "exact": 288,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 288,
+    "worst_samples": 1,
+    "mean_samples": 0.25694,
+    "worst": {
+      "mask": 3,
+      "commands": "E70 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 770,
+          "schedule": 770,
+          "sample": 16,
+          "switched": 16
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 3,
+        "commands": "E70 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 770,
+            "schedule": 770,
+            "sample": 16,
+            "switched": 16
+          }
+        ]
+      },
+      {
+        "mask": 3,
+        "commands": "E71 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 817,
+            "schedule": 817,
+            "sample": 17,
+            "switched": 17
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 3,
+      "commands": "E74 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 817,
+          "schedule": 817,
+          "sample": 18,
+          "switched": 17
+        }
+      ]
+    }
+  },
+  "pairs": {
+    "cases": 90,
+    "intervals": 92,
+    "exact": 92,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 92,
+    "worst_samples": 1,
+    "mean_samples": 0.29348,
+    "worst": {
+      "mask": 3,
+      "commands": "-00 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 596,
+          "schedule": 596,
+          "sample": 12,
+          "switched": 13
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 3,
+        "commands": "-00 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 596,
+            "schedule": 596,
+            "sample": 12,
+            "switched": 13
+          }
+        ]
+      },
+      {
+        "mask": 3,
+        "commands": "A00 -00 ... ...",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 891,
+            "schedule": 891,
+            "sample": 19,
+            "switched": 19
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 3,
+      "commands": "-00 -00 ... ...",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 596,
+          "schedule": 596,
+          "sample": 12,
+          "switched": 13
+        }
+      ]
+    }
+  },
+  "octaves": {
+    "cases": 97,
+    "intervals": 291,
+    "exact": 291,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 291,
+    "worst_samples": 1,
+    "mean_samples": 0.35739,
+    "worst": {
+      "mask": 15,
+      "commands": "K09 K09 -00 -00",
+      "notes": [
+        34,
+        34,
+        1,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1405,
+          "schedule": 1405,
+          "sample": 29,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2267,
+          "schedule": 2267,
+          "sample": 48,
+          "switched": 48
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "K09 K09 -00 -00",
+        "notes": [
+          34,
+          34,
+          1,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1405,
+            "schedule": 1405,
+            "sample": 29,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2267,
+            "schedule": 2267,
+            "sample": 48,
+            "switched": 48
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "K09 K09 -00 -00",
+        "notes": [
+          34,
+          34,
+          2,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1405,
+            "schedule": 1405,
+            "sample": 30,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2267,
+            "schedule": 2267,
+            "sample": 48,
+            "switched": 48
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "K09 K09 -00 -00",
+      "notes": [
+        34,
+        34,
+        1,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1405,
+          "schedule": 1405,
+          "sample": 29,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2267,
+          "schedule": 2267,
+          "sample": 48,
+          "switched": 48
+        }
+      ]
+    }
+  },
+  "boundary": {
+    "cases": 1176,
+    "intervals": 3528,
+    "exact": 3251,
+    "worst_mcycles": 8,
+    "mean_mcycles": 0.62812,
+    "within_one": 3528,
+    "worst_samples": 1,
+    "mean_samples": 0.2602,
+    "worst": {
+      "mask": 15,
+      "commands": "-00 -00 E80 -00",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        195,
+        195,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 13,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1297,
+          "schedule": 1297,
+          "sample": 27,
+          "switched": 27
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2046,
+          "schedule": 2054,
+          "sample": 43,
+          "switched": 43
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "-00 -00 -00 -00",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1247,
+            "schedule": 1247,
+            "sample": 27,
+            "switched": 26
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 1765,
+            "schedule": 1765,
+            "sample": 38,
+            "switched": 37
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "-00 -00 -00 -00",
+        "notes": [
+          34,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          195,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1247,
+            "schedule": 1247,
+            "sample": 26,
+            "switched": 26
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 1818,
+            "schedule": 1818,
+            "sample": 38,
+            "switched": 38
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "-00 -00 -00 -00",
+      "notes": [
+        34,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1247,
+          "schedule": 1247,
+          "sample": 27,
+          "switched": 26
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 1765,
+          "schedule": 1765,
+          "sample": 38,
+          "switched": 37
+        }
+      ]
+    }
+  },
+  "vibrato": {
+    "cases": 768,
+    "intervals": 2304,
+    "exact": 2304,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 2304,
+    "worst_samples": 1,
+    "mean_samples": 0.23828,
+    "worst": {
+      "mask": 15,
+      "commands": "V00 -00 -00 -00",
+      "notes": [
+        19,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1523,
+          "schedule": 1523,
+          "sample": 32,
+          "switched": 32
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2203,
+          "schedule": 2203,
+          "sample": 46,
+          "switched": 46
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "V00 -00 -00 -00",
+        "notes": [
+          19,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1523,
+            "schedule": 1523,
+            "sample": 32,
+            "switched": 32
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2203,
+            "schedule": 2203,
+            "sample": 46,
+            "switched": 46
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "V01 -00 -00 -00",
+        "notes": [
+          19,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 13,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1509,
+            "schedule": 1509,
+            "sample": 31,
+            "switched": 32
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2197,
+            "schedule": 2197,
+            "sample": 46,
+            "switched": 46
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "V01 -00 -00 -00",
+      "notes": [
+        19,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 13,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1509,
+          "schedule": 1509,
+          "sample": 31,
+          "switched": 32
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2197,
+          "schedule": 2197,
+          "sample": 46,
+          "switched": 46
+        }
+      ]
+    }
+  },
+  "bends": {
+    "cases": 2910,
+    "intervals": 8730,
+    "exact": 8730,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 8730,
+    "worst_samples": 1,
+    "mean_samples": 0.28511,
+    "worst": {
+      "mask": 15,
+      "commands": "P01 -00 -00 -00",
+      "notes": [
+        1,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1439,
+          "schedule": 1439,
+          "sample": 30,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2127,
+          "schedule": 2127,
+          "sample": 45,
+          "switched": 45
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "P01 -00 -00 -00",
+        "notes": [
+          1,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1439,
+            "schedule": 1439,
+            "sample": 30,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2127,
+            "schedule": 2127,
+            "sample": 45,
+            "switched": 45
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "P02 -00 -00 -00",
+        "notes": [
+          1,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1439,
+            "schedule": 1439,
+            "sample": 31,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2127,
+            "schedule": 2127,
+            "sample": 45,
+            "switched": 45
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "P02 -00 -00 -00",
+      "notes": [
+        1,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1439,
+          "schedule": 1439,
+          "sample": 31,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2127,
+          "schedule": 2127,
+          "sample": 45,
+          "switched": 45
+        }
+      ]
+    }
+  },
+  "rates": {
+    "cases": 1536,
+    "intervals": 4608,
+    "exact": 4608,
+    "worst_mcycles": 0,
+    "mean_mcycles": 0.0,
+    "within_one": 4608,
+    "worst_samples": 1,
+    "mean_samples": 0.28407,
+    "worst": {
+      "mask": 15,
+      "commands": "P00 -00 -00 -00",
+      "notes": [
+        8,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 14,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1439,
+          "schedule": 1439,
+          "sample": 30,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2127,
+          "schedule": 2127,
+          "sample": 45,
+          "switched": 45
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "P00 -00 -00 -00",
+        "notes": [
+          8,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 14,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1439,
+            "schedule": 1439,
+            "sample": 30,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2127,
+            "schedule": 2127,
+            "sample": 45,
+            "switched": 45
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "P00 -00 -00 -00",
+        "notes": [
+          37,
+          34,
+          34,
+          50
+        ],
+        "env": [
+          240,
+          240,
+          0,
+          240
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 651,
+            "schedule": 651,
+            "sample": 13,
+            "switched": 14
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1439,
+            "schedule": 1439,
+            "sample": 30,
+            "switched": 30
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2127,
+            "schedule": 2127,
+            "sample": 45,
+            "switched": 45
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "P00 -00 -00 -00",
+      "notes": [
+        37,
+        34,
+        34,
+        50
+      ],
+      "env": [
+        240,
+        240,
+        0,
+        240
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 651,
+          "schedule": 651,
+          "sample": 13,
+          "switched": 14
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1439,
+          "schedule": 1439,
+          "sample": 30,
+          "switched": 30
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2127,
+          "schedule": 2127,
+          "sample": 45,
+          "switched": 45
+        }
+      ]
+    }
+  },
+  "mixed": {
+    "cases": 320,
+    "intervals": 1029,
+    "exact": 948,
+    "worst_mcycles": 8,
+    "mean_mcycles": 0.62974,
+    "within_one": 1029,
+    "worst_samples": 1,
+    "mean_samples": 0.24198,
+    "worst": {
+      "mask": 15,
+      "commands": "-00 C47 M77 EC9",
+      "notes": [
+        30,
+        25,
+        30,
+        48
+      ],
+      "env": [
+        243,
+        147,
+        0,
+        243
+      ],
+      "length": [
+        17,
+        17,
+        0,
+        12
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 752,
+          "schedule": 752,
+          "sample": 16,
+          "switched": 16
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1398,
+          "schedule": 1398,
+          "sample": 29,
+          "switched": 29
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2275,
+          "schedule": 2283,
+          "sample": 48,
+          "switched": 48
+        },
+        {
+          "channel": "NOI",
+          "index": 1,
+          "tracker": 2665,
+          "schedule": 2673,
+          "sample": 56,
+          "switched": 56
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "-00 C47 M77 EC9",
+        "notes": [
+          30,
+          25,
+          30,
+          48
+        ],
+        "env": [
+          243,
+          147,
+          0,
+          243
+        ],
+        "length": [
+          17,
+          17,
+          0,
+          12
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 752,
+            "schedule": 752,
+            "sample": 16,
+            "switched": 16
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1398,
+            "schedule": 1398,
+            "sample": 29,
+            "switched": 29
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2275,
+            "schedule": 2283,
+            "sample": 48,
+            "switched": 48
+          },
+          {
+            "channel": "NOI",
+            "index": 1,
+            "tracker": 2665,
+            "schedule": 2673,
+            "sample": 56,
+            "switched": 56
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "W02 P03 P03 E4D",
+        "notes": [
+          47,
+          30,
+          31,
+          48
+        ],
+        "env": [
+          147,
+          224,
+          0,
+          224
+        ],
+        "length": [
+          12,
+          17,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 848,
+            "schedule": 848,
+            "sample": 18,
+            "switched": 18
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1575,
+            "schedule": 1575,
+            "sample": 33,
+            "switched": 33
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2530,
+            "schedule": 2530,
+            "sample": 53,
+            "switched": 53
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "C47 C47 C47 EBE",
+      "notes": [
+        47,
+        32,
+        23,
+        48
+      ],
+      "env": [
+        128,
+        128,
+        0,
+        243
+      ],
+      "length": [
+        0,
+        0,
+        0,
+        17
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 718,
+          "schedule": 718,
+          "sample": 16,
+          "switched": 15
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1381,
+          "schedule": 1381,
+          "sample": 29,
+          "switched": 29
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2213,
+          "schedule": 2213,
+          "sample": 47,
+          "switched": 47
+        },
+        {
+          "channel": "NOI",
+          "index": 1,
+          "tracker": 2603,
+          "schedule": 2603,
+          "sample": 55,
+          "switched": 55
+        }
+      ]
+    }
+  },
+  "development": {
+    "cases": 1024,
+    "intervals": 3406,
+    "exact": 3087,
+    "worst_mcycles": 8,
+    "mean_mcycles": 0.74927,
+    "within_one": 3406,
+    "worst_samples": 1,
+    "mean_samples": 0.24105,
+    "worst": {
+      "mask": 15,
+      "commands": "K04 F03 P01 EB1",
+      "notes": [
+        48,
+        8,
+        38,
+        34
+      ],
+      "env": [
+        120,
+        131,
+        0,
+        100
+      ],
+      "length": [
+        14,
+        0,
+        0,
+        6
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 848,
+          "schedule": 848,
+          "sample": 18,
+          "switched": 18
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1655,
+          "schedule": 1655,
+          "sample": 35,
+          "switched": 35
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2561,
+          "schedule": 2569,
+          "sample": 54,
+          "switched": 54
+        },
+        {
+          "channel": "NOI",
+          "index": 1,
+          "tracker": 2951,
+          "schedule": 2959,
+          "sample": 62,
+          "switched": 62
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "WDD C23 P0B E5F",
+        "notes": [
+          38,
+          57,
+          81,
+          68
+        ],
+        "env": [
+          247,
+          188,
+          0,
+          253
+        ],
+        "length": [
+          6,
+          0,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 848,
+            "schedule": 848,
+            "sample": 18,
+            "switched": 18
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1575,
+            "schedule": 1575,
+            "sample": 34,
+            "switched": 33
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2460,
+            "schedule": 2460,
+            "sample": 52,
+            "switched": 52
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "-00 K05 K05 EAC",
+        "notes": [
+          8,
+          56,
+          50,
+          56
+        ],
+        "env": [
+          124,
+          143,
+          0,
+          72
+        ],
+        "length": [
+          0,
+          14,
+          0,
+          20
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 809,
+            "schedule": 809,
+            "sample": 17,
+            "switched": 17
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1455,
+            "schedule": 1455,
+            "sample": 31,
+            "switched": 31
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2431,
+            "schedule": 2431,
+            "sample": 51,
+            "switched": 51
+          },
+          {
+            "channel": "NOI",
+            "index": 1,
+            "tracker": 2821,
+            "schedule": 2821,
+            "sample": 59,
+            "switched": 59
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "WDD C23 P0B E5F",
+      "notes": [
+        38,
+        57,
+        81,
+        68
+      ],
+      "env": [
+        247,
+        188,
+        0,
+        253
+      ],
+      "length": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 848,
+          "schedule": 848,
+          "sample": 18,
+          "switched": 18
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1575,
+          "schedule": 1575,
+          "sample": 34,
+          "switched": 33
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2460,
+          "schedule": 2460,
+          "sample": 52,
+          "switched": 52
+        }
+      ]
+    }
+  },
+  "regression": {
+    "cases": 1024,
+    "intervals": 3393,
+    "exact": 3068,
+    "worst_mcycles": 8,
+    "mean_mcycles": 0.76628,
+    "within_one": 3393,
+    "worst_samples": 1,
+    "mean_samples": 0.23666,
+    "worst": {
+      "mask": 15,
+      "commands": "C35 K05 W41 EF5",
+      "notes": [
+        50,
+        44,
+        93,
+        54
+      ],
+      "env": [
+        98,
+        109,
+        0,
+        98
+      ],
+      "length": [
+        0,
+        26,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 766,
+          "schedule": 766,
+          "sample": 16,
+          "switched": 16
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1479,
+          "schedule": 1479,
+          "sample": 31,
+          "switched": 31
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2447,
+          "schedule": 2455,
+          "sample": 51,
+          "switched": 52
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "M46 E4E M53 -00",
+        "notes": [
+          47,
+          47,
+          40,
+          63
+        ],
+        "env": [
+          163,
+          72,
+          0,
+          165
+        ],
+        "length": [
+          0,
+          0,
+          0,
+          26
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 752,
+            "schedule": 752,
+            "sample": 16,
+            "switched": 16
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1562,
+            "schedule": 1562,
+            "sample": 33,
+            "switched": 33
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2499,
+            "schedule": 2499,
+            "sample": 53,
+            "switched": 53
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "C35 K05 W41 EF5",
+        "notes": [
+          50,
+          44,
+          93,
+          54
+        ],
+        "env": [
+          98,
+          109,
+          0,
+          98
+        ],
+        "length": [
+          0,
+          26,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 766,
+            "schedule": 766,
+            "sample": 16,
+            "switched": 16
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1479,
+            "schedule": 1479,
+            "sample": 31,
+            "switched": 31
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2447,
+            "schedule": 2455,
+            "sample": 51,
+            "switched": 52
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "C35 K05 W41 EF5",
+      "notes": [
+        50,
+        44,
+        93,
+        54
+      ],
+      "env": [
+        98,
+        109,
+        0,
+        98
+      ],
+      "length": [
+        0,
+        26,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 766,
+          "schedule": 766,
+          "sample": 16,
+          "switched": 16
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1479,
+          "schedule": 1479,
+          "sample": 31,
+          "switched": 31
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2447,
+          "schedule": 2455,
+          "sample": 51,
+          "switched": 52
+        }
+      ]
+    }
+  },
+  "withheld": {
+    "cases": 1024,
+    "intervals": 3433,
+    "exact": 3143,
+    "worst_mcycles": 8,
+    "mean_mcycles": 0.67579,
+    "within_one": 3433,
+    "worst_samples": 1,
+    "mean_samples": 0.24381,
+    "worst": {
+      "mask": 15,
+      "commands": "P01 K04 K05 E38",
+      "notes": [
+        49,
+        32,
+        62,
+        64
+      ],
+      "env": [
+        218,
+        134,
+        0,
+        245
+      ],
+      "length": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 809,
+          "schedule": 809,
+          "sample": 17,
+          "switched": 17
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1647,
+          "schedule": 1647,
+          "sample": 35,
+          "switched": 35
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2615,
+          "schedule": 2623,
+          "sample": 55,
+          "switched": 55
+        }
+      ]
+    },
+    "examples": [
+      {
+        "mask": 15,
+        "commands": "-00 V33 C35 F03",
+        "notes": [
+          27,
+          55,
+          37,
+          50
+        ],
+        "env": [
+          143,
+          104,
+          0,
+          127
+        ],
+        "length": [
+          0,
+          14,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 718,
+            "schedule": 718,
+            "sample": 15,
+            "switched": 15
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1364,
+            "schedule": 1364,
+            "sample": 29,
+            "switched": 29
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2384,
+            "schedule": 2384,
+            "sample": 50,
+            "switched": 50
+          }
+        ]
+      },
+      {
+        "mask": 15,
+        "commands": "C35 G00 W3B K04",
+        "notes": [
+          62,
+          60,
+          24,
+          61
+        ],
+        "env": [
+          114,
+          82,
+          0,
+          91
+        ],
+        "length": [
+          20,
+          26,
+          0,
+          0
+        ],
+        "writes": [
+          {
+            "channel": "WAV",
+            "index": 0,
+            "tracker": 0,
+            "schedule": 0,
+            "sample": 0,
+            "switched": 0
+          },
+          {
+            "channel": "PU1",
+            "index": 0,
+            "tracker": 766,
+            "schedule": 766,
+            "sample": 17,
+            "switched": 16
+          },
+          {
+            "channel": "PU2",
+            "index": 0,
+            "tracker": 1479,
+            "schedule": 1479,
+            "sample": 32,
+            "switched": 31
+          },
+          {
+            "channel": "NOI",
+            "index": 0,
+            "tracker": 2286,
+            "schedule": 2286,
+            "sample": 49,
+            "switched": 48
+          }
+        ]
+      }
+    ],
+    "largest_sample_gap": {
+      "mask": 15,
+      "commands": "C35 G00 W3B K04",
+      "notes": [
+        62,
+        60,
+        24,
+        61
+      ],
+      "env": [
+        114,
+        82,
+        0,
+        91
+      ],
+      "length": [
+        20,
+        26,
+        0,
+        0
+      ],
+      "writes": [
+        {
+          "channel": "WAV",
+          "index": 0,
+          "tracker": 0,
+          "schedule": 0,
+          "sample": 0,
+          "switched": 0
+        },
+        {
+          "channel": "PU1",
+          "index": 0,
+          "tracker": 766,
+          "schedule": 766,
+          "sample": 17,
+          "switched": 16
+        },
+        {
+          "channel": "PU2",
+          "index": 0,
+          "tracker": 1479,
+          "schedule": 1479,
+          "sample": 32,
+          "switched": 31
+        },
+        {
+          "channel": "NOI",
+          "index": 0,
+          "tracker": 2286,
+          "schedule": 2286,
+          "sample": 49,
+          "switched": 48
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2437 @@
+{
+  "model": "cgb",
+  "rate_hz": 44100,
+  "tests": {
+    "start": {
+      "cases": 120,
+      "threshold": -1650,
+      "window_samples": 44100,
+      "crossings": 110,
+      "neither_crossed": 10,
+      "only_one_crossed": 0,
+      "min_samples": -1,
+      "median_samples": 0.0,
+      "max_samples": 1,
+      "traces": [
+        {
+          "code": 1,
+          "NR43": 215,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 2,
+          "NR43": 214,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 3,
+          "NR43": 213,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 4,
+          "NR43": 212,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 5,
+          "NR43": 199,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 6,
+          "NR43": 211,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 7,
+          "NR43": 197,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 8,
+          "NR43": 210,
+          "lsdj": 39998,
+          "nibble": 39997,
+          "difference": 1
+        },
+        {
+          "code": 9,
+          "NR43": 183,
+          "lsdj": 35002,
+          "nibble": 35002,
+          "difference": 0
+        },
+        {
+          "code": 10,
+          "NR43": 195,
+          "lsdj": 30006,
+          "nibble": 30006,
+          "difference": 0
+        },
+        {
+          "code": 11,
+          "NR43": 181,
+          "lsdj": 25011,
+          "nibble": 25010,
+          "difference": 1
+        },
+        {
+          "code": 12,
+          "NR43": 209,
+          "lsdj": 20015,
+          "nibble": 20015,
+          "difference": 0
+        },
+        {
+          "code": 13,
+          "NR43": 167,
+          "lsdj": 17517,
+          "nibble": 17517,
+          "difference": 0
+        },
+        {
+          "code": 14,
+          "NR43": 179,
+          "lsdj": 15019,
+          "nibble": 15019,
+          "difference": 0
+        },
+        {
+          "code": 15,
+          "NR43": 165,
+          "lsdj": 12521,
+          "nibble": 12521,
+          "difference": 0
+        },
+        {
+          "code": 16,
+          "NR43": 208,
+          "lsdj": 10024,
+          "nibble": 10023,
+          "difference": 1
+        },
+        {
+          "code": 17,
+          "NR43": 151,
+          "lsdj": 8775,
+          "nibble": 8774,
+          "difference": 1
+        },
+        {
+          "code": 18,
+          "NR43": 163,
+          "lsdj": 7526,
+          "nibble": 7525,
+          "difference": 1
+        },
+        {
+          "code": 19,
+          "NR43": 149,
+          "lsdj": 6277,
+          "nibble": 6276,
+          "difference": 1
+        },
+        {
+          "code": 20,
+          "NR43": 192,
+          "lsdj": 5028,
+          "nibble": 5027,
+          "difference": 1
+        },
+        {
+          "code": 21,
+          "NR43": 135,
+          "lsdj": 4403,
+          "nibble": 4403,
+          "difference": 0
+        },
+        {
+          "code": 22,
+          "NR43": 147,
+          "lsdj": 3779,
+          "nibble": 3778,
+          "difference": 1
+        },
+        {
+          "code": 23,
+          "NR43": 133,
+          "lsdj": 3154,
+          "nibble": 3154,
+          "difference": 0
+        },
+        {
+          "code": 24,
+          "NR43": 176,
+          "lsdj": 2530,
+          "nibble": 2530,
+          "difference": 0
+        },
+        {
+          "code": 25,
+          "NR43": 119,
+          "lsdj": 2218,
+          "nibble": 2217,
+          "difference": 1
+        },
+        {
+          "code": 26,
+          "NR43": 131,
+          "lsdj": 1906,
+          "nibble": 1905,
+          "difference": 1
+        },
+        {
+          "code": 27,
+          "NR43": 117,
+          "lsdj": 1593,
+          "nibble": 1593,
+          "difference": 0
+        },
+        {
+          "code": 28,
+          "NR43": 160,
+          "lsdj": 1281,
+          "nibble": 1281,
+          "difference": 0
+        },
+        {
+          "code": 29,
+          "NR43": 103,
+          "lsdj": 1125,
+          "nibble": 1125,
+          "difference": 0
+        },
+        {
+          "code": 30,
+          "NR43": 115,
+          "lsdj": 969,
+          "nibble": 968,
+          "difference": 1
+        },
+        {
+          "code": 31,
+          "NR43": 101,
+          "lsdj": 813,
+          "nibble": 812,
+          "difference": 1
+        },
+        {
+          "code": 32,
+          "NR43": 144,
+          "lsdj": 657,
+          "nibble": 656,
+          "difference": 1
+        },
+        {
+          "code": 33,
+          "NR43": 87,
+          "lsdj": 579,
+          "nibble": 578,
+          "difference": 1
+        },
+        {
+          "code": 34,
+          "NR43": 99,
+          "lsdj": 501,
+          "nibble": 500,
+          "difference": 1
+        },
+        {
+          "code": 35,
+          "NR43": 85,
+          "lsdj": 423,
+          "nibble": 422,
+          "difference": 1
+        },
+        {
+          "code": 36,
+          "NR43": 128,
+          "lsdj": 345,
+          "nibble": 344,
+          "difference": 1
+        },
+        {
+          "code": 37,
+          "NR43": 71,
+          "lsdj": 306,
+          "nibble": 305,
+          "difference": 1
+        },
+        {
+          "code": 38,
+          "NR43": 83,
+          "lsdj": 266,
+          "nibble": 266,
+          "difference": 0
+        },
+        {
+          "code": 39,
+          "NR43": 69,
+          "lsdj": 228,
+          "nibble": 227,
+          "difference": 1
+        },
+        {
+          "code": 40,
+          "NR43": 112,
+          "lsdj": 189,
+          "nibble": 188,
+          "difference": 1
+        },
+        {
+          "code": 41,
+          "NR43": 55,
+          "lsdj": 169,
+          "nibble": 169,
+          "difference": 0
+        },
+        {
+          "code": 42,
+          "NR43": 67,
+          "lsdj": 150,
+          "nibble": 149,
+          "difference": 1
+        },
+        {
+          "code": 43,
+          "NR43": 53,
+          "lsdj": 130,
+          "nibble": 130,
+          "difference": 0
+        },
+        {
+          "code": 44,
+          "NR43": 96,
+          "lsdj": 111,
+          "nibble": 110,
+          "difference": 1
+        },
+        {
+          "code": 45,
+          "NR43": 39,
+          "lsdj": 101,
+          "nibble": 100,
+          "difference": 1
+        },
+        {
+          "code": 46,
+          "NR43": 51,
+          "lsdj": 91,
+          "nibble": 91,
+          "difference": 0
+        },
+        {
+          "code": 47,
+          "NR43": 37,
+          "lsdj": 81,
+          "nibble": 81,
+          "difference": 0
+        },
+        {
+          "code": 48,
+          "NR43": 80,
+          "lsdj": 72,
+          "nibble": 71,
+          "difference": 1
+        },
+        {
+          "code": 49,
+          "NR43": 23,
+          "lsdj": 67,
+          "nibble": 66,
+          "difference": 1
+        },
+        {
+          "code": 50,
+          "NR43": 35,
+          "lsdj": 62,
+          "nibble": 61,
+          "difference": 1
+        },
+        {
+          "code": 51,
+          "NR43": 21,
+          "lsdj": 57,
+          "nibble": 57,
+          "difference": 0
+        },
+        {
+          "code": 52,
+          "NR43": 64,
+          "lsdj": 52,
+          "nibble": 52,
+          "difference": 0
+        },
+        {
+          "code": 53,
+          "NR43": 7,
+          "lsdj": 50,
+          "nibble": 49,
+          "difference": 1
+        },
+        {
+          "code": 54,
+          "NR43": 19,
+          "lsdj": 47,
+          "nibble": 47,
+          "difference": 0
+        },
+        {
+          "code": 55,
+          "NR43": 5,
+          "lsdj": 45,
+          "nibble": 44,
+          "difference": 1
+        },
+        {
+          "code": 56,
+          "NR43": 48,
+          "lsdj": 42,
+          "nibble": 42,
+          "difference": 0
+        },
+        {
+          "code": 57,
+          "NR43": 3,
+          "lsdj": 40,
+          "nibble": 40,
+          "difference": 0
+        },
+        {
+          "code": 58,
+          "NR43": 32,
+          "lsdj": 38,
+          "nibble": 37,
+          "difference": 1
+        },
+        {
+          "code": 59,
+          "NR43": 16,
+          "lsdj": 35,
+          "nibble": 35,
+          "difference": 0
+        },
+        {
+          "code": 60,
+          "NR43": 0,
+          "lsdj": 34,
+          "nibble": 33,
+          "difference": 1
+        },
+        {
+          "code": 61,
+          "NR43": 223,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 62,
+          "NR43": 222,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 63,
+          "NR43": 221,
+          "lsdj": null,
+          "nibble": null,
+          "difference": null
+        },
+        {
+          "code": 64,
+          "NR43": 220,
+          "lsdj": 35863,
+          "nibble": 35863,
+          "difference": 0
+        },
+        {
+          "code": 65,
+          "NR43": 207,
+          "lsdj": 31385,
+          "nibble": 31384,
+          "difference": 1
+        },
+        {
+          "code": 66,
+          "NR43": 219,
+          "lsdj": 26906,
+          "nibble": 26905,
+          "difference": 1
+        },
+        {
+          "code": 67,
+          "NR43": 205,
+          "lsdj": 22427,
+          "nibble": 22426,
+          "difference": 1
+        },
+        {
+          "code": 68,
+          "NR43": 218,
+          "lsdj": 17948,
+          "nibble": 17947,
+          "difference": 1
+        },
+        {
+          "code": 69,
+          "NR43": 191,
+          "lsdj": 15708,
+          "nibble": 15708,
+          "difference": 0
+        },
+        {
+          "code": 70,
+          "NR43": 203,
+          "lsdj": 13469,
+          "nibble": 13468,
+          "difference": 1
+        },
+        {
+          "code": 71,
+          "NR43": 189,
+          "lsdj": 11228,
+          "nibble": 11229,
+          "difference": -1
+        },
+        {
+          "code": 72,
+          "NR43": 217,
+          "lsdj": 8990,
+          "nibble": 8990,
+          "difference": 0
+        },
+        {
+          "code": 73,
+          "NR43": 175,
+          "lsdj": 7869,
+          "nibble": 7870,
+          "difference": -1
+        },
+        {
+          "code": 74,
+          "NR43": 187,
+          "lsdj": 6750,
+          "nibble": 6750,
+          "difference": 0
+        },
+        {
+          "code": 75,
+          "NR43": 173,
+          "lsdj": 5630,
+          "nibble": 5630,
+          "difference": 0
+        },
+        {
+          "code": 76,
+          "NR43": 216,
+          "lsdj": 4511,
+          "nibble": 4511,
+          "difference": 0
+        },
+        {
+          "code": 77,
+          "NR43": 159,
+          "lsdj": 3950,
+          "nibble": 3951,
+          "difference": -1
+        },
+        {
+          "code": 78,
+          "NR43": 171,
+          "lsdj": 3391,
+          "nibble": 3391,
+          "difference": 0
+        },
+        {
+          "code": 79,
+          "NR43": 157,
+          "lsdj": 2831,
+          "nibble": 2831,
+          "difference": 0
+        },
+        {
+          "code": 80,
+          "NR43": 200,
+          "lsdj": 2272,
+          "nibble": 2271,
+          "difference": 1
+        },
+        {
+          "code": 81,
+          "NR43": 143,
+          "lsdj": 1991,
+          "nibble": 1991,
+          "difference": 0
+        },
+        {
+          "code": 82,
+          "NR43": 155,
+          "lsdj": 1712,
+          "nibble": 1711,
+          "difference": 1
+        },
+        {
+          "code": 83,
+          "NR43": 141,
+          "lsdj": 1431,
+          "nibble": 1431,
+          "difference": 0
+        },
+        {
+          "code": 84,
+          "NR43": 184,
+          "lsdj": 1152,
+          "nibble": 1151,
+          "difference": 1
+        },
+        {
+          "code": 85,
+          "NR43": 127,
+          "lsdj": 1011,
+          "nibble": 1011,
+          "difference": 0
+        },
+        {
+          "code": 86,
+          "NR43": 139,
+          "lsdj": 872,
+          "nibble": 872,
+          "difference": 0
+        },
+        {
+          "code": 87,
+          "NR43": 125,
+          "lsdj": 731,
+          "nibble": 732,
+          "difference": -1
+        },
+        {
+          "code": 88,
+          "NR43": 168,
+          "lsdj": 592,
+          "nibble": 592,
+          "difference": 0
+        },
+        {
+          "code": 89,
+          "NR43": 111,
+          "lsdj": 521,
+          "nibble": 522,
+          "difference": -1
+        },
+        {
+          "code": 90,
+          "NR43": 123,
+          "lsdj": 452,
+          "nibble": 452,
+          "difference": 0
+        },
+        {
+          "code": 91,
+          "NR43": 109,
+          "lsdj": 381,
+          "nibble": 382,
+          "difference": -1
+        },
+        {
+          "code": 92,
+          "NR43": 152,
+          "lsdj": 312,
+          "nibble": 312,
+          "difference": 0
+        },
+        {
+          "code": 93,
+          "NR43": 95,
+          "lsdj": 276,
+          "nibble": 277,
+          "difference": -1
+        },
+        {
+          "code": 94,
+          "NR43": 107,
+          "lsdj": 242,
+          "nibble": 242,
+          "difference": 0
+        },
+        {
+          "code": 95,
+          "NR43": 93,
+          "lsdj": 206,
+          "nibble": 207,
+          "difference": -1
+        },
+        {
+          "code": 96,
+          "NR43": 136,
+          "lsdj": 172,
+          "nibble": 172,
+          "difference": 0
+        },
+        {
+          "code": 97,
+          "NR43": 79,
+          "lsdj": 154,
+          "nibble": 154,
+          "difference": 0
+        },
+        {
+          "code": 98,
+          "NR43": 91,
+          "lsdj": 137,
+          "nibble": 137,
+          "difference": 0
+        },
+        {
+          "code": 99,
+          "NR43": 77,
+          "lsdj": 119,
+          "nibble": 120,
+          "difference": -1
+        },
+        {
+          "code": 100,
+          "NR43": 120,
+          "lsdj": 103,
+          "nibble": 102,
+          "difference": 1
+        },
+        {
+          "code": 101,
+          "NR43": 63,
+          "lsdj": 93,
+          "nibble": 93,
+          "difference": 0
+        },
+        {
+          "code": 102,
+          "NR43": 75,
+          "lsdj": 85,
+          "nibble": 85,
+          "difference": 0
+        },
+        {
+          "code": 103,
+          "NR43": 61,
+          "lsdj": 75,
+          "nibble": 76,
+          "difference": -1
+        },
+        {
+          "code": 104,
+          "NR43": 104,
+          "lsdj": 68,
+          "nibble": 67,
+          "difference": 1
+        },
+        {
+          "code": 105,
+          "NR43": 47,
+          "lsdj": 62,
+          "nibble": 63,
+          "difference": -1
+        },
+        {
+          "code": 106,
+          "NR43": 59,
+          "lsdj": 59,
+          "nibble": 58,
+          "difference": 1
+        },
+        {
+          "code": 107,
+          "NR43": 45,
+          "lsdj": 54,
+          "nibble": 54,
+          "difference": 0
+        },
+        {
+          "code": 108,
+          "NR43": 88,
+          "lsdj": 50,
+          "nibble": 50,
+          "difference": 0
+        },
+        {
+          "code": 109,
+          "NR43": 31,
+          "lsdj": 47,
+          "nibble": 47,
+          "difference": 0
+        },
+        {
+          "code": 110,
+          "NR43": 43,
+          "lsdj": 46,
+          "nibble": 45,
+          "difference": 1
+        },
+        {
+          "code": 111,
+          "NR43": 29,
+          "lsdj": 43,
+          "nibble": 43,
+          "difference": 0
+        },
+        {
+          "code": 112,
+          "NR43": 72,
+          "lsdj": 41,
+          "nibble": 41,
+          "difference": 0
+        },
+        {
+          "code": 113,
+          "NR43": 15,
+          "lsdj": 39,
+          "nibble": 40,
+          "difference": -1
+        },
+        {
+          "code": 114,
+          "NR43": 27,
+          "lsdj": 39,
+          "nibble": 39,
+          "difference": 0
+        },
+        {
+          "code": 115,
+          "NR43": 13,
+          "lsdj": 37,
+          "nibble": 38,
+          "difference": -1
+        },
+        {
+          "code": 116,
+          "NR43": 56,
+          "lsdj": 37,
+          "nibble": 37,
+          "difference": 0
+        },
+        {
+          "code": 117,
+          "NR43": 11,
+          "lsdj": 35,
+          "nibble": 35,
+          "difference": 0
+        },
+        {
+          "code": 118,
+          "NR43": 40,
+          "lsdj": 35,
+          "nibble": 34,
+          "difference": 1
+        },
+        {
+          "code": 119,
+          "NR43": 24,
+          "lsdj": 33,
+          "nibble": 33,
+          "difference": 0
+        },
+        {
+          "code": 120,
+          "NR43": 8,
+          "lsdj": 33,
+          "nibble": 33,
+          "difference": 0
+        }
+      ]
+    },
+    "changes": {
+      "cases": 60,
+      "mean_spectral_cosine": 0.977674,
+      "min_spectral_cosine": 0.762715,
+      "mean_abs_level_db": 0.0502,
+      "worst_abs_level_db": 0.7394,
+      "trials": [
+        {
+          "code": 13,
+          "command": "P04",
+          "spectral_cosine": 0.99951,
+          "last_quarter_std": [
+            2628.3,
+            2609.14
+          ],
+          "level_difference_db": -0.0319
+        },
+        {
+          "code": 13,
+          "command": "PFC",
+          "spectral_cosine": 0.977095,
+          "last_quarter_std": [
+            3749.72,
+            3776.02
+          ],
+          "level_difference_db": -0.0058
+        },
+        {
+          "code": 13,
+          "command": "P02",
+          "spectral_cosine": 0.999979,
+          "last_quarter_std": [
+            3777.55,
+            3767.19
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 13,
+          "command": "PFE",
+          "spectral_cosine": 0.994168,
+          "last_quarter_std": [
+            3782.04,
+            3764.5
+          ],
+          "level_difference_db": -0.0498
+        },
+        {
+          "code": 13,
+          "command": "V35",
+          "spectral_cosine": 0.999973,
+          "last_quarter_std": [
+            7.66,
+            7.59
+          ],
+          "level_difference_db": -0.0247
+        },
+        {
+          "code": 13,
+          "command": "C37",
+          "spectral_cosine": 0.999994,
+          "last_quarter_std": [
+            1908.69,
+            1903.3
+          ],
+          "level_difference_db": -0.0237
+        },
+        {
+          "code": 25,
+          "command": "P04",
+          "spectral_cosine": 0.999456,
+          "last_quarter_std": [
+            850.54,
+            848.5
+          ],
+          "level_difference_db": -0.0332
+        },
+        {
+          "code": 25,
+          "command": "PFC",
+          "spectral_cosine": 0.945788,
+          "last_quarter_std": [
+            3997.64,
+            3985.45
+          ],
+          "level_difference_db": -0.0343
+        },
+        {
+          "code": 25,
+          "command": "P02",
+          "spectral_cosine": 0.999899,
+          "last_quarter_std": [
+            3929.47,
+            3918.19
+          ],
+          "level_difference_db": -0.0241
+        },
+        {
+          "code": 25,
+          "command": "PFE",
+          "spectral_cosine": 0.999846,
+          "last_quarter_std": [
+            1022.42,
+            1020.84
+          ],
+          "level_difference_db": -0.022
+        },
+        {
+          "code": 25,
+          "command": "V35",
+          "spectral_cosine": 0.824379,
+          "last_quarter_std": [
+            3155.42,
+            3178.06
+          ],
+          "level_difference_db": 0.7394
+        },
+        {
+          "code": 25,
+          "command": "C37",
+          "spectral_cosine": 0.999987,
+          "last_quarter_std": [
+            3409.14,
+            3399.86
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 34,
+          "command": "P04",
+          "spectral_cosine": 0.999398,
+          "last_quarter_std": [
+            2498.24,
+            2491.59
+          ],
+          "level_difference_db": -0.0337
+        },
+        {
+          "code": 34,
+          "command": "PFC",
+          "spectral_cosine": 0.990188,
+          "last_quarter_std": [
+            3779.12,
+            3762.38
+          ],
+          "level_difference_db": -0.0321
+        },
+        {
+          "code": 34,
+          "command": "P02",
+          "spectral_cosine": 0.999426,
+          "last_quarter_std": [
+            2991.38,
+            2966.08
+          ],
+          "level_difference_db": -0.0345
+        },
+        {
+          "code": 34,
+          "command": "PFE",
+          "spectral_cosine": 0.999989,
+          "last_quarter_std": [
+            1883.93,
+            1878.65
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 34,
+          "command": "V35",
+          "spectral_cosine": 0.97494,
+          "last_quarter_std": [
+            3899.2,
+            3884.61
+          ],
+          "level_difference_db": -0.0095
+        },
+        {
+          "code": 34,
+          "command": "C37",
+          "spectral_cosine": 0.999944,
+          "last_quarter_std": [
+            3991.46,
+            3980.81
+          ],
+          "level_difference_db": -0.0233
+        },
+        {
+          "code": 46,
+          "command": "P04",
+          "spectral_cosine": 0.997018,
+          "last_quarter_std": [
+            3899.08,
+            3893.38
+          ],
+          "level_difference_db": -0.0273
+        },
+        {
+          "code": 46,
+          "command": "PFC",
+          "spectral_cosine": 0.99954,
+          "last_quarter_std": [
+            1740.87,
+            1729.12
+          ],
+          "level_difference_db": -0.0266
+        },
+        {
+          "code": 46,
+          "command": "P02",
+          "spectral_cosine": 0.998811,
+          "last_quarter_std": [
+            850.84,
+            848.81
+          ],
+          "level_difference_db": -0.0465
+        },
+        {
+          "code": 46,
+          "command": "PFE",
+          "spectral_cosine": 0.999949,
+          "last_quarter_std": [
+            3473.94,
+            3464.63
+          ],
+          "level_difference_db": -0.0238
+        },
+        {
+          "code": 46,
+          "command": "V35",
+          "spectral_cosine": 0.983524,
+          "last_quarter_std": [
+            3998.5,
+            3991.57
+          ],
+          "level_difference_db": -0.0287
+        },
+        {
+          "code": 46,
+          "command": "C37",
+          "spectral_cosine": 0.999474,
+          "last_quarter_std": [
+            3831.75,
+            3816.24
+          ],
+          "level_difference_db": -0.036
+        },
+        {
+          "code": 55,
+          "command": "P04",
+          "spectral_cosine": 0.981558,
+          "last_quarter_std": [
+            3989.87,
+            3980.04
+          ],
+          "level_difference_db": -0.0299
+        },
+        {
+          "code": 55,
+          "command": "PFC",
+          "spectral_cosine": 0.999795,
+          "last_quarter_std": [
+            1948.67,
+            1943.54
+          ],
+          "level_difference_db": -0.0279
+        },
+        {
+          "code": 55,
+          "command": "P02",
+          "spectral_cosine": 0.998163,
+          "last_quarter_std": [
+            2452.65,
+            2445.93
+          ],
+          "level_difference_db": -0.0485
+        },
+        {
+          "code": 55,
+          "command": "PFE",
+          "spectral_cosine": 0.999698,
+          "last_quarter_std": [
+            3960.89,
+            3950.17
+          ],
+          "level_difference_db": -0.0305
+        },
+        {
+          "code": 55,
+          "command": "V35",
+          "spectral_cosine": 0.989247,
+          "last_quarter_std": [
+            3675.47,
+            3655.15
+          ],
+          "level_difference_db": -0.0521
+        },
+        {
+          "code": 55,
+          "command": "C37",
+          "spectral_cosine": 0.99814,
+          "last_quarter_std": [
+            2741.4,
+            2720.49
+          ],
+          "level_difference_db": -0.0693
+        },
+        {
+          "code": 73,
+          "command": "P04",
+          "spectral_cosine": 0.993986,
+          "last_quarter_std": [
+            2621.89,
+            2600.98
+          ],
+          "level_difference_db": -0.0314
+        },
+        {
+          "code": 73,
+          "command": "PFC",
+          "spectral_cosine": 0.969455,
+          "last_quarter_std": [
+            3677.73,
+            3737.18
+          ],
+          "level_difference_db": 0.0195
+        },
+        {
+          "code": 73,
+          "command": "P02",
+          "spectral_cosine": 0.998542,
+          "last_quarter_std": [
+            3988.05,
+            3978.49
+          ],
+          "level_difference_db": -0.0224
+        },
+        {
+          "code": 73,
+          "command": "PFE",
+          "spectral_cosine": 0.99035,
+          "last_quarter_std": [
+            3775.91,
+            3757.69
+          ],
+          "level_difference_db": -0.05
+        },
+        {
+          "code": 73,
+          "command": "V35",
+          "spectral_cosine": 0.999915,
+          "last_quarter_std": [
+            1715.67,
+            1710.95
+          ],
+          "level_difference_db": -0.023
+        },
+        {
+          "code": 73,
+          "command": "C37",
+          "spectral_cosine": 0.999994,
+          "last_quarter_std": [
+            2910.1,
+            2902.16
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 85,
+          "command": "P04",
+          "spectral_cosine": 0.993894,
+          "last_quarter_std": [
+            0.54,
+            0.13
+          ],
+          "level_difference_db": -0.0313
+        },
+        {
+          "code": 85,
+          "command": "PFC",
+          "spectral_cosine": 0.984371,
+          "last_quarter_std": [
+            3977.15,
+            3972.35
+          ],
+          "level_difference_db": -0.0268
+        },
+        {
+          "code": 85,
+          "command": "P02",
+          "spectral_cosine": 0.994335,
+          "last_quarter_std": [
+            3938.21,
+            3926.9
+          ],
+          "level_difference_db": -0.0243
+        },
+        {
+          "code": 85,
+          "command": "PFE",
+          "spectral_cosine": 0.999943,
+          "last_quarter_std": [
+            1348.28,
+            1345.97
+          ],
+          "level_difference_db": -0.0227
+        },
+        {
+          "code": 85,
+          "command": "V35",
+          "spectral_cosine": 0.926863,
+          "last_quarter_std": [
+            3446.53,
+            3433.66
+          ],
+          "level_difference_db": 0.0241
+        },
+        {
+          "code": 85,
+          "command": "C37",
+          "spectral_cosine": 0.999986,
+          "last_quarter_std": [
+            3742.67,
+            3732.59
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 94,
+          "command": "P04",
+          "spectral_cosine": 0.943735,
+          "last_quarter_std": [
+            2807.3,
+            2926.16
+          ],
+          "level_difference_db": -0.0345
+        },
+        {
+          "code": 94,
+          "command": "PFC",
+          "spectral_cosine": 0.99949,
+          "last_quarter_std": [
+            3776.67,
+            3759.72
+          ],
+          "level_difference_db": -0.0321
+        },
+        {
+          "code": 94,
+          "command": "P02",
+          "spectral_cosine": 0.992904,
+          "last_quarter_std": [
+            2993.7,
+            2967.23
+          ],
+          "level_difference_db": -0.0346
+        },
+        {
+          "code": 94,
+          "command": "PFE",
+          "spectral_cosine": 0.999988,
+          "last_quarter_std": [
+            2379.71,
+            2373.24
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 94,
+          "command": "V35",
+          "spectral_cosine": 0.969172,
+          "last_quarter_std": [
+            3900.01,
+            3915.71
+          ],
+          "level_difference_db": -0.0238
+        },
+        {
+          "code": 94,
+          "command": "C37",
+          "spectral_cosine": 0.999941,
+          "last_quarter_std": [
+            4001.31,
+            3990.51
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 106,
+          "command": "P04",
+          "spectral_cosine": 0.860331,
+          "last_quarter_std": [
+            3418.1,
+            3809.83
+          ],
+          "level_difference_db": 0.2561
+        },
+        {
+          "code": 106,
+          "command": "PFC",
+          "spectral_cosine": 0.947029,
+          "last_quarter_std": [
+            1519.1,
+            1733.11
+          ],
+          "level_difference_db": 0.0595
+        },
+        {
+          "code": 106,
+          "command": "P02",
+          "spectral_cosine": 0.974629,
+          "last_quarter_std": [
+            1220.45,
+            1083.21
+          ],
+          "level_difference_db": -0.0409
+        },
+        {
+          "code": 106,
+          "command": "PFE",
+          "spectral_cosine": 0.985583,
+          "last_quarter_std": [
+            3358.64,
+            3341.21
+          ],
+          "level_difference_db": -0.0247
+        },
+        {
+          "code": 106,
+          "command": "V35",
+          "spectral_cosine": 0.975985,
+          "last_quarter_std": [
+            3997.75,
+            3985.41
+          ],
+          "level_difference_db": -0.0297
+        },
+        {
+          "code": 106,
+          "command": "C37",
+          "spectral_cosine": 0.999472,
+          "last_quarter_std": [
+            3835.4,
+            3819.05
+          ],
+          "level_difference_db": -0.0356
+        },
+        {
+          "code": 115,
+          "command": "P04",
+          "spectral_cosine": 0.762715,
+          "last_quarter_std": [
+            3984.92,
+            3975.16
+          ],
+          "level_difference_db": -0.0941
+        },
+        {
+          "code": 115,
+          "command": "PFC",
+          "spectral_cosine": 0.955058,
+          "last_quarter_std": [
+            1932.17,
+            1730.9
+          ],
+          "level_difference_db": -0.0188
+        },
+        {
+          "code": 115,
+          "command": "P02",
+          "spectral_cosine": 0.820969,
+          "last_quarter_std": [
+            2160.56,
+            2183.47
+          ],
+          "level_difference_db": -0.1833
+        },
+        {
+          "code": 115,
+          "command": "PFE",
+          "spectral_cosine": 0.997192,
+          "last_quarter_std": [
+            3912.75,
+            3903.47
+          ],
+          "level_difference_db": -0.0295
+        },
+        {
+          "code": 115,
+          "command": "V35",
+          "spectral_cosine": 0.978181,
+          "last_quarter_std": [
+            3678.24,
+            3659.18
+          ],
+          "level_difference_db": 0.0371
+        },
+        {
+          "code": 115,
+          "command": "C37",
+          "spectral_cosine": 0.997548,
+          "last_quarter_std": [
+            2593.22,
+            2572.1
+          ],
+          "level_difference_db": -0.0712
+        }
+      ]
+    },
+    "other": {
+      "cases": 96,
+      "mean_spectral_cosine": 0.970181,
+      "min_spectral_cosine": 0.776771,
+      "mean_abs_level_db": 0.0685,
+      "worst_abs_level_db": 1.2513,
+      "trials": [
+        {
+          "code": 43,
+          "command": "P02",
+          "spectral_cosine": 0.999027,
+          "last_quarter_std": [
+            0.43,
+            0.13
+          ],
+          "level_difference_db": -0.0408
+        },
+        {
+          "code": 43,
+          "command": "V78",
+          "spectral_cosine": 0.981618,
+          "last_quarter_std": [
+            3431.61,
+            3414.13
+          ],
+          "level_difference_db": -0.0387
+        },
+        {
+          "code": 15,
+          "command": "PF0",
+          "spectral_cosine": 0.877294,
+          "last_quarter_std": [
+            3210.79,
+            3176.04
+          ],
+          "level_difference_db": 0.1122
+        },
+        {
+          "code": 15,
+          "command": "V0F",
+          "spectral_cosine": 0.951502,
+          "last_quarter_std": [
+            3333.15,
+            3305.51
+          ],
+          "level_difference_db": -0.0521
+        },
+        {
+          "code": 72,
+          "command": "P08",
+          "spectral_cosine": 0.978257,
+          "last_quarter_std": [
+            3885.59,
+            3854.3
+          ],
+          "level_difference_db": -0.0922
+        },
+        {
+          "code": 72,
+          "command": "V5F",
+          "spectral_cosine": 0.963835,
+          "last_quarter_std": [
+            2761.41,
+            2929.4
+          ],
+          "level_difference_db": 0.0676
+        },
+        {
+          "code": 14,
+          "command": "PF8",
+          "spectral_cosine": 0.979608,
+          "last_quarter_std": [
+            3763.98,
+            3756.01
+          ],
+          "level_difference_db": -0.0263
+        },
+        {
+          "code": 14,
+          "command": "C7B",
+          "spectral_cosine": 0.999993,
+          "last_quarter_std": [
+            2393.06,
+            2386.59
+          ],
+          "level_difference_db": -0.0234
+        },
+        {
+          "code": 36,
+          "command": "P01",
+          "spectral_cosine": 0.999866,
+          "last_quarter_std": [
+            3940.45,
+            3927.63
+          ],
+          "level_difference_db": -0.0251
+        },
+        {
+          "code": 36,
+          "command": "C63",
+          "spectral_cosine": 0.999938,
+          "last_quarter_std": [
+            4014.38,
+            4002.81
+          ],
+          "level_difference_db": -0.0249
+        },
+        {
+          "code": 54,
+          "command": "PF8",
+          "spectral_cosine": 0.936682,
+          "last_quarter_std": [
+            3331.42,
+            3388.89
+          ],
+          "level_difference_db": 0.0142
+        },
+        {
+          "code": 54,
+          "command": "V84",
+          "spectral_cosine": 0.978474,
+          "last_quarter_std": [
+            3565.16,
+            3543.33
+          ],
+          "level_difference_db": -0.0549
+        },
+        {
+          "code": 48,
+          "command": "P10",
+          "spectral_cosine": 0.934567,
+          "last_quarter_std": [
+            3281.26,
+            3155.53
+          ],
+          "level_difference_db": -0.2277
+        },
+        {
+          "code": 48,
+          "command": "VE8",
+          "spectral_cosine": 0.996139,
+          "last_quarter_std": [
+            3508.21,
+            3491.39
+          ],
+          "level_difference_db": -0.0239
+        },
+        {
+          "code": 97,
+          "command": "PF8",
+          "spectral_cosine": 0.930871,
+          "last_quarter_std": [
+            1870.69,
+            1595.89
+          ],
+          "level_difference_db": -0.1598
+        },
+        {
+          "code": 97,
+          "command": "C0C",
+          "spectral_cosine": 0.999927,
+          "last_quarter_std": [
+            3954.31,
+            3944.28
+          ],
+          "level_difference_db": -0.0223
+        },
+        {
+          "code": 107,
+          "command": "P10",
+          "spectral_cosine": 0.868801,
+          "last_quarter_std": [
+            3336.79,
+            3274.98
+          ],
+          "level_difference_db": -0.049
+        },
+        {
+          "code": 107,
+          "command": "VDC",
+          "spectral_cosine": 0.957027,
+          "last_quarter_std": [
+            2932.06,
+            3070.27
+          ],
+          "level_difference_db": 0.0874
+        },
+        {
+          "code": 100,
+          "command": "P01",
+          "spectral_cosine": 0.999778,
+          "last_quarter_std": [
+            3845.19,
+            3830.34
+          ],
+          "level_difference_db": -0.0273
+        },
+        {
+          "code": 100,
+          "command": "V09",
+          "spectral_cosine": 0.973729,
+          "last_quarter_std": [
+            3973.88,
+            3963.91
+          ],
+          "level_difference_db": 0.036
+        },
+        {
+          "code": 109,
+          "command": "PF0",
+          "spectral_cosine": 0.977938,
+          "last_quarter_std": [
+            3169.51,
+            3155.03
+          ],
+          "level_difference_db": 0.0053
+        },
+        {
+          "code": 109,
+          "command": "VDC",
+          "spectral_cosine": 0.914428,
+          "last_quarter_std": [
+            3161.28,
+            3152.97
+          ],
+          "level_difference_db": -0.1113
+        },
+        {
+          "code": 88,
+          "command": "PF8",
+          "spectral_cosine": 0.924804,
+          "last_quarter_std": [
+            2857.28,
+            2437.01
+          ],
+          "level_difference_db": -0.1884
+        },
+        {
+          "code": 88,
+          "command": "V26",
+          "spectral_cosine": 0.965913,
+          "last_quarter_std": [
+            2942.76,
+            2943.21
+          ],
+          "level_difference_db": -0.0378
+        },
+        {
+          "code": 102,
+          "command": "PFF",
+          "spectral_cosine": 0.99995,
+          "last_quarter_std": [
+            3876.67,
+            3866.16
+          ],
+          "level_difference_db": -0.024
+        },
+        {
+          "code": 102,
+          "command": "C33",
+          "spectral_cosine": 0.999862,
+          "last_quarter_std": [
+            3990.06,
+            3979.67
+          ],
+          "level_difference_db": -0.0228
+        },
+        {
+          "code": 76,
+          "command": "PFC",
+          "spectral_cosine": 0.967539,
+          "last_quarter_std": [
+            3875.87,
+            3848.07
+          ],
+          "level_difference_db": -0.0452
+        },
+        {
+          "code": 76,
+          "command": "V38",
+          "spectral_cosine": 0.930489,
+          "last_quarter_std": [
+            1164.92,
+            1159.76
+          ],
+          "level_difference_db": 0.0948
+        },
+        {
+          "code": 116,
+          "command": "PFC",
+          "spectral_cosine": 0.987645,
+          "last_quarter_std": [
+            2094.48,
+            2087.82
+          ],
+          "level_difference_db": -0.0258
+        },
+        {
+          "code": 116,
+          "command": "V5F",
+          "spectral_cosine": 0.95172,
+          "last_quarter_std": [
+            3309.75,
+            3373.45
+          ],
+          "level_difference_db": 0.151
+        },
+        {
+          "code": 20,
+          "command": "P01",
+          "spectral_cosine": 0.999988,
+          "last_quarter_std": [
+            3572.32,
+            3562.61
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 20,
+          "command": "CC4",
+          "spectral_cosine": 0.999988,
+          "last_quarter_std": [
+            3637.91,
+            3628.04
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 60,
+          "command": "PF8",
+          "spectral_cosine": 0.968444,
+          "last_quarter_std": [
+            3667.02,
+            3555.7
+          ],
+          "level_difference_db": -0.1027
+        },
+        {
+          "code": 60,
+          "command": "C25",
+          "spectral_cosine": 0.996353,
+          "last_quarter_std": [
+            1449.95,
+            1449.04
+          ],
+          "level_difference_db": -0.0142
+        },
+        {
+          "code": 75,
+          "command": "PF8",
+          "spectral_cosine": 0.984884,
+          "last_quarter_std": [
+            3725.93,
+            3703.25
+          ],
+          "level_difference_db": -0.0381
+        },
+        {
+          "code": 75,
+          "command": "V94",
+          "spectral_cosine": 0.999937,
+          "last_quarter_std": [
+            2261.78,
+            2255.48
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 113,
+          "command": "PFE",
+          "spectral_cosine": 0.99982,
+          "last_quarter_std": [
+            3917.06,
+            3906.37
+          ],
+          "level_difference_db": -0.0271
+        },
+        {
+          "code": 113,
+          "command": "V83",
+          "spectral_cosine": 0.98178,
+          "last_quarter_std": [
+            3692.32,
+            3671.21
+          ],
+          "level_difference_db": -0.0555
+        },
+        {
+          "code": 62,
+          "command": "PFC",
+          "spectral_cosine": 0.991148,
+          "last_quarter_std": [
+            2525.47,
+            2518.39
+          ],
+          "level_difference_db": -0.0449
+        },
+        {
+          "code": 62,
+          "command": "CAC",
+          "spectral_cosine": 0.999994,
+          "last_quarter_std": [
+            1490.62,
+            1486.66
+          ],
+          "level_difference_db": -0.0239
+        },
+        {
+          "code": 93,
+          "command": "PFF",
+          "spectral_cosine": 0.999988,
+          "last_quarter_std": [
+            3229.1,
+            3220.23
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 93,
+          "command": "C97",
+          "spectral_cosine": 0.999936,
+          "last_quarter_std": [
+            4008.51,
+            3996.79
+          ],
+          "level_difference_db": -0.0255
+        },
+        {
+          "code": 45,
+          "command": "PF0",
+          "spectral_cosine": 0.995027,
+          "last_quarter_std": [
+            3408.04,
+            3396.77
+          ],
+          "level_difference_db": -0.0281
+        },
+        {
+          "code": 45,
+          "command": "C42",
+          "spectral_cosine": 0.999768,
+          "last_quarter_std": [
+            3933.02,
+            3921.32
+          ],
+          "level_difference_db": -0.0247
+        },
+        {
+          "code": 47,
+          "command": "P01",
+          "spectral_cosine": 0.998763,
+          "last_quarter_std": [
+            2387.05,
+            2364.17
+          ],
+          "level_difference_db": -0.0476
+        },
+        {
+          "code": 47,
+          "command": "VE4",
+          "spectral_cosine": 0.983316,
+          "last_quarter_std": [
+            3898.34,
+            3881.39
+          ],
+          "level_difference_db": -0.0386
+        },
+        {
+          "code": 32,
+          "command": "PFF",
+          "spectral_cosine": 0.999991,
+          "last_quarter_std": [
+            3356.47,
+            3347.36
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 32,
+          "command": "V62",
+          "spectral_cosine": 0.979696,
+          "last_quarter_std": [
+            3877.13,
+            3874.88
+          ],
+          "level_difference_db": -0.0112
+        },
+        {
+          "code": 92,
+          "command": "PFF",
+          "spectral_cosine": 0.999989,
+          "last_quarter_std": [
+            3333.07,
+            3324.05
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 92,
+          "command": "V43",
+          "spectral_cosine": 0.987555,
+          "last_quarter_std": [
+            3961.62,
+            3957.69
+          ],
+          "level_difference_db": -0.0198
+        },
+        {
+          "code": 38,
+          "command": "P02",
+          "spectral_cosine": 0.999242,
+          "last_quarter_std": [
+            1586.36,
+            1575.27
+          ],
+          "level_difference_db": -0.0368
+        },
+        {
+          "code": 38,
+          "command": "CB3",
+          "spectral_cosine": 0.999913,
+          "last_quarter_std": [
+            3952.93,
+            3943.16
+          ],
+          "level_difference_db": -0.0212
+        },
+        {
+          "code": 7,
+          "command": "P01",
+          "spectral_cosine": 0.999993,
+          "last_quarter_std": [
+            1687.59,
+            1682.79
+          ],
+          "level_difference_db": -0.0239
+        },
+        {
+          "code": 7,
+          "command": "CB1",
+          "spectral_cosine": 0.999994,
+          "last_quarter_std": [
+            1224.73,
+            1221.17
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 33,
+          "command": "PF0",
+          "spectral_cosine": 0.985192,
+          "last_quarter_std": [
+            3592.53,
+            3588.08
+          ],
+          "level_difference_db": -0.0224
+        },
+        {
+          "code": 33,
+          "command": "V03",
+          "spectral_cosine": 0.997978,
+          "last_quarter_std": [
+            3889.99,
+            3878.33
+          ],
+          "level_difference_db": -0.0234
+        },
+        {
+          "code": 106,
+          "command": "PFC",
+          "spectral_cosine": 0.946929,
+          "last_quarter_std": [
+            1519.37,
+            1733.11
+          ],
+          "level_difference_db": 0.0593
+        },
+        {
+          "code": 106,
+          "command": "C30",
+          "spectral_cosine": 0.999898,
+          "last_quarter_std": [
+            3931.36,
+            3920.83
+          ],
+          "level_difference_db": -0.0233
+        },
+        {
+          "code": 10,
+          "command": "PF0",
+          "spectral_cosine": 0.911374,
+          "last_quarter_std": [
+            3157.27,
+            3145.4
+          ],
+          "level_difference_db": 0.0309
+        },
+        {
+          "code": 10,
+          "command": "V4B",
+          "spectral_cosine": 0.924406,
+          "last_quarter_std": [
+            3648.54,
+            3620.71
+          ],
+          "level_difference_db": -0.045
+        },
+        {
+          "code": 94,
+          "command": "P10",
+          "spectral_cosine": 0.943875,
+          "last_quarter_std": [
+            3444.46,
+            3365.85
+          ],
+          "level_difference_db": -0.0777
+        },
+        {
+          "code": 94,
+          "command": "VA2",
+          "spectral_cosine": 0.860158,
+          "last_quarter_std": [
+            3949.99,
+            3931.8
+          ],
+          "level_difference_db": -0.01
+        },
+        {
+          "code": 105,
+          "command": "P08",
+          "spectral_cosine": 0.848576,
+          "last_quarter_std": [
+            1458.87,
+            1453.15
+          ],
+          "level_difference_db": 0.782
+        },
+        {
+          "code": 105,
+          "command": "C92",
+          "spectral_cosine": 0.999218,
+          "last_quarter_std": [
+            3830.01,
+            3812.07
+          ],
+          "level_difference_db": -0.0406
+        },
+        {
+          "code": 115,
+          "command": "P10",
+          "spectral_cosine": 0.98954,
+          "last_quarter_std": [
+            3041.75,
+            3030.25
+          ],
+          "level_difference_db": -0.0223
+        },
+        {
+          "code": 115,
+          "command": "V9E",
+          "spectral_cosine": 0.894451,
+          "last_quarter_std": [
+            3277.52,
+            3377.16
+          ],
+          "level_difference_db": 0.1388
+        },
+        {
+          "code": 8,
+          "command": "PF0",
+          "spectral_cosine": 0.888417,
+          "last_quarter_std": [
+            3282.11,
+            3164.98
+          ],
+          "level_difference_db": -0.1228
+        },
+        {
+          "code": 8,
+          "command": "VD9",
+          "spectral_cosine": 0.937938,
+          "last_quarter_std": [
+            3053.61,
+            3152.35
+          ],
+          "level_difference_db": 0.1348
+        },
+        {
+          "code": 61,
+          "command": "PFC",
+          "spectral_cosine": 0.933434,
+          "last_quarter_std": [
+            2567.38,
+            2395.61
+          ],
+          "level_difference_db": -0.1319
+        },
+        {
+          "code": 61,
+          "command": "VA4",
+          "spectral_cosine": 0.990651,
+          "last_quarter_std": [
+            1699.97,
+            1682.77
+          ],
+          "level_difference_db": -0.0803
+        },
+        {
+          "code": 23,
+          "command": "P01",
+          "spectral_cosine": 0.999984,
+          "last_quarter_std": [
+            3827.22,
+            3816.82
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 23,
+          "command": "VCF",
+          "spectral_cosine": 0.996056,
+          "last_quarter_std": [
+            2669.43,
+            2687.1
+          ],
+          "level_difference_db": -0.0028
+        },
+        {
+          "code": 79,
+          "command": "PFF",
+          "spectral_cosine": 0.999994,
+          "last_quarter_std": [
+            1236.77,
+            1233.2
+          ],
+          "level_difference_db": -0.0238
+        },
+        {
+          "code": 79,
+          "command": "V7B",
+          "spectral_cosine": 0.919911,
+          "last_quarter_std": [
+            3346.99,
+            3456.75
+          ],
+          "level_difference_db": 0.0604
+        },
+        {
+          "code": 81,
+          "command": "P01",
+          "spectral_cosine": 0.999987,
+          "last_quarter_std": [
+            3898.16,
+            3887.57
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 81,
+          "command": "V37",
+          "spectral_cosine": 0.942212,
+          "last_quarter_std": [
+            2302.5,
+            2418.47
+          ],
+          "level_difference_db": 0.0337
+        },
+        {
+          "code": 28,
+          "command": "P01",
+          "spectral_cosine": 0.999967,
+          "last_quarter_std": [
+            3967.96,
+            3957.14
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 28,
+          "command": "V3F",
+          "spectral_cosine": 0.91745,
+          "last_quarter_std": [
+            3268.99,
+            3300.24
+          ],
+          "level_difference_db": 0.0474
+        },
+        {
+          "code": 85,
+          "command": "PFE",
+          "spectral_cosine": 0.999942,
+          "last_quarter_std": [
+            1348.28,
+            1345.97
+          ],
+          "level_difference_db": -0.0227
+        },
+        {
+          "code": 85,
+          "command": "C66",
+          "spectral_cosine": 0.999986,
+          "last_quarter_std": [
+            3778.64,
+            3768.35
+          ],
+          "level_difference_db": -0.0236
+        },
+        {
+          "code": 26,
+          "command": "P02",
+          "spectral_cosine": 0.999891,
+          "last_quarter_std": [
+            3913.15,
+            3901.62
+          ],
+          "level_difference_db": -0.0245
+        },
+        {
+          "code": 26,
+          "command": "CF5",
+          "spectral_cosine": 0.999958,
+          "last_quarter_std": [
+            3847.23,
+            3836.83
+          ],
+          "level_difference_db": -0.0231
+        },
+        {
+          "code": 104,
+          "command": "P10",
+          "spectral_cosine": 0.943178,
+          "last_quarter_std": [
+            3438.31,
+            3424.99
+          ],
+          "level_difference_db": -0.1288
+        },
+        {
+          "code": 104,
+          "command": "V6C",
+          "spectral_cosine": 0.934842,
+          "last_quarter_std": [
+            3243.1,
+            3114.42
+          ],
+          "level_difference_db": -0.131
+        },
+        {
+          "code": 71,
+          "command": "P02",
+          "spectral_cosine": 0.999985,
+          "last_quarter_std": [
+            3942.59,
+            3931.95
+          ],
+          "level_difference_db": -0.0235
+        },
+        {
+          "code": 71,
+          "command": "C0C",
+          "spectral_cosine": 0.999993,
+          "last_quarter_std": [
+            2601.6,
+            2594.73
+          ],
+          "level_difference_db": -0.0233
+        },
+        {
+          "code": 96,
+          "command": "PFE",
+          "spectral_cosine": 0.99499,
+          "last_quarter_std": [
+            2527.81,
+            2521.56
+          ],
+          "level_difference_db": -0.0274
+        },
+        {
+          "code": 96,
+          "command": "C11",
+          "spectral_cosine": 0.999951,
+          "last_quarter_std": [
+            4002.57,
+            3991.4
+          ],
+          "level_difference_db": -0.0241
+        },
+        {
+          "code": 55,
+          "command": "P04",
+          "spectral_cosine": 0.981566,
+          "last_quarter_std": [
+            3989.89,
+            3980.04
+          ],
+          "level_difference_db": -0.0299
+        },
+        {
+          "code": 55,
+          "command": "CDA",
+          "spectral_cosine": 0.998376,
+          "last_quarter_std": [
+            2364.89,
+            2350.95
+          ],
+          "level_difference_db": -0.0538
+        },
+        {
+          "code": 13,
+          "command": "PFC",
+          "spectral_cosine": 0.977007,
+          "last_quarter_std": [
+            3749.89,
+            3776.02
+          ],
+          "level_difference_db": -0.006
+        },
+        {
+          "code": 13,
+          "command": "V1B",
+          "spectral_cosine": 0.966247,
+          "last_quarter_std": [
+            2358.34,
+            2498.21
+          ],
+          "level_difference_db": 0.0071
+        },
+        {
+          "code": 103,
+          "command": "P08",
+          "spectral_cosine": 0.776771,
+          "last_quarter_std": [
+            1380.84,
+            1385.49
+          ],
+          "level_difference_db": -1.2513
+        },
+        {
+          "code": 103,
+          "command": "V47",
+          "spectral_cosine": 0.969683,
+          "last_quarter_std": [
+            3423.51,
+            3402.58
+          ],
+          "level_difference_db": -0.0401
+        },
+        {
+          "code": 29,
+          "command": "PF0",
+          "spectral_cosine": 0.974698,
+          "last_quarter_std": [
+            3646.86,
+            3635.59
+          ],
+          "level_difference_db": -0.0632
+        },
+        {
+          "code": 29,
+          "command": "C91",
+          "spectral_cosine": 0.999979,
+          "last_quarter_std": [
+            3730.41,
+            3720.38
+          ],
+          "level_difference_db": -0.0235
+        }
+      ]
+    }
+  }
+}

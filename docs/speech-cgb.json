@@ -1,0 +1,2087 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "labels": [
+    "---",
+    "AA-",
+    "AE-",
+    "AO-",
+    "AR-",
+    "AW-",
+    "AX-",
+    "AY-",
+    "BB1",
+    "BB2",
+    "CH-",
+    "DD1",
+    "DD2",
+    "DH1",
+    "DH2",
+    "EH-",
+    "EL-",
+    "ER1",
+    "ER2",
+    "EY-",
+    "FF-",
+    "GG1",
+    "GG2",
+    "GG3",
+    "HH1",
+    "HH2",
+    "IH-",
+    "IY-",
+    "JH-",
+    "KK1",
+    "KK2",
+    "KK3",
+    "LL-",
+    "MM-",
+    "NG-",
+    "NN1",
+    "NN2",
+    "OR-",
+    "OW-",
+    "OY-",
+    "PP-",
+    "RR1",
+    "RR2",
+    "SH-",
+    "SS-",
+    "TH-",
+    "TT1",
+    "TT2",
+    "UH-",
+    "UW1",
+    "UW2",
+    "VV-",
+    "WH-",
+    "WW-",
+    "XR-",
+    "YR-",
+    "YY1",
+    "YY2",
+    "ZH-",
+    "ZZ-"
+  ],
+  "project_tempo": 128,
+  "sound_codes": 59,
+  "looping_sounds": 9,
+  "transfers": 15096,
+  "max_error_samples": 3,
+  "mean_error_samples": 0.817,
+  "median_abs_level_db": 0.94,
+  "max_abs_level_db": 4.29,
+  "over_three_db": {
+    "BB1": -3.11,
+    "DD2": -4.29,
+    "GG2": -3.26
+  },
+  "sounds": {
+    "AA-": {
+      "word": [
+        [
+          1,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 304,
+      "level_difference_db": -1.22
+    },
+    "AE-": {
+      "word": [
+        [
+          2,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 402,
+      "level_difference_db": -0.54
+    },
+    "AO-": {
+      "word": [
+        [
+          3,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 175,
+      "level_difference_db": -1.56
+    },
+    "AR-": {
+      "word": [
+        [
+          4,
+          0
+        ]
+      ],
+      "transfers": 72,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 79,
+      "level_difference_db": -0.69
+    },
+    "AW-": {
+      "word": [
+        [
+          5,
+          0
+        ]
+      ],
+      "transfers": 93,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 70,
+      "level_difference_db": -0.53
+    },
+    "AX-": {
+      "word": [
+        [
+          6,
+          0
+        ]
+      ],
+      "transfers": 65,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 94,
+      "level_difference_db": -0.75
+    },
+    "AY-": {
+      "word": [
+        [
+          7,
+          0
+        ]
+      ],
+      "transfers": 62,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 133,
+      "level_difference_db": -1.17
+    },
+    "BB1": {
+      "word": [
+        [
+          8,
+          0
+        ]
+      ],
+      "transfers": 3,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 3,
+      "level_difference_db": -3.11
+    },
+    "BB2": {
+      "word": [
+        [
+          9,
+          0
+        ]
+      ],
+      "transfers": 18,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 12,
+      "level_difference_db": -1.59
+    },
+    "CH-": {
+      "word": [
+        [
+          10,
+          0
+        ]
+      ],
+      "transfers": 53,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 11,
+      "level_difference_db": -1.27
+    },
+    "DD1": {
+      "word": [
+        [
+          11,
+          0
+        ]
+      ],
+      "transfers": 16,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 12,
+      "level_difference_db": -1.7
+    },
+    "DD2": {
+      "word": [
+        [
+          12,
+          0
+        ]
+      ],
+      "transfers": 16,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 6,
+      "level_difference_db": -4.29
+    },
+    "DH1": {
+      "word": [
+        [
+          13,
+          0
+        ]
+      ],
+      "transfers": 76,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 77,
+      "level_difference_db": -0.74
+    },
+    "DH2": {
+      "word": [
+        [
+          14,
+          0
+        ]
+      ],
+      "transfers": 64,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 107,
+      "level_difference_db": -0.84
+    },
+    "EH-": {
+      "word": [
+        [
+          15,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 125,
+      "level_difference_db": -0.33
+    },
+    "EL-": {
+      "word": [
+        [
+          16,
+          0
+        ]
+      ],
+      "transfers": 56,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 8,
+      "level_difference_db": -0.71
+    },
+    "ER1": {
+      "word": [
+        [
+          17,
+          0
+        ]
+      ],
+      "transfers": 39,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 22,
+      "level_difference_db": -0.94
+    },
+    "ER2": {
+      "word": [
+        [
+          18,
+          0
+        ]
+      ],
+      "transfers": 76,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 24,
+      "level_difference_db": -0.49
+    },
+    "EY-": {
+      "word": [
+        [
+          19,
+          0
+        ]
+      ],
+      "transfers": 72,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 71,
+      "level_difference_db": -0.58
+    },
+    "FF-": {
+      "word": [
+        [
+          20,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 109,
+      "level_difference_db": -0.33
+    },
+    "GG1": {
+      "word": [
+        [
+          21,
+          0
+        ]
+      ],
+      "transfers": 26,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 29,
+      "level_difference_db": -1.36
+    },
+    "GG2": {
+      "word": [
+        [
+          22,
+          0
+        ]
+      ],
+      "transfers": 18,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 32,
+      "level_difference_db": -3.26
+    },
+    "GG3": {
+      "word": [
+        [
+          23,
+          0
+        ]
+      ],
+      "transfers": 25,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 63,
+      "level_difference_db": -1.29
+    },
+    "HH1": {
+      "word": [
+        [
+          24,
+          0
+        ]
+      ],
+      "transfers": 42,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 10,
+      "level_difference_db": -1.36
+    },
+    "HH2": {
+      "word": [
+        [
+          25,
+          0
+        ]
+      ],
+      "transfers": 46,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 12,
+      "level_difference_db": -1.42
+    },
+    "IH-": {
+      "word": [
+        [
+          26,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 221,
+      "level_difference_db": -0.57
+    },
+    "IY-": {
+      "word": [
+        [
+          27,
+          0
+        ]
+      ],
+      "transfers": 62,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 76,
+      "level_difference_db": -0.36
+    },
+    "JH-": {
+      "word": [
+        [
+          28,
+          0
+        ]
+      ],
+      "transfers": 35,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 32,
+      "level_difference_db": -2.67
+    },
+    "KK1": {
+      "word": [
+        [
+          29,
+          0
+        ]
+      ],
+      "transfers": 41,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 62,
+      "level_difference_db": -1.37
+    },
+    "KK2": {
+      "word": [
+        [
+          30,
+          0
+        ]
+      ],
+      "transfers": 49,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 104,
+      "level_difference_db": -0.57
+    },
+    "KK3": {
+      "word": [
+        [
+          31,
+          0
+        ]
+      ],
+      "transfers": 28,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 5,
+      "level_difference_db": -2.47
+    },
+    "LL-": {
+      "word": [
+        [
+          32,
+          0
+        ]
+      ],
+      "transfers": 20,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 9,
+      "level_difference_db": -1.15
+    },
+    "MM-": {
+      "word": [
+        [
+          33,
+          0
+        ]
+      ],
+      "transfers": 67,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 16,
+      "level_difference_db": -1.48
+    },
+    "NG-": {
+      "word": [
+        [
+          34,
+          0
+        ]
+      ],
+      "transfers": 83,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 68,
+      "level_difference_db": -0.4
+    },
+    "NN1": {
+      "word": [
+        [
+          35,
+          0
+        ]
+      ],
+      "transfers": 62,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 92,
+      "level_difference_db": -1.27
+    },
+    "NN2": {
+      "word": [
+        [
+          36,
+          0
+        ]
+      ],
+      "transfers": 50,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 53,
+      "level_difference_db": -0.6
+    },
+    "OR-": {
+      "word": [
+        [
+          37,
+          0
+        ]
+      ],
+      "transfers": 86,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 158,
+      "level_difference_db": -0.8
+    },
+    "OW-": {
+      "word": [
+        [
+          38,
+          0
+        ]
+      ],
+      "transfers": 63,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 153,
+      "level_difference_db": -0.89
+    },
+    "OY-": {
+      "word": [
+        [
+          39,
+          0
+        ]
+      ],
+      "transfers": 105,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 18,
+      "level_difference_db": -0.75
+    },
+    "PP-": {
+      "word": [
+        [
+          40,
+          0
+        ]
+      ],
+      "transfers": 53,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 17,
+      "level_difference_db": -0.51
+    },
+    "RR1": {
+      "word": [
+        [
+          41,
+          0
+        ]
+      ],
+      "transfers": 72,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 29,
+      "level_difference_db": -1.01
+    },
+    "RR2": {
+      "word": [
+        [
+          42,
+          0
+        ]
+      ],
+      "transfers": 30,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 31,
+      "level_difference_db": -1.47
+    },
+    "SH-": {
+      "word": [
+        [
+          43,
+          0
+        ]
+      ],
+      "transfers": 95,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 71,
+      "level_difference_db": -1.11
+    },
+    "SS-": {
+      "word": [
+        [
+          44,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 99,
+      "level_difference_db": -0.47
+    },
+    "TH-": {
+      "word": [
+        [
+          45,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 57,
+      "level_difference_db": 0.6
+    },
+    "TT1": {
+      "word": [
+        [
+          46,
+          0
+        ]
+      ],
+      "transfers": 11,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 4,
+      "level_difference_db": -1.93
+    },
+    "TT2": {
+      "word": [
+        [
+          47,
+          0
+        ]
+      ],
+      "transfers": 28,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 10,
+      "level_difference_db": -2.26
+    },
+    "UH-": {
+      "word": [
+        [
+          48,
+          0
+        ]
+      ],
+      "transfers": 311,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 66,
+      "level_difference_db": -0.74
+    },
+    "UW1": {
+      "word": [
+        [
+          49,
+          0
+        ]
+      ],
+      "transfers": 23,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 14,
+      "level_difference_db": -1.98
+    },
+    "UW2": {
+      "word": [
+        [
+          50,
+          0
+        ]
+      ],
+      "transfers": 63,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 87,
+      "level_difference_db": -0.51
+    },
+    "VV-": {
+      "word": [
+        [
+          51,
+          0
+        ]
+      ],
+      "transfers": 87,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 179,
+      "level_difference_db": -0.62
+    },
+    "WH-": {
+      "word": [
+        [
+          52,
+          0
+        ]
+      ],
+      "transfers": 41,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 67,
+      "level_difference_db": -0.84
+    },
+    "WW-": {
+      "word": [
+        [
+          53,
+          0
+        ]
+      ],
+      "transfers": 53,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 3,
+      "sum_absolute_error": 122,
+      "level_difference_db": -1.33
+    },
+    "XR-": {
+      "word": [
+        [
+          54,
+          0
+        ]
+      ],
+      "transfers": 100,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 15,
+      "level_difference_db": -0.43
+    },
+    "YR-": {
+      "word": [
+        [
+          55,
+          0
+        ]
+      ],
+      "transfers": 89,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 62,
+      "level_difference_db": -0.63
+    },
+    "YY1": {
+      "word": [
+        [
+          56,
+          0
+        ]
+      ],
+      "transfers": 33,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 1,
+      "sum_absolute_error": 11,
+      "level_difference_db": -1.37
+    },
+    "YY2": {
+      "word": [
+        [
+          57,
+          0
+        ]
+      ],
+      "transfers": 46,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 42,
+      "level_difference_db": -0.48
+    },
+    "ZH-": {
+      "word": [
+        [
+          58,
+          0
+        ]
+      ],
+      "transfers": 26,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 39,
+      "level_difference_db": -2.03
+    },
+    "ZZ-": {
+      "word": [
+        [
+          59,
+          0
+        ]
+      ],
+      "transfers": 34,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 44,
+      "level_difference_db": -1.79
+    }
+  },
+  "patterns": {
+    "first-step": {
+      "word": [
+        [
+          26,
+          1
+        ]
+      ],
+      "transfers": 0,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 0,
+      "sum_absolute_error": 0
+    },
+    "single": {
+      "word": [
+        [
+          26,
+          2
+        ]
+      ],
+      "transfers": 7,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 1,
+      "sum_absolute_error": 5,
+      "level_difference_db": -2.27
+    },
+    "repeat": {
+      "word": [
+        [
+          26,
+          1
+        ],
+        [
+          26,
+          2
+        ]
+      ],
+      "transfers": 14,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 1,
+      "sum_absolute_error": 13,
+      "level_difference_db": -1.55
+    },
+    "gap": {
+      "word": [
+        [
+          8,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "transfers": 31,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 3,
+      "sum_absolute_error": 58,
+      "level_difference_db": -1.44
+    },
+    "end-code": {
+      "word": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "transfers": 7,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 2,
+      "sum_absolute_error": 10,
+      "level_difference_db": -2.13
+    },
+    "BIT": {
+      "word": [
+        [
+          9,
+          4
+        ],
+        [
+          26,
+          6
+        ],
+        [
+          47,
+          4
+        ]
+      ],
+      "transfers": 88,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 2,
+      "sum_absolute_error": 83,
+      "level_difference_db": -0.76
+    },
+    "GO": {
+      "word": [
+        [
+          23,
+          4
+        ],
+        [
+          38,
+          10
+        ]
+      ],
+      "transfers": 84,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 3,
+      "sum_absolute_error": 162,
+      "level_difference_db": -0.64
+    },
+    "all-rows": {
+      "word": [
+        [
+          26,
+          3
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          26,
+          2
+        ]
+      ],
+      "transfers": 224,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 2,
+      "sum_absolute_error": 123,
+      "level_difference_db": -0.95
+    },
+    "hold": {
+      "word": [
+        [
+          26,
+          0
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "transfers": 3744,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 4067,
+      "level_difference_db": -0.53
+    },
+    "hold-later": {
+      "word": [
+        [
+          26,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "transfers": 3744,
+      "missing": [],
+      "extra": [],
+      "idle_copy": false,
+      "max_error_samples": 2,
+      "sum_absolute_error": 1775,
+      "level_difference_db": -1.21
+    },
+    "duration-ff": {
+      "word": [
+        [
+          26,
+          255
+        ],
+        [
+          8,
+          3
+        ]
+      ],
+      "transfers": 1781,
+      "missing": [],
+      "extra": [],
+      "idle_copy": true,
+      "max_error_samples": 2,
+      "sum_absolute_error": 1915,
+      "level_difference_db": -0.53
+    }
+  },
+  "tempo_checks": {
+    "50": {
+      "transfers": 1037,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.027
+    },
+    "80": {
+      "transfers": 728,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 0.9808
+    },
+    "100": {
+      "transfers": 616,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 4,
+      "mean_error_samples": 1.211
+    },
+    "128": {
+      "transfers": 507,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.4004
+    },
+    "137": {
+      "transfers": 479,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.3215
+    },
+    "173": {
+      "transfers": 384,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 4,
+      "mean_error_samples": 1.6042
+    },
+    "179": {
+      "transfers": 371,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.3935
+    },
+    "190": {
+      "transfers": 350,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.3229
+    },
+    "221": {
+      "transfers": 300,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.51
+    },
+    "240": {
+      "transfers": 277,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.3863
+    },
+    "273": {
+      "transfers": 246,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 3,
+      "mean_error_samples": 1.1382
+    },
+    "295": {
+      "transfers": 226,
+      "missing": {},
+      "extra": {},
+      "max_error_samples": 4,
+      "mean_error_samples": 1.4469
+    }
+  },
+  "coincidence": {
+    "cases": 107,
+    "matched": 107,
+    "reference_blocks": 9388,
+    "missing_blocks": 0,
+    "extra_blocks": 0,
+    "columns": [
+      "bpm",
+      "code",
+      "ticks",
+      "tracker_blocks",
+      "firmware_blocks"
+    ],
+    "results": [
+      [
+        40,
+        33,
+        4,
+        157,
+        157
+      ],
+      [
+        44,
+        29,
+        3,
+        122,
+        122
+      ],
+      [
+        48,
+        16,
+        4,
+        130,
+        130
+      ],
+      [
+        55,
+        30,
+        4,
+        114,
+        114
+      ],
+      [
+        58,
+        5,
+        7,
+        155,
+        155
+      ],
+      [
+        64,
+        24,
+        4,
+        98,
+        98
+      ],
+      [
+        67,
+        33,
+        6,
+        121,
+        121
+      ],
+      [
+        69,
+        21,
+        3,
+        78,
+        78
+      ],
+      [
+        71,
+        36,
+        5,
+        101,
+        101
+      ],
+      [
+        72,
+        38,
+        6,
+        112,
+        112
+      ],
+      [
+        72,
+        51,
+        8,
+        137,
+        137
+      ],
+      [
+        77,
+        25,
+        5,
+        93,
+        93
+      ],
+      [
+        78,
+        49,
+        3,
+        69,
+        69
+      ],
+      [
+        78,
+        28,
+        4,
+        81,
+        81
+      ],
+      [
+        80,
+        46,
+        2,
+        56,
+        56
+      ],
+      [
+        80,
+        55,
+        9,
+        134,
+        134
+      ],
+      [
+        84,
+        24,
+        5,
+        85,
+        85
+      ],
+      [
+        90,
+        32,
+        3,
+        60,
+        60
+      ],
+      [
+        90,
+        36,
+        6,
+        90,
+        90
+      ],
+      [
+        93,
+        37,
+        10,
+        125,
+        125
+      ],
+      [
+        96,
+        5,
+        11,
+        131,
+        131
+      ],
+      [
+        99,
+        38,
+        8,
+        99,
+        99
+      ],
+      [
+        104,
+        59,
+        5,
+        69,
+        69
+      ],
+      [
+        105,
+        13,
+        10,
+        110,
+        110
+      ],
+      [
+        108,
+        34,
+        11,
+        116,
+        116
+      ],
+      [
+        109,
+        29,
+        6,
+        74,
+        74
+      ],
+      [
+        110,
+        6,
+        9,
+        98,
+        98
+      ],
+      [
+        110,
+        55,
+        12,
+        122,
+        122
+      ],
+      [
+        112,
+        4,
+        10,
+        104,
+        104
+      ],
+      [
+        117,
+        42,
+        5,
+        61,
+        61
+      ],
+      [
+        121,
+        33,
+        10,
+        97,
+        97
+      ],
+      [
+        126,
+        30,
+        8,
+        78,
+        78
+      ],
+      [
+        128,
+        16,
+        9,
+        84,
+        84
+      ],
+      [
+        130,
+        7,
+        10,
+        90,
+        90
+      ],
+      [
+        132,
+        32,
+        4,
+        48,
+        48
+      ],
+      [
+        135,
+        21,
+        5,
+        53,
+        53
+      ],
+      [
+        135,
+        37,
+        14,
+        113,
+        113
+      ],
+      [
+        138,
+        56,
+        6,
+        59,
+        59
+      ],
+      [
+        138,
+        17,
+        7,
+        65,
+        65
+      ],
+      [
+        142,
+        38,
+        11,
+        88,
+        88
+      ],
+      [
+        144,
+        51,
+        15,
+        112,
+        112
+      ],
+      [
+        144,
+        5,
+        16,
+        118,
+        118
+      ],
+      [
+        145,
+        39,
+        18,
+        130,
+        130
+      ],
+      [
+        152,
+        54,
+        18,
+        124,
+        124
+      ],
+      [
+        153,
+        13,
+        14,
+        100,
+        100
+      ],
+      [
+        154,
+        14,
+        12,
+        87,
+        87
+      ],
+      [
+        155,
+        25,
+        9,
+        69,
+        69
+      ],
+      [
+        156,
+        59,
+        7,
+        57,
+        57
+      ],
+      [
+        157,
+        31,
+        6,
+        51,
+        51
+      ],
+      [
+        160,
+        11,
+        4,
+        39,
+        39
+      ],
+      [
+        160,
+        54,
+        19,
+        123,
+        123
+      ],
+      [
+        163,
+        46,
+        3,
+        33,
+        33
+      ],
+      [
+        163,
+        34,
+        16,
+        105,
+        105
+      ],
+      [
+        166,
+        6,
+        13,
+        87,
+        87
+      ],
+      [
+        168,
+        10,
+        11,
+        75,
+        75
+      ],
+      [
+        170,
+        43,
+        19,
+        116,
+        116
+      ],
+      [
+        171,
+        55,
+        18,
+        110,
+        110
+      ],
+      [
+        172,
+        34,
+        17,
+        104,
+        104
+      ],
+      [
+        173,
+        29,
+        9,
+        62,
+        62
+      ],
+      [
+        176,
+        28,
+        8,
+        56,
+        56
+      ],
+      [
+        177,
+        6,
+        14,
+        86,
+        86
+      ],
+      [
+        178,
+        43,
+        20,
+        115,
+        115
+      ],
+      [
+        180,
+        42,
+        7,
+        50,
+        50
+      ],
+      [
+        186,
+        4,
+        16,
+        92,
+        92
+      ],
+      [
+        190,
+        24,
+        10,
+        61,
+        61
+      ],
+      [
+        192,
+        9,
+        5,
+        37,
+        37
+      ],
+      [
+        197,
+        4,
+        17,
+        91,
+        91
+      ],
+      [
+        201,
+        30,
+        12,
+        67,
+        67
+      ],
+      [
+        201,
+        33,
+        16,
+        85,
+        85
+      ],
+      [
+        211,
+        23,
+        7,
+        42,
+        42
+      ],
+      [
+        213,
+        33,
+        17,
+        84,
+        84
+      ],
+      [
+        217,
+        30,
+        13,
+        66,
+        66
+      ],
+      [
+        224,
+        32,
+        6,
+        36,
+        36
+      ],
+      [
+        224,
+        16,
+        15,
+        72,
+        72
+      ],
+      [
+        229,
+        37,
+        23,
+        102,
+        102
+      ],
+      [
+        231,
+        7,
+        17,
+        78,
+        78
+      ],
+      [
+        232,
+        36,
+        14,
+        66,
+        66
+      ],
+      [
+        238,
+        21,
+        8,
+        41,
+        41
+      ],
+      [
+        238,
+        16,
+        16,
+        72,
+        72
+      ],
+      [
+        239,
+        37,
+        24,
+        101,
+        101
+      ],
+      [
+        244,
+        7,
+        18,
+        77,
+        77
+      ],
+      [
+        248,
+        36,
+        15,
+        65,
+        65
+      ],
+      [
+        248,
+        37,
+        25,
+        101,
+        101
+      ],
+      [
+        252,
+        16,
+        17,
+        71,
+        71
+      ],
+      [
+        256,
+        17,
+        12,
+        53,
+        53
+      ],
+      [
+        256,
+        38,
+        19,
+        77,
+        77
+      ],
+      [
+        256,
+        39,
+        31,
+        119,
+        119
+      ],
+      [
+        258,
+        51,
+        26,
+        101,
+        101
+      ],
+      [
+        260,
+        5,
+        28,
+        107,
+        107
+      ],
+      [
+        264,
+        39,
+        32,
+        119,
+        119
+      ],
+      [
+        267,
+        51,
+        27,
+        101,
+        101
+      ],
+      [
+        269,
+        8,
+        2,
+        17,
+        17
+      ],
+      [
+        269,
+        56,
+        11,
+        47,
+        47
+      ],
+      [
+        269,
+        38,
+        20,
+        77,
+        77
+      ],
+      [
+        269,
+        5,
+        29,
+        107,
+        107
+      ],
+      [
+        272,
+        39,
+        33,
+        119,
+        119
+      ],
+      [
+        273,
+        17,
+        13,
+        53,
+        53
+      ],
+      [
+        277,
+        51,
+        28,
+        100,
+        100
+      ],
+      [
+        278,
+        5,
+        30,
+        106,
+        106
+      ],
+      [
+        280,
+        39,
+        34,
+        118,
+        118
+      ],
+      [
+        282,
+        38,
+        21,
+        76,
+        76
+      ],
+      [
+        286,
+        51,
+        29,
+        100,
+        100
+      ],
+      [
+        287,
+        5,
+        31,
+        106,
+        106
+      ],
+      [
+        288,
+        39,
+        35,
+        118,
+        118
+      ],
+      [
+        292,
+        56,
+        12,
+        46,
+        46
+      ],
+      [
+        293,
+        17,
+        14,
+        52,
+        52
+      ],
+      [
+        295,
+        38,
+        22,
+        76,
+        76
+      ]
+    ]
+  }
+}

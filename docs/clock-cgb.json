@@ -1,0 +1,15 @@
+{
+  "model": "cgb",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "bpm_range": [
+    40,
+    295
+  ],
+  "initial_bpm": 128,
+  "video_frames_per_setting": 108,
+  "fast_period_at_44100": 123.05889129638672,
+  "intervals": 29850,
+  "matched_grid": 29850,
+  "max_error_samples": 3,
+  "discrepancies": []
+}

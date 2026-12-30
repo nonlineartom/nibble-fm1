@@ -1,0 +1,44 @@
+# K4 edits the low digit. SEL + K4 edits the high digit.
+wait 720
+listen
+turn K3 -7
+turn K4 -1
+press SEL
+turn K4 8
+release SEL
+wait 1150
+where
+said B88 CHANCE NOTE X OR Y 78.2%
+shot chance.png
+turn K4 6
+press SEL
+turn K4 6
+release SEL
+wait 1150
+where
+said BEE CHANCE NOTE X OR Y 99.6%
+shot almost.png
+turn ALGO 2
+expect channel 2
+turn K2 2
+turn K1 1
+turn K3 -7
+turn K4 -10
+press SEL
+turn K4 8
+release SEL
+wait 1150
+where
+said B88 CHANCE LEFT 53.3% RIGHT 53.3%
+shot chance-kit.png
+tap ARP
+expect page 4
+turn K3 2
+turn K4 2
+press SEL
+turn K4 15
+release SEL
+wait 1150
+where
+said BF2 CHANCE HOP TO 02 15/16 93.8%
+shot chance-table.png

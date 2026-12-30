@@ -1,0 +1,1401 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "E": {
+      "cases": 195,
+      "transitions": 192,
+      "max_error_samples": 3,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "lane": 0,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 1,
+          "reference": [
+            0,
+            141
+          ],
+          "firmware": [
+            0,
+            143
+          ],
+          "reference_triggers": [
+            0,
+            14
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 2,
+          "reference": [
+            0,
+            313
+          ],
+          "firmware": [
+            0,
+            315
+          ],
+          "reference_triggers": [
+            0,
+            14
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 12,
+          "reference": [
+            0,
+            2035
+          ],
+          "firmware": [
+            0,
+            2038
+          ],
+          "reference_triggers": [
+            0,
+            14
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 64,
+          "reference": [
+            0,
+            10993
+          ],
+          "firmware": [
+            0,
+            10996
+          ],
+          "reference_triggers": [
+            0,
+            14
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 1,
+          "reference": [
+            0,
+            141
+          ],
+          "firmware": [
+            0,
+            142
+          ],
+          "reference_triggers": [
+            0,
+            15
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 2,
+          "reference": [
+            0,
+            313
+          ],
+          "firmware": [
+            0,
+            314
+          ],
+          "reference_triggers": [
+            0,
+            15
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 12,
+          "reference": [
+            0,
+            2035
+          ],
+          "firmware": [
+            0,
+            2037
+          ],
+          "reference_triggers": [
+            0,
+            15
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 64,
+          "reference": [
+            0,
+            10993
+          ],
+          "firmware": [
+            0,
+            10995
+          ],
+          "reference_triggers": [
+            0,
+            15
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 1,
+          "reference": [
+            0,
+            143
+          ],
+          "firmware": [
+            0,
+            146
+          ],
+          "reference_triggers": [
+            0,
+            16
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 2,
+          "reference": [
+            0,
+            316
+          ],
+          "firmware": [
+            0,
+            318
+          ],
+          "reference_triggers": [
+            0,
+            16
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 12,
+          "reference": [
+            0,
+            2038
+          ],
+          "firmware": [
+            0,
+            2041
+          ],
+          "reference_triggers": [
+            0,
+            16
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 64,
+          "reference": [
+            0,
+            10996
+          ],
+          "firmware": [
+            0,
+            10999
+          ],
+          "reference_triggers": [
+            0,
+            16
+          ]
+        }
+      ]
+    },
+    "E then E": {
+      "cases": 195,
+      "transitions": 372,
+      "max_error_samples": 9,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "lane": 0,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 1,
+          "reference": [
+            0,
+            140,
+            5159,
+            5308
+          ],
+          "firmware": [
+            0,
+            143,
+            5168,
+            5311
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5159
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 2,
+          "reference": [
+            0,
+            313,
+            5159,
+            5481
+          ],
+          "firmware": [
+            0,
+            315,
+            5168,
+            5483
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5159
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 12,
+          "reference": [
+            0,
+            2035,
+            5159,
+            7203
+          ],
+          "firmware": [
+            0,
+            2038,
+            5168,
+            7206
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5159
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 64,
+          "reference": [
+            0,
+            16161
+          ],
+          "firmware": [
+            0,
+            16164
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5159
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 1,
+          "reference": [
+            0,
+            141,
+            5159,
+            5309
+          ],
+          "firmware": [
+            0,
+            142,
+            5168,
+            5310
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5159
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 2,
+          "reference": [
+            0,
+            313,
+            5159,
+            5481
+          ],
+          "firmware": [
+            0,
+            314,
+            5168,
+            5482
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5159
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 12,
+          "reference": [
+            0,
+            2035,
+            5159,
+            7203
+          ],
+          "firmware": [
+            0,
+            2037,
+            5168,
+            7205
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5159
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 64,
+          "reference": [
+            0,
+            16161
+          ],
+          "firmware": [
+            0,
+            16163
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5159
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 1,
+          "reference": [
+            0,
+            143,
+            5163,
+            5311
+          ],
+          "firmware": [
+            0,
+            146,
+            5168,
+            5314
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5163
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 2,
+          "reference": [
+            0,
+            316,
+            5163,
+            5484
+          ],
+          "firmware": [
+            0,
+            318,
+            5168,
+            5486
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5163
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 12,
+          "reference": [
+            0,
+            2038,
+            5163,
+            7206
+          ],
+          "firmware": [
+            0,
+            2041,
+            5168,
+            7209
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5163
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 64,
+          "reference": [
+            0,
+            16164
+          ],
+          "firmware": [
+            0,
+            16167
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5163
+          ]
+        }
+      ]
+    },
+    "Two notes with E": {
+      "cases": 195,
+      "transitions": 372,
+      "max_error_samples": 3,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "lane": 0,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0,
+            5168
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 1,
+          "reference": [
+            0,
+            141,
+            5168,
+            5308
+          ],
+          "firmware": [
+            0,
+            143,
+            5168,
+            5311
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5168,
+            5183
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 2,
+          "reference": [
+            0,
+            313,
+            5168,
+            5481
+          ],
+          "firmware": [
+            0,
+            315,
+            5168,
+            5483
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5168,
+            5183
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 12,
+          "reference": [
+            0,
+            2035,
+            5168,
+            7204
+          ],
+          "firmware": [
+            0,
+            2038,
+            5168,
+            7206
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5168,
+            5183
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 64,
+          "reference": [
+            0,
+            16161
+          ],
+          "firmware": [
+            0,
+            16164
+          ],
+          "reference_triggers": [
+            0,
+            14,
+            5168,
+            5183
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0,
+            5169
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 1,
+          "reference": [
+            0,
+            141,
+            5169,
+            5308
+          ],
+          "firmware": [
+            0,
+            142,
+            5168,
+            5310
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5169,
+            5184
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 2,
+          "reference": [
+            0,
+            313,
+            5169,
+            5481
+          ],
+          "firmware": [
+            0,
+            314,
+            5168,
+            5482
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5169,
+            5184
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 12,
+          "reference": [
+            0,
+            2036,
+            5169,
+            7203
+          ],
+          "firmware": [
+            0,
+            2037,
+            5168,
+            7205
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5169,
+            5184
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 64,
+          "reference": [
+            0,
+            16161
+          ],
+          "firmware": [
+            0,
+            16163
+          ],
+          "reference_triggers": [
+            0,
+            15,
+            5169,
+            5184
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0,
+            5169
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 1,
+          "reference": [
+            0,
+            144,
+            5169,
+            5312
+          ],
+          "firmware": [
+            0,
+            146,
+            5168,
+            5314
+          ],
+          "reference_triggers": [
+            0,
+            17,
+            5169,
+            5185
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 2,
+          "reference": [
+            0,
+            316,
+            5168,
+            5484
+          ],
+          "firmware": [
+            0,
+            318,
+            5168,
+            5486
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5169,
+            5185
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 12,
+          "reference": [
+            0,
+            2038,
+            5169,
+            7206
+          ],
+          "firmware": [
+            0,
+            2041,
+            5168,
+            7209
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5169,
+            5185
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 64,
+          "reference": [
+            0,
+            16164
+          ],
+          "firmware": [
+            0,
+            16167
+          ],
+          "reference_triggers": [
+            0,
+            16,
+            5169,
+            5185
+          ]
+        }
+      ]
+    },
+    "Late E": {
+      "cases": 195,
+      "transitions": 372,
+      "max_error_samples": 7,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "lane": 0,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 1,
+          "reference": [
+            0,
+            5311
+          ],
+          "firmware": [
+            0,
+            5311
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 2,
+          "reference": [
+            0,
+            144,
+            5162,
+            5484
+          ],
+          "firmware": [
+            0,
+            143,
+            5168,
+            5483
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 12,
+          "reference": [
+            0,
+            1866,
+            5162,
+            7206
+          ],
+          "firmware": [
+            0,
+            1866,
+            5168,
+            7206
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 64,
+          "reference": [
+            0,
+            16164
+          ],
+          "firmware": [
+            0,
+            16164
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 1,
+          "reference": [
+            0,
+            5311
+          ],
+          "firmware": [
+            0,
+            5310
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 2,
+          "reference": [
+            0,
+            143,
+            5166,
+            5483
+          ],
+          "firmware": [
+            0,
+            142,
+            5168,
+            5482
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 12,
+          "reference": [
+            0,
+            1865,
+            5161,
+            7205
+          ],
+          "firmware": [
+            0,
+            1865,
+            5168,
+            7205
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 64,
+          "reference": [
+            0,
+            16163
+          ],
+          "firmware": [
+            0,
+            16163
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 0,
+          "reference": [
+            0
+          ],
+          "firmware": [
+            0
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 1,
+          "reference": [
+            0,
+            5314
+          ],
+          "firmware": [
+            0,
+            5314
+          ],
+          "reference_triggers": [
+            0,
+            5165
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 2,
+          "reference": [
+            0,
+            146,
+            5170,
+            5486
+          ],
+          "firmware": [
+            0,
+            146,
+            5168,
+            5486
+          ],
+          "reference_triggers": [
+            0,
+            5165
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 12,
+          "reference": [
+            0,
+            1869,
+            5171,
+            7209
+          ],
+          "firmware": [
+            0,
+            1869,
+            5168,
+            7209
+          ],
+          "reference_triggers": [
+            0,
+            5166
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 64,
+          "reference": [
+            0,
+            16167
+          ],
+          "firmware": [
+            0,
+            16167
+          ],
+          "reference_triggers": [
+            0,
+            5166
+          ]
+        }
+      ]
+    },
+    "K then E": {
+      "cases": 195,
+      "transitions": 582,
+      "max_error_samples": 26,
+      "failed_cases": 0,
+      "failures": [],
+      "examples": [
+        {
+          "lane": 0,
+          "length": 0,
+          "reference": [
+            0,
+            2606,
+            5161
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 1,
+          "reference": [
+            0,
+            2606,
+            5164,
+            5311
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            5311
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 2,
+          "reference": [
+            0,
+            144,
+            5164,
+            5484
+          ],
+          "firmware": [
+            0,
+            143,
+            5168,
+            5483
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 12,
+          "reference": [
+            0,
+            1866,
+            5164,
+            7206
+          ],
+          "firmware": [
+            0,
+            1866,
+            5168,
+            7206
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 0,
+          "length": 64,
+          "reference": [
+            0,
+            2606,
+            5164,
+            16164
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            16164
+          ],
+          "reference_triggers": [
+            0,
+            5162
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 0,
+          "reference": [
+            0,
+            2606,
+            5161
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 1,
+          "reference": [
+            0,
+            2606,
+            5164,
+            5310
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            5310
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 2,
+          "reference": [
+            0,
+            143,
+            5164,
+            5483
+          ],
+          "firmware": [
+            0,
+            142,
+            5168,
+            5482
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 12,
+          "reference": [
+            0,
+            1865,
+            5164,
+            7205
+          ],
+          "firmware": [
+            0,
+            1865,
+            5168,
+            7205
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 1,
+          "length": 64,
+          "reference": [
+            0,
+            2606,
+            5164,
+            16163
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            16163
+          ],
+          "reference_triggers": [
+            0,
+            5161
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 0,
+          "reference": [
+            0,
+            2610,
+            5166
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168
+          ],
+          "reference_triggers": [
+            0
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 1,
+          "reference": [
+            0,
+            2609,
+            5168,
+            5313
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            5314
+          ],
+          "reference_triggers": [
+            0,
+            5165
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 2,
+          "reference": [
+            0,
+            147,
+            5169,
+            5487
+          ],
+          "firmware": [
+            0,
+            146,
+            5168,
+            5486
+          ],
+          "reference_triggers": [
+            0,
+            5166
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 12,
+          "reference": [
+            0,
+            1869,
+            5169,
+            7209
+          ],
+          "firmware": [
+            0,
+            1869,
+            5168,
+            7209
+          ],
+          "reference_triggers": [
+            0,
+            5166
+          ]
+        },
+        {
+          "lane": 3,
+          "length": 64,
+          "reference": [
+            0,
+            2610,
+            5169,
+            16167
+          ],
+          "firmware": [
+            0,
+            2584,
+            5168,
+            16167
+          ],
+          "reference_triggers": [
+            0,
+            5166
+          ]
+        }
+      ]
+    }
+  }
+}

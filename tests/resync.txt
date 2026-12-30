@@ -1,0 +1,41 @@
+# K4 is the interrupt divider, distinct from an ordinary R retrigger.
+wait 750
+listen
+turn K3 5
+turn K4 -9
+press SEL
+turn K4 8
+release SEL
+wait 1150
+where
+said R80 RESYNC DIVIDE BY 1 358.4 HZ
+shot resync.png
+turn K4 3
+wait 1150
+where
+said R83 RESYNC DIVIDE BY 4 89.6 HZ
+turn K4 11
+wait 1150
+where
+said R8E RESYNC DIVIDE BY 15 23.9 HZ
+turn K4 1
+wait 1150
+where
+said R8F RESYNC OFF FREE RUNNING
+shot resync-off.png
+press SEL
+turn K4 -1
+release SEL
+wait 1150
+where
+said R7F RETRIG
+tap ARP
+turn K3 14
+press SEL
+turn K4 8
+release SEL
+turn K4 2
+wait 1150
+where
+said R82 RESYNC DIVIDE BY 3 119.5 HZ
+shot resync-table.png

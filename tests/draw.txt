@@ -1,0 +1,109 @@
+# The 16 white keys on Wave are literal four-bit levels under SEQ.
+wait 600
+turn ALGO 2
+tap FX
+tap FX
+expect page 7
+expect row 0
+expect channel 2
+expect cell 7
+shot wave-before.png
+listen
+said sample 00 level 7
+press SEQ
+tapkey w0
+wait 150
+said Wrote sample 00 level 0 next 01
+expect row 1
+tapkey w4
+tapkey w8
+tapkey w12
+tapkey w15
+expect row 5
+shot levels.png
+wait 600
+tapkey w12
+tapkey w8
+tapkey w4
+expect row 8
+expect undo 1
+release SEQ
+expect page 7
+press SEL
+tapkey w0
+turn SELECT 31
+release SEL
+expect range 0
+expect row 31
+shot range.png
+press SEQ
+tapkey w15
+wait 150
+said Ramp from 00 Wrote sample 1F level 15
+shot ramp.png
+release SEQ
+expect undo 2
+expect row 31
+expect cell 15
+turn SELECT -15
+expect range -1
+expect row 16
+expect cell 8
+press SEQ
+tap OCT-
+expect row 0
+expect cell 0
+tap OCT+
+expect row 16
+expect octave 0
+release SEQ
+expect page 7
+# Undo and redo the ramp. Undo the first stroke as one action too.
+press SEL
+tap OCT-
+expect undo 1
+tap OCT-
+expect undo 0
+tap OCT+
+expect undo 1
+tap OCT+
+expect undo 2
+release SEL
+expect cell 8
+# Copy the entire wave to frame 01, then undo the paste.
+press SEL
+tapkey w15
+turn SELECT -31
+expect range 31
+expect row 0
+tap ENV
+release SEL
+expect range -1
+turn K2 1
+expect wave 1
+press SEL
+tap LFO
+release SEL
+expect cell 0
+turn SELECT 31
+expect cell 15
+expect undo 3
+press SEL
+tap OCT-
+release SEL
+expect undo 2
+turn K2 -1
+expect wave 0
+expect cell 15
+# Half swap does not alter the octave. STEP may be zero.
+press SEL
+turn PRESET -1
+release SEL
+press SEQ
+tap OCT-
+tapkey w2
+release SEQ
+expect page 7
+expect row 15
+expect cell 2
+expect octave 0

@@ -1,0 +1,80 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "tests": {
+    "fine": {
+      "cases": 512,
+      "reference_transfers": 2048,
+      "max_error_samples": 2,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "slices": {
+      "cases": 512,
+      "reference_transfers": 7538,
+      "max_error_samples": 2,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "motion": {
+      "cases": 168,
+      "reference_transfers": 3696,
+      "max_error_samples": 2,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "repeat": {
+      "cases": 16,
+      "reference_transfers": 720,
+      "max_error_samples": 2,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "long_seek": {
+      "cases": 12,
+      "reference_transfers": 2834,
+      "max_error_samples": 2,
+      "failed_cases": 0,
+      "failures": []
+    },
+    "mixer": {
+      "modes": {
+        "HARD": {
+          "levels": 31,
+          "samples": 2112,
+          "different": 0
+        },
+        "SOFT": {
+          "levels": 31,
+          "samples": 2112,
+          "different": 0
+        },
+        "FOLD": {
+          "levels": 31,
+          "samples": 2112,
+          "different": 0
+        },
+        "WRAP": {
+          "levels": 31,
+          "samples": 2112,
+          "different": 0
+        }
+      },
+      "failed_cases": 0
+    }
+  },
+  "edge_cases": {
+    "cases": 518,
+    "reference_transfers": 6048,
+    "max_error_samples": 2,
+    "failed_cases": 0,
+    "failures": []
+  },
+  "pages": {
+    "cases": 5240,
+    "reference_transfers": 39009,
+    "max_error_samples": 2,
+    "failed_cases": 0,
+    "failures": []
+  }
+}

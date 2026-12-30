@@ -1,0 +1,129 @@
+# Monitor the instrument currently being edited while holding a key.
+wait 600
+turn PRESET 1
+tap ENV
+expect page 3
+expect ins 1
+key 7 down 120
+wait 60
+expect monitor_inst 1
+expect monitor_duty 0
+turn K2 2
+expect monitor_duty 2
+key 7 up
+wait 80
+tap EDIT
+turn PRESET -1
+# Live mode white keys launch scenes. A double tap requests an early launch.
+press SEL
+tap SEQ
+release SEL
+expect page 10
+tapkey w0
+expect mode 3
+expect play 1
+expect at 0
+tapkey w1
+expect queued 1
+expect fast_queue 0
+tapkey w1
+expect fast_queue 1
+tapkey b4
+expect mask 1
+tapkey b8
+expect solo 0
+tapkey b8
+tapkey b4
+expect mask 0
+expect solo -1
+wait 1850
+expect at 1
+expect queued -1
+tapkey b3
+expect channel 3
+turn SELECT 1
+tap REC
+expect queued -2
+wait 2100
+expect running 1
+wait 1920
+expect running 0
+expect play 1
+tapkey b0
+expect running 1
+tap PLAY
+expect play 0
+tap HOME
+turn SELECT -2
+expect song 0
+tap EDIT
+# USB and TRS share note control. CC and bend messages hit the selected lane.
+midi USB 90 3c 66
+wait 20
+expect active 1
+expect key 60
+midi USB e0 00 50
+wait 20
+expect wheel 128
+midi USB b0 07 40
+wait 20
+expect volume 7
+midi USB b0 7b 00
+wait 20
+expect active 0
+expect wheel 0
+tap GLO
+turn SELECT 1
+turn K2 1
+expect midi_track 1
+midi TRS 92 41 70
+wait 20
+expect active 0
+turn ALGO 2
+expect active 1
+expect key 65
+midi TRS 82 41 00
+wait 65
+expect active 0
+turn ALGO -2
+turn K3 1
+expect send 1
+turn K1 1
+expect sync 1
+out
+tap PLAY
+wait 200
+expect_out USB fa 00 00
+expect_out USB 90 3c 7f
+expect clocks_out >4
+tap PLAY
+expect_out USB fc 00 00
+expect play 0
+# Only the selected MIDI clock input is allowed to drive transport.
+turn K1 1
+expect sync 2
+midi TRS fa 00 00
+wait 20
+expect play 0
+midi USB fa 00 00
+wait 20
+expect play 1
+expect tick 0
+midi USB f8 00 00
+wait 20
+midi USB f8 00 00
+wait 20
+midi TRS f8 00 00
+wait 20
+expect tick 2
+midi USB fc 00 00
+wait 20
+expect play 0
+turn K1 1
+expect sync 3
+midi TRS fa 00 00
+midi TRS f8 00 00
+wait 20
+expect tick 1
+wait 2100
+expect play 0

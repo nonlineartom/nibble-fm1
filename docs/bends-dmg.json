@@ -1,0 +1,77 @@
+{
+  "model": "dmg",
+  "tests": {
+    "PU1 FAST": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU2 FAST": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "WAV FAST": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU1 TICK": {
+      "cases": 144,
+      "samples": 8640,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU2 TICK": {
+      "cases": 144,
+      "samples": 8640,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "WAV TICK": {
+      "cases": 144,
+      "samples": 8640,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU1 STEP": {
+      "cases": 144,
+      "samples": 144,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU2 STEP": {
+      "cases": 144,
+      "samples": 144,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "WAV STEP": {
+      "cases": 144,
+      "samples": 144,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU1 DRUM": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "PU2 DRUM": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    },
+    "WAV DRUM": {
+      "cases": 144,
+      "samples": 14400,
+      "failed_cases": 0,
+      "examples": []
+    }
+  }
+}

@@ -1,0 +1,66 @@
+# White-key pairs share a pitch, selecting the two shift register lengths.
+wait 810
+listen
+turn ALGO 3
+tap ENV
+expect page 3
+expect ins 3
+expect channel 3
+wait 670
+press SEQ
+expect noise_base 48
+key 0 down 100
+wait 70
+expect nr43 23
+expect key 49
+expect noise_key 49
+expect dirty 0
+shot noise-pairs.png
+key 0 up
+key 2 down 100
+wait 60
+expect key 109
+expect nr43 31
+where
+said NR43 1F white key 2
+shot noise-short.png
+key 2 up
+tap OCT+
+expect octave 0
+expect noise_base 52
+key 26 down 110
+wait 50
+expect key 120
+expect nr43 8
+key 26 up
+tap OCT-
+expect noise_base 48
+turn SELECT -48
+expect noise_base 0
+key 0 down 80
+wait 50
+expect key 1
+expect nr43 215
+key 0 up
+turn SELECT 48
+key 2 down 90
+wait 60
+expect noise_key 109
+key 2 up
+release SEQ
+expect dirty 0
+expect page 3
+tap EDIT
+expect page 2
+# Row 01 is empty in the default noise part.
+press SEQ
+key 2 down 115
+wait 70
+key 2 up
+release SEQ
+expect row 1
+expect code 109
+expect instrument 3
+expect dirty 1
+shot noise-stamp.png
+

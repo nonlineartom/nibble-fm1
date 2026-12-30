@@ -1,0 +1,28 @@
+[
+  {
+    "chip": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "flash_operations": 103,
+    "tested_cuts": 103,
+    "checked_old": 103,
+    "checked_new": 0,
+    "completed_write_verified": true,
+    "crc_fallback": true,
+    "saved_after_recovery": true,
+    "unrelated_sectors_unchanged": true,
+    "guard_pages_intact": true
+  },
+  {
+    "chip": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "flash_operations": 103,
+    "tested_cuts": 103,
+    "checked_old": 103,
+    "checked_new": 0,
+    "completed_write_verified": true,
+    "crc_fallback": true,
+    "saved_after_recovery": true,
+    "unrelated_sectors_unchanged": true,
+    "guard_pages_intact": true
+  }
+]

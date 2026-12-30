@@ -1,0 +1,99 @@
+{
+  "package_sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+  "project_sha256": "7f018f33de83eb504c25c457010101f9a99342e651dfa37c44b205bd3bae0a28",
+  "save_sha256": "f9acbeb61710897ca623aa6315a2bb5cff26bd59ecc423c7e7c4c43c419cabe1",
+  "models": [
+    {
+      "chip": "p25q80",
+      "preview": true,
+      "audio": {
+        "dmg": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 5285,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 132332,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "92a00e40e61e53e2c57d42cc9e2dd03a6d8c670a216cdd65c950621902ef40d6",
+          "samples_checked": 352800,
+          "stems_sha256": "86a121aa5442164bf7ff20943fa4d392fa2fa3753030956399c0884f470a7228"
+        },
+        "cgb": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 5285,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 132332,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "ad939a9adc3524bbd5ca47729653ff7feff5e590ab09584f35efde5c08e5a09a",
+          "samples_checked": 352800,
+          "stems_sha256": "c189d4751336e4b1e949ca2080a398e8d412b1e4cd19864591ade1af984f0174"
+        }
+      }
+    },
+    {
+      "chip": "uc25hq80",
+      "preview": true,
+      "audio": {
+        "dmg": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 5285,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 132332,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "92a00e40e61e53e2c57d42cc9e2dd03a6d8c670a216cdd65c950621902ef40d6",
+          "samples_checked": 352800,
+          "stems_sha256": "86a121aa5442164bf7ff20943fa4d392fa2fa3753030956399c0884f470a7228"
+        },
+        "cgb": {
+          "usb": {
+            "channels_at_end": 6,
+            "packets": 5285,
+            "empty": 0,
+            "underruns": 0,
+            "requests": 0,
+            "responses": 0,
+            "reconnects": 0
+          },
+          "alignment": {
+            "lag_samples": 132332,
+            "samples": 88200,
+            "left": 1.0,
+            "right": 1.0
+          },
+          "sha256": "ad939a9adc3524bbd5ca47729653ff7feff5e590ab09584f35efde5c08e5a09a",
+          "samples_checked": 352800,
+          "stems_sha256": "c189d4751336e4b1e949ca2080a398e8d412b1e4cd19864591ade1af984f0174"
+        }
+      }
+    }
+  ]
+}

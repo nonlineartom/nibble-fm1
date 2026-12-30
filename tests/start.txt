@@ -1,0 +1,44 @@
+wait 800
+expect page 2
+expect note 60
+expect phrase 0
+expect bpm 125
+expect dirty 0
+tap PLAY
+expect play 1
+wav four.wav
+wait 4500
+wavstop
+expect peak_db_min -26
+tap PLAY
+expect play 0
+tap REC
+expect armed 1
+key 8 down 120
+wait 40
+expect key 61
+expect row 1
+key 8 up
+wait 60
+expect dirty 1
+tap REC
+expect armed 0
+turn SELECT -1
+expect note 61
+press SEL
+tap OCT-
+release SEL
+expect note 60
+expect dirty 0
+press SEL
+tap OCT+
+release SEL
+expect dirty 1
+expect note 61
+tap SAVE
+expect dirty 0
+expect slot 0
+reboot
+wait 600
+expect note 61
+expect slot 0

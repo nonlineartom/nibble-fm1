@@ -1,0 +1,68 @@
+[
+  {
+    "model": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "simulated_ms": 5100,
+    "audio_halves": 1630,
+    "max_render_us": 542,
+    "late_buffers": 0,
+    "ui_frames": 261,
+    "boots": 1,
+    "audio_peak_16bit": 6034,
+    "unknown_mmio_accesses": 1076,
+    "unknown_mmio_addresses": 2,
+    "unknown_mmio_operations": 3,
+    "reset_source_reads": 1,
+    "flash_control_reads": 645,
+    "flash_control_writes": 430,
+    "flash_windows": 215
+  },
+  {
+    "model": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "simulated_ms": 10300,
+    "audio_halves": 3422,
+    "max_render_us": 547,
+    "late_buffers": 0,
+    "ui_frames": 578,
+    "boots": 1,
+    "audio_peak_16bit": 9071,
+    "unknown_mmio_accesses": 1076,
+    "unknown_mmio_addresses": 2,
+    "unknown_mmio_operations": 3,
+    "reset_source_reads": 1,
+    "flash_control_reads": 645,
+    "flash_control_writes": 430,
+    "flash_windows": 215,
+    "simulator_comparison": {
+      "lag_samples": 54912,
+      "samples": 338688,
+      "left": 1.0,
+      "right": 1.0
+    },
+    "color": {
+      "model": "uc25hq80",
+      "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+      "simulated_ms": 10150,
+      "audio_halves": 3371,
+      "max_render_us": 559,
+      "late_buffers": 0,
+      "ui_frames": 569,
+      "boots": 1,
+      "audio_peak_16bit": 8198,
+      "unknown_mmio_accesses": 41,
+      "unknown_mmio_addresses": 2,
+      "unknown_mmio_operations": 3,
+      "reset_source_reads": 1,
+      "flash_control_reads": 24,
+      "flash_control_writes": 16,
+      "flash_windows": 8,
+      "simulator_comparison": {
+        "lag_samples": 84864,
+        "samples": 338688,
+        "left": 1.0,
+        "right": 1.0
+      }
+    }
+  }
+]

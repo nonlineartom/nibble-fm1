@@ -1,0 +1,204 @@
+{
+  "model": "dmg",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "replay": {
+    "held": {
+      "phrases": 288,
+      "length": 0,
+      "same_pitch": 1053,
+      "checkpoints": 6408,
+      "mismatches": 0,
+      "by_field": {
+        "counter": 0,
+        "countdown": 0,
+        "lfsr": 0,
+        "latch": 0
+      },
+      "bus_checkpoints": 12816,
+      "bus_mismatches": 0
+    },
+    "gated": {
+      "phrases": 288,
+      "length": 2,
+      "same_pitch": 1053,
+      "checkpoints": 6408,
+      "mismatches": 0,
+      "by_field": {
+        "counter": 0,
+        "countdown": 0
+      }
+    }
+  },
+  "development": {
+    "seed": 75631,
+    "triggers": 4060,
+    "within_two": 3748,
+    "mean_abs_samples": 0.769087,
+    "max_abs_samples": 19.620201,
+    "worst": {
+      "tempo": 99,
+      "phrase": 94,
+      "row": 2,
+      "delta": -19.620201110839844
+    },
+    "hit_examples": {
+      "closest": {
+        "tempo": 99,
+        "phrase": 29,
+        "row": 7,
+        "waveform": 0.9999296442822921,
+        "delta": -0.09827423095703125,
+        "noise": [
+          50,
+          5,
+          131
+        ]
+      },
+      "least_similar": {
+        "tempo": 168,
+        "phrase": 59,
+        "row": 0,
+        "waveform": -0.36275050852106694,
+        "delta": -1.8906631469726562,
+        "noise": [
+          60,
+          5,
+          97
+        ]
+      }
+    },
+    "all": {
+      "cases": 288,
+      "raw": 0.747728,
+      "one_sample": 0.636258,
+      "mean_abs_db": 0.062628,
+      "spectrum": 0.996584,
+      "worst_raw": 0.263074,
+      "worst_abs_db": 0.26531
+    },
+    "gated": {
+      "cases": 206,
+      "raw": 0.758728,
+      "one_sample": 0.657691,
+      "mean_abs_db": 0.063297,
+      "spectrum": 0.996389,
+      "worst_raw": 0.463736,
+      "worst_abs_db": 0.26531
+    },
+    "tempos": {
+      "131": {
+        "cases": 96,
+        "raw": 0.743061,
+        "one_sample": 0.617498,
+        "mean_abs_db": 0.068607,
+        "spectrum": 0.996892,
+        "worst_raw": 0.37364,
+        "worst_abs_db": 0.176339
+      },
+      "168": {
+        "cases": 96,
+        "raw": 0.76425,
+        "one_sample": 0.632397,
+        "mean_abs_db": 0.054301,
+        "spectrum": 0.996168,
+        "worst_raw": 0.263074,
+        "worst_abs_db": 0.26531
+      },
+      "99": {
+        "cases": 96,
+        "raw": 0.735872,
+        "one_sample": 0.65888,
+        "mean_abs_db": 0.064975,
+        "spectrum": 0.996693,
+        "worst_raw": 0.507565,
+        "worst_abs_db": 0.212254
+      }
+    }
+  },
+  "withheld": {
+    "seed": 613773,
+    "triggers": 4051,
+    "within_two": 3692,
+    "mean_abs_samples": 0.899205,
+    "max_abs_samples": 34.878174,
+    "worst": {
+      "tempo": 137,
+      "phrase": 62,
+      "row": 1,
+      "delta": 34.878173828125
+    },
+    "hit_examples": {
+      "closest": {
+        "tempo": 157,
+        "phrase": 62,
+        "row": 7,
+        "waveform": 0.9999077949754357,
+        "delta": -0.8354568481445312,
+        "noise": [
+          44,
+          9,
+          4
+        ]
+      },
+      "least_similar": {
+        "tempo": 137,
+        "phrase": 75,
+        "row": 0,
+        "waveform": -0.2240701772055778,
+        "delta": 0.5113754272460938,
+        "noise": [
+          60,
+          5,
+          131
+        ]
+      }
+    },
+    "all": {
+      "cases": 288,
+      "raw": 0.701852,
+      "one_sample": 0.604106,
+      "mean_abs_db": 0.065187,
+      "spectrum": 0.996617,
+      "worst_raw": 0.169031,
+      "worst_abs_db": 0.236351
+    },
+    "gated": {
+      "cases": 200,
+      "raw": 0.714913,
+      "one_sample": 0.624596,
+      "mean_abs_db": 0.067111,
+      "spectrum": 0.996371,
+      "worst_raw": 0.324074,
+      "worst_abs_db": 0.236351
+    },
+    "tempos": {
+      "107": {
+        "cases": 96,
+        "raw": 0.656814,
+        "one_sample": 0.497733,
+        "mean_abs_db": 0.06888,
+        "spectrum": 0.996788,
+        "worst_raw": 0.169031,
+        "worst_abs_db": 0.236351
+      },
+      "137": {
+        "cases": 96,
+        "raw": 0.73395,
+        "one_sample": 0.61654,
+        "mean_abs_db": 0.064741,
+        "spectrum": 0.996684,
+        "worst_raw": 0.450448,
+        "worst_abs_db": 0.198503
+      },
+      "157": {
+        "cases": 96,
+        "raw": 0.71479,
+        "one_sample": 0.698045,
+        "mean_abs_db": 0.061941,
+        "spectrum": 0.996381,
+        "worst_raw": 0.416564,
+        "worst_abs_db": 0.203648
+      }
+    }
+  }
+}

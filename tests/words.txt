@@ -1,0 +1,60 @@
+# Verify the speech page, including live releases and the last code.
+wait 810
+listen
+turn ALGO 2
+turn PRESET 100
+wait 180
+said Patch 40 speech
+tap ENV
+expect ins 64
+tap FX
+expect page 12
+wait 870
+where
+said Word 00
+shot word.png
+key 2 down 110
+wait 60
+expect active 1
+expect key 1
+key 2 up
+wait 480
+expect active 0
+turn PRESET 2
+wait 160
+where
+said word end
+turn K1 1
+wait 170
+where
+said AA- duration 6
+turn K2 -6
+wait 180
+where
+said duration 0
+key 4 down 118
+wait 730
+expect active 1
+expect key 3
+key 4 up
+wait 120
+expect active 0
+turn K1 80
+wait 160
+where
+said ZZ- duration 0
+key 4 down 118
+wait 34
+expect active 1
+wait 220
+expect active 0
+key 4 up
+press SEL
+tap FX
+release SEL
+wait 160
+where
+said word end
+tap ENV
+expect page 3
+

@@ -1,0 +1,26 @@
+[
+  {
+    "chip": "p25q80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "flash_operations": 203,
+    "tested_cuts": 203,
+    "checked_old": 200,
+    "checked_new": 3,
+    "first_observed_new": 201,
+    "crc_fallback": true,
+    "saved_after_recovery": true,
+    "unrelated_sectors_unchanged": true
+  },
+  {
+    "chip": "uc25hq80",
+    "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+    "flash_operations": 203,
+    "tested_cuts": 203,
+    "checked_old": 200,
+    "checked_new": 3,
+    "first_observed_new": 201,
+    "crc_fallback": true,
+    "saved_after_recovery": true,
+    "unrelated_sectors_unchanged": true
+  }
+]

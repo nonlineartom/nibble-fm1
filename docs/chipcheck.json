@@ -1,0 +1,339 @@
+{
+  "rom_sha256": "11dcf76dfed50279dfa82314951874f6eb962b442ac902781f999bfd31af9786",
+  "reference_sha256": "511467aef585d531a0cdb53bbc53f17f15c5ce8297d1ea39aa184f78ed0e5251",
+  "rate": 44100,
+  "frames_on": 72,
+  "frames_gap": 24,
+  "compare_samples": [
+    5000,
+    33000
+  ],
+  "models": {
+    "dmg": {
+      "Square": {
+        "start_sample": 760,
+        "active_samples": 53147,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.956757,
+          "correlation": 0.999911,
+          "reference_lag_samples": 1.3125,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.961402,
+          "correlation": 0.99995,
+          "reference_lag_samples": 1.1875,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.999636,
+          "correlation": 0.999974,
+          "reference_lag_samples": 0.125,
+          "level_difference_db": -0.0
+        }
+      },
+      "Narrow pulse": {
+        "start_sample": 71642,
+        "active_samples": 53147,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.870108,
+          "correlation": 0.999972,
+          "reference_lag_samples": 1.5625,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.878929,
+          "correlation": 0.999957,
+          "reference_lag_samples": 1.5,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.999297,
+          "correlation": 0.999935,
+          "reference_lag_samples": 0.0625,
+          "level_difference_db": 0.0
+        }
+      },
+      "Second pulse": {
+        "start_sample": 142524,
+        "active_samples": 53147,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.927074,
+          "correlation": 0.999942,
+          "reference_lag_samples": 1.5625,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.93992,
+          "correlation": 0.999975,
+          "reference_lag_samples": 1.3125,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.997699,
+          "correlation": 0.999958,
+          "reference_lag_samples": 0.1875,
+          "level_difference_db": 0.0
+        }
+      },
+      "Four-bit wave": {
+        "start_sample": 213409,
+        "active_samples": 53144,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.999357,
+          "correlation": 0.999985,
+          "reference_lag_samples": 0.4375,
+          "level_difference_db": -0.023
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.979563,
+          "correlation": 0.999806,
+          "reference_lag_samples": 6.0,
+          "level_difference_db": -0.022
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.981641,
+          "correlation": 0.999824,
+          "reference_lag_samples": -5.5,
+          "level_difference_db": -0.001
+        }
+      },
+      "Long noise": {
+        "start_sample": 284288,
+        "active_samples": 53147,
+        "matched_setting": 5,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.994805,
+          "correlation": 0.997292,
+          "reference_lag_samples": 0.0625,
+          "level_difference_db": -0.08
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.726939,
+          "correlation": 0.997511,
+          "reference_lag_samples": 0.5,
+          "level_difference_db": -0.08
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.770116,
+          "correlation": 0.999722,
+          "reference_lag_samples": -0.4375,
+          "level_difference_db": -0.0
+        }
+      },
+      "Short noise": {
+        "start_sample": 355170,
+        "active_samples": 53147,
+        "matched_setting": 13,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.832488,
+          "correlation": 0.997438,
+          "reference_lag_samples": 0.375,
+          "level_difference_db": -0.081
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.724417,
+          "correlation": 0.997484,
+          "reference_lag_samples": 0.5,
+          "level_difference_db": -0.081
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.982609,
+          "correlation": 0.999951,
+          "reference_lag_samples": -0.125,
+          "level_difference_db": 0.0
+        }
+      },
+      "Fast noise": {
+        "start_sample": 426052,
+        "active_samples": 53146,
+        "matched_setting": 0,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.87514,
+          "correlation": 0.980817,
+          "reference_lag_samples": -0.3125,
+          "level_difference_db": 0.025
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.423899,
+          "correlation": 0.980737,
+          "reference_lag_samples": 0.6875,
+          "level_difference_db": 0.027
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.080256,
+          "correlation": 0.998967,
+          "reference_lag_samples": -1.0,
+          "level_difference_db": -0.002
+        }
+      }
+    },
+    "cgb": {
+      "Square": {
+        "start_sample": 760,
+        "active_samples": 53147,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.978773,
+          "correlation": 0.999968,
+          "reference_lag_samples": 0.8125,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.946694,
+          "correlation": 0.999937,
+          "reference_lag_samples": 1.5,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.983982,
+          "correlation": 0.999979,
+          "reference_lag_samples": -0.6875,
+          "level_difference_db": -0.0
+        }
+      },
+      "Narrow pulse": {
+        "start_sample": 71643,
+        "active_samples": 53146,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.849481,
+          "correlation": 0.999956,
+          "reference_lag_samples": 1.8125,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.951294,
+          "correlation": 0.999981,
+          "reference_lag_samples": 0.8125,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.931497,
+          "correlation": 0.999987,
+          "reference_lag_samples": 1.0,
+          "level_difference_db": -0.0
+        }
+      },
+      "Second pulse": {
+        "start_sample": 142525,
+        "active_samples": 53146,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.953144,
+          "correlation": 0.999969,
+          "reference_lag_samples": 1.125,
+          "level_difference_db": -0.024
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.981291,
+          "correlation": 0.999972,
+          "reference_lag_samples": 0.625,
+          "level_difference_db": -0.024
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.989693,
+          "correlation": 0.999955,
+          "reference_lag_samples": 0.4375,
+          "level_difference_db": -0.0
+        }
+      },
+      "Four-bit wave": {
+        "start_sample": 213410,
+        "active_samples": 53143,
+        "matched_setting": 298,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.99994,
+          "correlation": 0.999995,
+          "reference_lag_samples": 0.125,
+          "level_difference_db": -0.023
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.982267,
+          "correlation": 0.999823,
+          "reference_lag_samples": 5.3125,
+          "level_difference_db": -0.022
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.982723,
+          "correlation": 0.99983,
+          "reference_lag_samples": -5.1875,
+          "level_difference_db": -0.001
+        }
+      },
+      "Long noise": {
+        "start_sample": 284288,
+        "active_samples": 53147,
+        "matched_setting": 5,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.792875,
+          "correlation": 0.997405,
+          "reference_lag_samples": 0.4375,
+          "level_difference_db": -0.081
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.909844,
+          "correlation": 0.996745,
+          "reference_lag_samples": 0.25,
+          "level_difference_db": -0.081
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.971272,
+          "correlation": 0.998952,
+          "reference_lag_samples": 0.125,
+          "level_difference_db": 0.0
+        }
+      },
+      "Short noise": {
+        "start_sample": 355170,
+        "active_samples": 53147,
+        "matched_setting": 13,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.809855,
+          "correlation": 0.996407,
+          "reference_lag_samples": 0.4375,
+          "level_difference_db": -0.081
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.969027,
+          "correlation": 0.996452,
+          "reference_lag_samples": 0.125,
+          "level_difference_db": -0.081
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.923027,
+          "correlation": 0.999968,
+          "reference_lag_samples": 0.25,
+          "level_difference_db": 0.0
+        }
+      },
+      "Fast noise": {
+        "start_sample": 426052,
+        "active_samples": 53147,
+        "matched_setting": 0,
+        "tracker_to_nibble": {
+          "unshifted_correlation": 0.749151,
+          "correlation": 0.981334,
+          "reference_lag_samples": 0.4375,
+          "level_difference_db": 0.022
+        },
+        "direct_to_nibble": {
+          "unshifted_correlation": 0.843304,
+          "correlation": 0.981959,
+          "reference_lag_samples": 0.3125,
+          "level_difference_db": 0.022
+        },
+        "tracker_to_direct": {
+          "unshifted_correlation": 0.98419,
+          "correlation": 0.998382,
+          "reference_lag_samples": 0.125,
+          "level_difference_db": -0.0
+        }
+      }
+    }
+  }
+}

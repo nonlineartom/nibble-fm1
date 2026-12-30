@@ -1,0 +1,52 @@
+{
+  "package": "FM-1_74200",
+  "sha256": "73b73a4c73b46db2fad8b8779dc0b8006e8e4f03274ef883e0c89579cdb04099",
+  "package_bytes": 616561,
+  "build_id": "18EE65F0",
+  "hardware": {
+    "models": [
+      "FM-1"
+    ],
+    "flash": [
+      "856014",
+      "B36014"
+    ],
+    "features": [
+      "usb-audio-in",
+      "usb-audio-out",
+      "velocity",
+      "pressure",
+      "screen-reader",
+      "screen-mirror",
+      "companion"
+    ]
+  },
+  "sizes": {
+    "flash": 465108,
+    "ram": 44740,
+    "pool": 365456,
+    "ramtext": 3740,
+    "app_slot": 581564
+  },
+  "main_stack_bytes": {
+    "bound": 1544,
+    "budget": 24320
+  },
+  "interrupt_stack_bytes": {
+    "bound": 2208,
+    "budget": 7936
+  },
+  "sram_bytes": {
+    "used": 413936,
+    "total": 475136,
+    "free": 61200
+  },
+  "cpu": {
+    "platform_load_check": true,
+    "wave_advance": [
+      "r1_r0 = r1 * r0 (u)",
+      "r1_r0 >>= 21",
+      "rts"
+    ]
+  }
+}

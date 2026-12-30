@@ -1,0 +1,8 @@
+#!/bin/sh
+# SPDX-License-Identifier: MPL-2.0
+set -eu
+cd "$(dirname "$0")/.."
+cache="${NIBBLE_CACHE:-$PWD/../.cache/nibble}"
+tools/check-gates
+"$cache/base/.venv/bin/python" tests/native_compare.py --embed
+exec "$cache/base/.venv/bin/python" tools/package.py "$@"
