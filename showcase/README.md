@@ -35,6 +35,12 @@ node showcase/check.cjs
 
 The capture script accepts `cover`, `panels` or `bench` to regenerate one loop. It writes frames to `build/showcase` and the GIFs and static alternatives to [docs/media](../docs/media). The [site test](check.cjs) starts a loopback server under the same project path as GitHub Pages. It exercises audio, saving, project export, solo channels, both chip models, blind mode and every example. The local run also simulates a missing and a damaged recording to check the cancel and retry controls. Run `node showcase/check.cjs https://nonlineartom.github.io/nibble-fm1/` to exercise the live site. Both tests check that a local WAV aligns correctly without sending the file over the network. The release checks in [Building](../docs/Building.md) cover the native firmware separately.
 
+## Guest preview
+
+The [preview builder](preview.py) makes a separate version for shared hosting. Run `python3 showcase/preview.py` after building the Pages site. The three files in `build/guest` correspond to the public [preview branch](https://github.com/nonlineartom/nibble-fm1/tree/preview).
+
+The guest player keeps slots in memory until reload. It disables imports, Web MIDI and hardware transfers. Use **Export** to keep a project. The listening bench gets only the requested recording IDs from [the first published commit](https://github.com/nonlineartom/nibble-fm1/tree/cde713b29b201dba7b8d6360baa8a7b75c26c173/audio) through GitHub's raw file service. The browser omits credentials, rejects redirects and verifies the decompressed PCM against its expected SHA-256. The offline files support local imports and persistent slots.
+
 ## Deployment
 
 GitHub Pages publishes the root of the dedicated `gh-pages` branch. It contains the generated files from `build/pages`, including `.nojekyll`, and the manual publishing workflow. The main branch contains source, documentation, measurements, animations and the release manifest. The downloadable RC1 archive is the original offline distribution with its own local guide.
