@@ -1,8 +1,6 @@
 # How close is Nibble to the cartridge?
 
-[Listen and switch A/B](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html) · [Play or edit the project](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/index.html) · [Repeat the tests](Building.md)
-
-The guest links open the public GitHub files through raw.githack.com. Choose **Open the page**. Export songs before closing the preview. For persistent slots, MIDI and file imports use the [offline player](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble.html) and [full bench](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Compare.html).
+[Listen and switch A/B](https://nonlineartom.github.io/nibble-fm1/Compare.html) · [Play or edit the project](https://nonlineartom.github.io/nibble-fm1/) · [Repeat the tests](Building.md)
 
 The primary target is **Little Sound Dj 9.4.2 on the original Game Boy**. Five comparisons separate the sequencer, digital oscillators, output filtering and FM-1 implementation.
 
@@ -20,7 +18,7 @@ There was **no physical FM-1, Game Boy or cartridge attached**. The default side
 
 ## First listen
 
-Open [Compare.html](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html) in a desktop browser. Start with BIT TEST, switch sources while it plays, then try the four-bit wave and the fastest noise. The scene is a short exercise written for this project. For an independent listen, open [Bit-Test.lsdsng](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.lsdsng) in a fresh save with your own tracker. The paired [Bit-Test.nib](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.nib) is directly editable in Nibble. The [stereo](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.wav) and [six-channel](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test-6ch.wav) renders are from the offline player.
+Open [Compare.html](https://nonlineartom.github.io/nibble-fm1/Compare.html) in a desktop browser. Start with BIT TEST, switch sources while it plays, then try the four-bit wave and the fastest noise. The scene is a short exercise written for this project. For an independent listen, open [Bit-Test.lsdsng](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.lsdsng) in a fresh save with your own tracker. The paired [Bit-Test.nib](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.nib) is directly editable in Nibble. The [stereo](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test.wav) and [six-channel](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Bit-Test-6ch.wav) renders are from the offline player.
 
 Choose **FM-1 sim** above the plot to put the compiled FM-1 output on B and the unchanged tracker on A. **Mix** switches B back to the engine at full gain. Choose **Match level** to attenuate the louder take during playback only. Both channels receive the same factor, calculated from the RMS of all samples. The plots, measurements and downloads retain their original levels. This helps remove the master volume cue in an eight-trial blind test. Equal RMS does not guarantee equal perceived loudness.
 
@@ -138,7 +136,7 @@ Timers beyond the keyboard range can reach frequencies too high to hear. At the 
 
 ### Direct register tests
 
-Open **Square** through **Fast noise** in the [listening bench](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html). **LSDj DMG** and **LSDj CGB** play a single phrase event in the original tracker. **Chip DMG** and **Chip CGB** run [Chip-Check.gb](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Chip-Check.gb), our standalone Game Boy program. The model stays fixed when switching between tracker and direct. B plays the FM-1 synth with the corresponding timer profile and the DMG output filter. Try the four-bit wave first, then the fast noise. Inspect the first few milliseconds as well as the held sound.
+Open **Square** through **Fast noise** in the [listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html). **LSDj DMG** and **LSDj CGB** play a single phrase event in the original tracker. **Chip DMG** and **Chip CGB** run [Chip-Check.gb](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Chip-Check.gb), our standalone Game Boy program. The model stays fixed when switching between tracker and direct. B plays the FM-1 synth with the corresponding timer profile and the DMG output filter. Try the four-bit wave first, then the fast noise. Inspect the first few milliseconds as well as the held sound.
 
 ![Direct CGB comparison](screens/direct.png)
 
@@ -171,7 +169,7 @@ The first three comparisons below allow one fixed offset. The direct pulse and w
 
 ### Inside the sound chip
 
-On the [four-bit wave](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#four-bit-wave) choose **LSDj DMG** or **Chip DMG**, then open **Inspect digital levels**. You can also inspect both shapes of [Key Waves](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#key-waves). Click a change in the plot or step through the transitions with the arrows. **Largest gap** magnifies a single transition. **Show pattern** returns to the wider view.
+On the [four-bit wave](https://nonlineartom.github.io/nibble-fm1/Compare.html#four-bit-wave) choose **LSDj DMG** or **Chip DMG**, then open **Inspect digital levels**. You can also inspect both shapes of [Key Waves](https://nonlineartom.github.io/nibble-fm1/Compare.html#key-waves). Click a change in the plot or step through the transitions with the arrows. **Largest gap** magnifies a single transition. **Show pattern** returns to the wider view.
 
 ![Steady triangle wave at the two converter inputs](screens/pins.png)
 
@@ -277,7 +275,7 @@ For pulse 1, the register value is 0x6D7, so the Game Boy timer gives 131072 ÷ 
 
 ### Low pulse and the output stage
 
-Choose **Low pulse** in [Compare](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html). A plays a sustained 50% pulse from LSDj 9.4.2 on the DMG-B model. B switches the firmware’s stereo amplifier between DMG, Pocket and Color. The same low C sounds quite different through those filters. The game clock setting stays fixed. In the tracker the envelope is A0, which writes A8 to NR12 for a constant level of ten. Period 2004 gives 65.4052 Hz. [LSDj comparison](mix-dmg.json)
+Choose **Low pulse** in [Compare](https://nonlineartom.github.io/nibble-fm1/Compare.html). A plays a sustained 50% pulse from LSDj 9.4.2 on the DMG-B model. B switches the firmware’s stereo amplifier between DMG, Pocket and Color. The same low C sounds quite different through those filters. The game clock setting stays fixed. In the tracker the envelope is A0, which writes A8 to NR12 for a constant level of ten. Period 2004 gives 65.4052 Hz. [LSDj comparison](mix-dmg.json)
 
 ![Switching output profiles on a single pulse](screens/amps.png)
 
@@ -359,7 +357,7 @@ The exported Pulse Sweep save uses ten blocks. As a control, the test splits the
 | CGB-E | 4 | 16 | 768 | 2 | 4,976 | 2 |
 <!-- end sweep-clock -->
 
-[DMG-B commands](sweep-change-dmg.json) · [CGB-E commands](sweep-change-cgb.json) · [DMG-B tempos](tempo-gates-dmg.json) · [CGB-E tempos](tempo-gates-cgb.json) · [Listen to an S sequence](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#pulse-sweep)
+[DMG-B commands](sweep-change-dmg.json) · [CGB-E commands](sweep-change-cgb.json) · [DMG-B tempos](tempo-gates-dmg.json) · [CGB-E tempos](tempo-gates-cgb.json) · [Listen to an S sequence](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-sweep)
 
 #### Pitch limits
 
@@ -593,7 +591,7 @@ Read pairs as DMG / CGB. Each entry is an average across recordings. **At trigge
 
 ### Retriggering a live oscillator
 
-[Pulse restart](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#pulse-restart) plays A♯2 with R80. Listen to the same row on both chips. The low pulse peaks at about 90 Hz on DMG and 134 Hz on Color. [Wave restart](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#wave-restart) plays A2 with R84. Here the strongest component changes from 215 Hz to 143 Hz. [Start timing](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#start-timing) makes a difference audible even between two runs of LSDj alone. Compare A with B, then choose **Wait 6 frames**. Only the time before Play changes. Each pair starts at the first note.
+[Pulse restart](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-restart) plays A♯2 with R80. Listen to the same row on both chips. The low pulse peaks at about 90 Hz on DMG and 134 Hz on Color. [Wave restart](https://nonlineartom.github.io/nibble-fm1/Compare.html#wave-restart) plays A2 with R84. Here the strongest component changes from 215 Hz to 143 Hz. [Start timing](https://nonlineartom.github.io/nibble-fm1/Compare.html#start-timing) makes a difference audible even between two runs of LSDj alone. Compare A with B, then choose **Wait 6 frames**. Only the time before Play changes. Each pair starts at the first note.
 
 ![The two versions of the B3 triangle with immediate Play](screens/restart.png)
 
@@ -654,7 +652,7 @@ A noise pattern can have a broad spectrum with a different highest bin. At a wav
 
 ### Pulse Sweep
 
-[Play the comparison](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#pulse-sweep) or [try the patch](Playing.md#hear-a-pulse-sweep). This is one C4 on PU1. The first command makes the pitch rise. Two S08 commands reverse the motion twice. The final S27 turns sweep off. Select a row to hear the change or drag through the two timer traces. Save CSV includes the dividers and their corresponding frequencies. A zero divider indicates that the channel went silent.
+[Play the comparison](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-sweep) or [try the patch](Playing.md#hear-a-pulse-sweep). This is one C4 on PU1. The first command makes the pitch rise. Two S08 commands reverse the motion twice. The final S27 turns sweep off. Select a row to hear the change or drag through the two timer traces. Save CSV includes the dividers and their corresponding frequencies. A zero divider indicates that the channel went silent.
 
 ![Four S commands with two pitch traces](screens/pulse-sweep.png)
 
@@ -680,7 +678,7 @@ A noise pattern can have a broad spectrum with a different highest bin. At a wav
 
 ### Key Waves
 
-[Listen to Key Waves](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#key-waves) or [change it yourself](Playing.md#hear-two-frames-in-one-note). The two shapes were entered with the same controls you can use on the FM-1. The [keyboard script](../tests/keywaves.cjs) draws 32 four-bit levels on frame 00, draws the next 32 on frame 01, plays A4 into row 00 and sets F01 on row 08. No other instrument plays.
+[Listen to Key Waves](https://nonlineartom.github.io/nibble-fm1/Compare.html#key-waves) or [change it yourself](Playing.md#hear-two-frames-in-one-note). The two shapes were entered with the same controls you can use on the FM-1. The [keyboard script](../tests/keywaves.cjs) draws 32 four-bit levels on frame 00, draws the next 32 on frame 01, plays A4 into row 00 and sets F01 on row 08. No other instrument plays.
 
 ![The 32 levels of the triangle](screens/triangle.png) ![The second frame](screens/ramp-second.png) ![F01 on the simulated FM-1 display](screens/wave-board.png)
 
@@ -977,7 +975,7 @@ The [panel test](../tests/width.cjs) tries four widths at four octaves on two ch
 
 #### Noise pairs on the keys
 
-[Listen to Noise pairs](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#noise-pairs) or [play the same notes on the keyboard](Playing.md#choose-a-noise-pair). The [key test](../tests/noise_keys.cjs) covers 128 physical-key gestures per chip model, including the overlap in the final bank. All 120 distinct short and long noise labels agree with the [tracker’s display](../tests/reference/labels_test.py). The corresponding NR43 values match its register writes.
+[Listen to Noise pairs](https://nonlineartom.github.io/nibble-fm1/Compare.html#noise-pairs) or [play the same notes on the keyboard](Playing.md#choose-a-noise-pair). The [key test](../tests/noise_keys.cjs) covers 128 physical-key gestures per chip model, including the overlap in the final bank. All 120 distinct short and long noise labels agree with the [tracker’s display](../tests/reference/labels_test.py). The corresponding NR43 values match its register writes.
 
 ![White-key noise comparisons and spectrum scores](screens/noise-bench.png)
 
@@ -998,7 +996,7 @@ These are separate strikes. The [capture code](../tests/reference/noise_contact.
 
 #### Synth banks on the keys
 
-[Play Synth keys](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html#synth-keys) or [try the controls](Playing.md#play-the-synth-banks). On Bit Test, holding SEQ in REED’s first instrument group assigns one complete synth to each of the 16 white keys. [The key test](../tests/wave_keys.cjs) also plays every frame separately in Manual. In playback the selection changes the next instrument trigger. During stopped, isolated audition the first tick starts with the key strike. A note held on another voice keeps its clock.
+[Play Synth keys](https://nonlineartom.github.io/nibble-fm1/Compare.html#synth-keys) or [try the controls](Playing.md#play-the-synth-banks). On Bit Test, holding SEQ in REED’s first instrument group assigns one complete synth to each of the 16 white keys. [The key test](../tests/wave_keys.cjs) also plays every frame separately in Manual. In playback the selection changes the next instrument trigger. During stopped, isolated audition the first tick starts with the key strike. A note held on another voice keeps its clock.
 
 ![Per-bank timbre and transfer timing](screens/synth-bench.png)
 

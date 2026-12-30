@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/index.html">
+  <a href="https://nonlineartom.github.io/nibble-fm1/">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/nibble.png">
       <img src="docs/media/nibble.gif" width="100%" alt="Play Nibble in your browser. The FM-1 display advances through a phrase as the keys light up and the four channel traces move.">
@@ -7,17 +7,17 @@
   </a>
 </p>
 <p align="center">
-  <strong><a href="https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/index.html">Play now</a></strong> ·
-  <a href="https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html">Listen A/B</a> ·
+  <strong><a href="https://nonlineartom.github.io/nibble-fm1/">Play now</a></strong> ·
+  <a href="https://nonlineartom.github.io/nibble-fm1/Compare.html">Listen A/B</a> ·
   <a href="https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1">Get RC1</a> ·
   <a href="docs/Playing.md">Manual</a>
 </p>
 
 **Nibble is custom firmware for the M-VAVE FM-1.** It puts Little Sound Dj’s song, chain and phrase workflow under your fingers. The two pulse channels, four-bit wave channel and noise generator share the same C engine in the browser and on the synth.
 
-[Play the guest version](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/index.html) · Choose **Open the page** on raw.githack.com, then press <kbd>Space</kbd> or tap **PLAY**. This preview runs the [GitHub files](https://github.com/nonlineartom/nibble-fm1/tree/preview) without installing anything. **Export** before closing or refreshing to keep your song.
+[Open the simulator](https://nonlineartom.github.io/nibble-fm1/) and press <kbd>Space</kbd> or tap **PLAY**. You can edit the example while it runs. No installation, hardware or ROM required.
 
-**Want the full version?** Download [Nibble.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble.html) (1 MiB) and [Compare.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Compare.html) to the same folder and open them in Chrome. Use these for persistent slots, importing files, MIDI and hardware transfers.
+**Prefer to play offline?** Download [Nibble.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble.html) (1 MiB) and [Compare.html](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Compare.html) to the same folder. Open `Nibble.html` in Chrome. **Listen A/B** opens the other file.
 
 > [!IMPORTANT]
 > **1.0 RC1** has passed tests on two emulated FM-1 flash chips. Installation on a physical unit is still unverified. Read the [backup and hardware notes](docs/Hardware.md) before trying the firmware.
@@ -27,7 +27,7 @@
 1. Stop playback. Choose **New → Blank song**. Press <kbd>Enter</kbd> to arm recording.
 2. Play a few white keys, or type <kbd>Z</kbd> <kbd>X</kbd> <kbd>C</kbd> <kbd>V</kbd> <kbd>B</kbd> <kbd>N</kbd> <kbd>M</kbd>. Each note advances one row.
 3. Press <kbd>Enter</kbd> again, then <kbd>Space</kbd>. Use <kbd>→</kbd> to move to the next voice. Arm recording again to overdub.
-4. Choose **Export → Project file** for a portable `.nib`. **SAVE** keeps a slot until you reload the guest version.
+4. Choose **Export → Project file** for a portable `.nib`. **SAVE** keeps a slot in this browser.
 
 ## Keys and knobs
 
@@ -48,14 +48,14 @@ The FM-1 also supplies [velocity and pressure](docs/Playing.md#try-velocity-and-
 
 ## Hear it against LSDj
 
-<a href="https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html">
+<a href="https://nonlineartom.github.io/nibble-fm1/Compare.html">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="docs/media/compare.png">
     <img src="docs/media/compare.gif" width="100%" alt="Open the listening bench. A shared playhead runs across the LSDj 9.4.2 and compiled FM-1 waveforms for Bit Test.">
   </picture>
 </a>
 
-Open the **[listening bench](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html)**, choose **FM-1 sim**, tick **Match level** and play. Press <kbd>A</kbd> and <kbd>B</kbd> to switch without restarting. Try **Pulse Sweep**, **Key Waves** or the eight-round blind test.
+Open the **[listening bench](https://nonlineartom.github.io/nibble-fm1/Compare.html)**, choose **FM-1 sim**, tick **Match level** and play. Press <kbd>A</kbd> and <kbd>B</kbd> to switch without restarting. Try [Pulse Sweep](https://nonlineartom.github.io/nibble-fm1/Compare.html#pulse-sweep), [Key Waves](https://nonlineartom.github.io/nibble-fm1/Compare.html#key-waves) or the eight-round blind test.
 
 **A** is the unmodified [LSDj 9.4.2](https://www.littlesounddj.com/lsd/latest/rom_images/stable/) running in [SameBoy](https://github.com/LIJI32/SameBoy/releases/tag/v1.0.5). **B** in FM-1 sim mode is the compiled firmware running in [fm1-emu](https://github.com/joakimeriksson/fm1-emu). Both played the same 64 rows of *Bit Test*. All 104 pitch and noise settings matched on both Game Boy models.
 
@@ -95,6 +95,6 @@ tools/setup --browser
 tools/test --quick
 ```
 
-See the [prerequisites](docs/Building.md#build) first. The [22 built-in comparisons](https://raw.githack.com/nonlineartom/nibble-fm1/fef456d7d8383c8e38080449a8aa31ebdb8067e8/Compare.html) need no cartridge software. Comparing a song of your own requires [your own copy of LSDj](docs/Authenticity.md#compare-your-own-song). Open the downloaded Compare.html for that test. It runs locally in your tab.
+See the [prerequisites](docs/Building.md#build) first. The [22 built-in comparisons](https://nonlineartom.github.io/nibble-fm1/Compare.html) need no cartridge software. Comparing a song of your own requires [your own copy of LSDj](docs/Authenticity.md#compare-your-own-song). That comparison runs locally in your tab.
 
 [MPL 2.0](LICENSE) · [Credits and third-party notices](NOTICE.md) · Independent of M-VAVE, Nintendo and Little Sound Dj.
