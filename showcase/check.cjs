@@ -30,6 +30,43 @@ async function serve() {
   return site
 }
 
+// Exercise missing or corrupt responses on loopback. Do not send intentionally
+// failed requests to the public host. The existing pair must remain playable.
+async function testRecovery(browser, url) {
+  const p = await browser.newPage({ viewport: { width: 390, height: 844 } })
+  const errors = []
+  p.on('pageerror', e => errors.push(e.message))
+  p.setDefaultTimeout(10000)
+  let responses = 0
+  const clips = '**/audio/*.bin'
+  await p.route(clips, route => {
+    responses++
+    return route.fulfill({ status: 404, body: '' })
+  })
+  await p.goto(url + 'Compare.html#pulse-sweep')
+  const dialog = p.locator('#load-media[data-state=error]')
+  await dialog.waitFor()
+  assert.match(await dialog.textContent(), /Audio request failed \(404\)/)
+  assert(await dialog.locator('a').isVisible())
+  assert.equal(await p.evaluate(() => testIndex), 0)
+  assert(responses > 0)
+  await p.click('#cancel-media')
+  await p.click('#play')
+  await p.waitForFunction(() => audio.state === 'running' && position() > 0.1)
+  await p.click('#play')
+  await p.unroute(clips)
+  await p.route(clips, route => route.fulfill({ status: 200, body: 'incomplete' }))
+  await p.locator('#library button').nth(19).click()
+  await dialog.waitFor()
+  assert.match(await dialog.textContent(), /Downloaded audio is incomplete/)
+  await p.unroute(clips)
+  await p.click('#retry-media')
+  await p.waitForFunction(() => testIndex === 19 && !document.getElementById('load-media').open)
+  assert.deepEqual(errors, [])
+  await p.close()
+  console.log('Missing and damaged audio, cancel, fallback playback and retry passed.')
+}
+
 async function test(browser, url) {
   const failures = [],
     requests = []
@@ -60,7 +97,8 @@ async function test(browser, url) {
   const shot = (page, name) =>
     page.screenshot({ path: path.join(shotDir, name + '.png'), fullPage: true })
   const fits = page => page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)
-  await p.goto(url)
+  const landing = await p.goto(url)
+  assert(landing?.ok(), `Simulator returned HTTP ${landing?.status()} at ${url}`)
   await p.waitForFunction(() => state?.[0] === 2)
   assert.equal(await p.locator('#song').textContent(), 'BIT TEST')
   assert.deepEqual(
@@ -164,7 +202,36 @@ async function test(browser, url) {
       assert(lengths[0] >= 44100)
     }
   }
+  // A few software-only clips in the original export are replaced at startup
+  // by the USB captures from the compiled package. Check all reachable IDs.
+  const reachable = await q.evaluate(() => {
+    const ids = new Set()
+    for (const t of takes) {
+      const variants = [t, ...(t.alternates || []), ...(t.voices || [])]
+      if (t.color) variants.push(t.color, ...(t.color.voices || []))
+      for (const take of variants) {
+        for (const id of take?.data || []) {
+          if (id?.startsWith('@')) ids.add('audio/' + id.slice(1) + '.bin')
+        }
+      }
+    }
+    return [...ids]
+  })
+  assert.deepEqual(
+    reachable.filter(name => !requests.includes(name)),
+    [],
+  )
   console.log('All 22 listening examples, both groups of solo stems and all alternate controls passed.')
+  const beforeImport = requests.length
+  await q.click('#local summary')
+  await q.selectOption('#target', '1')
+  await q.setInputFiles('#takefile', path.join(root, 'release', 'Bit-Test-6ch.wav'))
+  await q.waitForFunction(() => recording?.channels === 6 && currentTake().local)
+  assert(await q.evaluate(() => currentTake().score > 0.99999 && currentTake().lag === 0))
+  await q.click('#remove')
+  assert.equal(await q.locator('#library button').count(), 22)
+  assert.equal(requests.length, beforeImport, 'Local reference test caused network traffic')
+  console.log('Imported and aligned six channels without uploading the WAV.')
   await q.goto(url + 'Compare.html#pulse-sweep')
   await q.waitForFunction(() => typeof testIndex !== 'undefined' && testIndex === 19)
   await idle()
@@ -197,6 +264,7 @@ async function test(browser, url) {
       headless: true,
       args: ['--mute-audio'],
     })
+    if (!remote) await testRecovery(browser, url)
     await test(browser, url)
   } finally {
     if (browser) await browser.close()

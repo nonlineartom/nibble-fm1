@@ -33,7 +33,7 @@ python3 showcase/pages.py
 node showcase/check.cjs
 ```
 
-The capture script accepts `cover`, `panels` or `bench` to regenerate one loop. It writes frames to `build/showcase` and the GIFs and static alternatives to [docs/media](../docs/media). The [site test](check.cjs) starts a loopback server under the same project path as GitHub Pages. It exercises audio, saving, project export, solo channels, both chip models, blind mode and every example. The release checks in [Building](../docs/Building.md) cover the native firmware separately.
+The capture script accepts `cover`, `panels` or `bench` to regenerate one loop. It writes frames to `build/showcase` and the GIFs and static alternatives to [docs/media](../docs/media). The [site test](check.cjs) starts a loopback server under the same project path as GitHub Pages. It exercises audio, saving, project export, solo channels, both chip models, blind mode and every example. The local run also simulates a missing and a damaged recording to check the cancel and retry controls. Run `node showcase/check.cjs https://nonlineartom.github.io/nibble-fm1/` to exercise the live site. Both tests check that a local WAV aligns correctly without sending the file over the network. The release checks in [Building](../docs/Building.md) cover the native firmware separately.
 
 ## Deployment
 
