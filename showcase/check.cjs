@@ -2,6 +2,7 @@
 // Run against build/pages or provide a live HTTPS project URL.
 const { chromium } = require('playwright')
 const assert = require('node:assert/strict')
+const { createHash } = require('node:crypto')
 const http = require('node:http')
 const fs = require('node:fs')
 const path = require('node:path')
@@ -10,6 +11,7 @@ const build = path.join(root, 'build', 'pages')
 const remote = process.argv[2]
 const shotDir = path.resolve(root, 'build', 'showcase', remote ? 'public' : 'local')
 const expected = JSON.parse(fs.readFileSync(path.join(root, 'docs', 'build.json'))).sha256
+const firmware = 'Nibble-FM1-1.0-rc1.fwsc'
 fs.mkdirSync(shotDir, { recursive: true })
 
 async function serve() {
@@ -17,11 +19,12 @@ async function serve() {
     const u = new URL(req.url, 'http://localhost').pathname
     if (!/^\/nibble-fm1\/(audio\/)?[A-Za-z.0-9-]*$/.test(u)) return res.writeHead(404).end()
     const name = u.slice('/nibble-fm1/'.length) || 'index.html'
-    if (!/^(?:[A-Za-z0-9-]+\.(html|svg|gb|png)|audio\/[a-f0-9]{64}\.bin)$/.test(name))
+    if (name !== firmware && !/^(?:[A-Za-z0-9-]+\.(html|svg|gb|png)|audio\/[a-f0-9]{64}\.bin)$/.test(name))
       return res.writeHead(404).end()
     fs.readFile(path.join(build, name), (error, bytes) => {
       if (error) return res.writeHead(404).end()
       const mime = { html: 'text/html; charset=utf-8', svg: 'image/svg+xml', png: 'image/png' }
+      if (name === firmware) res.setHeader('Access-Control-Allow-Origin', '*')
       res.setHeader('Content-Type', mime[name.split('.').pop()] || 'application/octet-stream')
       res.end(bytes)
     })
@@ -93,6 +96,13 @@ async function test(browser, url) {
       failures.push(m.text().slice(0, 160))
     }
   })
+  const origin = 'https://joakimeriksson.github.io'
+  const pkg = await context.request.get(url + firmware, { headers: { Origin: origin }, maxRedirects: 0 })
+  assert.equal(pkg.status(), 200)
+  assert(['*', origin].includes(pkg.headers()['access-control-allow-origin']))
+  assert.equal(createHash('sha256').update(await pkg.body()).digest('hex'), expected)
+  await pkg.dispose()
+  console.log('The emulator package is readable across origins and matches the release SHA-256.')
   const p = await context.newPage()
   const shot = (page, name) =>
     page.screenshot({ path: path.join(shotDir, name + '.png'), fullPage: true })

@@ -14,6 +14,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 INPUT = ROOT / "release"
 SITE = ROOT / "build/pages"
+FIRMWARE = "Nibble-FM1-1.0-rc1.fwsc"
 REPO = "https://github.com/nonlineartom/nibble-fm1"
 URL = "https://nonlineartom.github.io/nibble-fm1/"
 STYLE = (HERE / "hosted.css").read_text()
@@ -195,6 +196,8 @@ def main():
     (SITE / ".nojekyll").write_text("")
     (SITE / "icon.svg").write_text(LOGO)
     (SITE / "Chip-Check.gb").write_bytes(read("Chip-Check.gb"))
+    # Browser emulators need a versioned, CORS-readable copy of the release.
+    (SITE / FIRMWARE).write_bytes(read(FIRMWARE))
     shutil.copyfile(ROOT / "docs/media/nibble.png", SITE / "cover.png")
     # Publish only the static site, never private ROMs or untracked output.
     files = [f for f in SITE.rglob("*") if f.is_file() and ".git" not in f.parts]
@@ -212,6 +215,7 @@ def main():
                     "icon.svg",
                     "cover.png",
                     "Chip-Check.gb",
+                    FIRMWARE,
                 }
             )
             or (f.parent != SITE and (f.parent != SITE / "audio" or f.suffix != ".bin"))

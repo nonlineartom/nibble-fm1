@@ -6,14 +6,17 @@ The GitHub Pages site is static. The [site builder](pages.py) verifies the relea
 
 The first recording pair travels with the comparison page. Other examples use [on-demand loading](bench-media.js). Each file contains losslessly compressed PCM from the release. The browser checks the uncompressed bytes against their SHA-256 filename before passing them to the existing decoder. Selecting a recording or project sends no file contents to the server. For offline use, download [the standalone files](https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1).
 
+The site also serves the exact RC1 firmware package at a versioned address. This allows [fm1-emu](https://github.com/joakimeriksson/fm1-emu) to load the native FM-1 build directly in a browser. The site test checks the response, cross-origin access and SHA-256 against the [build report](../docs/build.json). Physical FM-1 testing is still pending.
+
 ## Preview the site
 
-Run these commands at the repository root. They need Python 3.10 or later and the GitHub CLI. You can also copy the four files from the [offline bundle](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) into the same directory.
+Run these commands at the repository root. They need Python 3.10 or later and the GitHub CLI. You can also copy the five files from the [offline bundle](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) into the same directory.
 
 ```sh
 gh release download v1.0-rc1 --dir release --skip-existing \
   --pattern Nibble.html --pattern Compare.html \
-  --pattern Chip-Check.gb --pattern Bit-Test-6ch.wav
+  --pattern Chip-Check.gb --pattern Bit-Test-6ch.wav \
+  --pattern Nibble-FM1-1.0-rc1.fwsc
 python3 showcase/pages.py
 python3 -m http.server --bind 127.0.0.1 --directory build/pages 8080
 ```
