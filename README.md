@@ -83,6 +83,7 @@ The same notes can start with different oscillator phases. The spectrum and the 
 
 | Get started | What you get |
 | :-- | :-- |
+| [Play RC1 in fm1-emu](https://joakimeriksson.github.io/fm1-emu/?package=https%3A%2F%2Fnonlineartom.github.io%2Fnibble-fm1%2FNibble-FM1-1.0-rc1.fwsc&name=Nibble%201.0%20RC1#play) | Boot the released `.fwsc` file on a virtual FM-1. Click **Start**, then press <kbd>Space</kbd> or tap **PLAY** to hear Bit Test. |
 | [Offline ZIP](https://github.com/nonlineartom/nibble-fm1/releases/download/v1.0-rc1/Nibble-FM1-1.0-rc1.zip) | Unzip the 41 MiB bundle. Open `Nibble.html` from the `release` folder in desktop Chrome. Includes the A/B bench, source, examples, firmware and tests. |
 | [Firmware](https://github.com/nonlineartom/nibble-fm1/releases/tag/v1.0-rc1) | The `.fwsc` update, individual downloads and [SHA-256 checksums](release/SHA256SUMS). [Read this first](docs/Hardware.md#before-any-hardware-trial). |
 | [Guided tour](docs/Tour.md) | Try the presets, export a tracker save and inspect the timing of individual notes. |
